@@ -13,17 +13,7 @@ proxies:
     reality-opts:
       public-key: "E2VU2gVSjS7QPkgCNmyC3sp1uNjUrdA-Tm4vCR4tEw0"
       short-id: "7066aedcee832680"
-  - name: "🇮🇳 [WL/CF] Сервер 2"
-    type: trojan
-    server: 103.111.114.87
-    port: 443
-    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
-    sni: "likejennie.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    ws-opts:
-      path: "/"
-  - name: "🇮🇳 [BL] Сервер 3"
+  - name: "🇮🇳 [BL] Сервер 2"
     type: vless
     server: 178.212.35.198
     port: 443
@@ -36,34 +26,7 @@ proxies:
     reality-opts:
       public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
       short-id: "6bdc8320"
-  - name: "🇮🇳 [BL] Сервер 4"
-    type: vless
-    server: 13.140.253.35
-    port: 443
-    uuid: "06a5afa1-2bbc-a5d1-1770-becd1089c636"
-    network: "ws"
-    servername: "xray-dmr3b3hy-calm-maple-7.cloady.io"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/0175469f14317d82"
-      headers:
-        Host: "xray-dmr3b3hy-calm-maple-7.cloady.io"
-  - name: "🇮🇳 [BL] Сервер 5"
-    type: vless
-    server: 13.140.74.242
-    port: 443
-    uuid: "213224a4-6cd1-b7f4-8bbc-4f50e5ed847b"
-    network: "ws"
-    servername: "xray-ikmqcro3-rapid-river-6.cloady.io"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/c54a815e676d9acc"
-      headers:
-        Host: "xray-ikmqcro3-rapid-river-6.cloady.io"
-  - name: "🇮🇳 [BL] Сервер 6"
+  - name: "🇮🇳 [BL] Сервер 3"
     type: vless
     server: 185.67.126.88
     port: 443
@@ -72,17 +35,30 @@ proxies:
     servername: "kuruish.org"
     udp: true
     tls: true
-  - name: "🇮🇳 [BL/CF] Сервер 7"
+  - name: "🇮🇳 [BL] Сервер 4"
     type: vless
-    server: 168.144.70.236
+    server: 13.140.74.242
     port: 443
-    uuid: "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962"
+    uuid: "213224a4-6cd1-b7f4-8bbc-4f50e5ed847b"
     network: "ws"
-    servername: "app-base-njw3ky.pages.dev"
-    client-fingerprint: "chrome"
+    servername: "xray-ikmqcro3-rapid-river-6.cloady.io"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     ws-opts:
-      path: "/ws?ip=168.144.70.236:443"
+      path: "/c54a815e676d9acc"
       headers:
-        Host: "app-base-njw3ky.pages.dev"
+        Host: "xray-ikmqcro3-rapid-river-6.cloady.io"
+  - name: "🇮🇳 [BL] Сервер 5"
+    type: vless
+    server: 13.140.253.35
+    port: 443
+    uuid: "06a5afa1-2bbc-a5d1-1770-becd1089c636"
+    network: "ws"
+    servername: "xray-dmr3b3hy-calm-maple-7.cloady.io"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/0175469f14317d82"
+      headers:
+        Host: "xray-dmr3b3hy-calm-maple-7.cloady.io"

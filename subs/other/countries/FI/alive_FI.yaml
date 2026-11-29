@@ -1,20 +1,6 @@
 proxies:
   - name: "🇫🇮 [WL] Сервер 1"
     type: vless
-    server: 178.214.125.3
-    port: 443
-    uuid: "b7639778-26eb-46a0-b979-c03f5beb4ebc"
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    servername: "cdn.tbank.ru"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY"
-      short-id: "6172ba9cffe9c22f"
-  - name: "🇫🇮 [WL] Сервер 2"
-    type: vless
     server: 2.27.122.255
     port: 443
     uuid: "e307f400-d65e-4afd-bfe2-9a54deca5678"
@@ -27,7 +13,7 @@ proxies:
     reality-opts:
       public-key: "Uig-31Ux76EreEvx8Ntb0BwS1TkUGbu0LcsQsiAH6wg"
       short-id: "d52d3ecf49447c2a"
-  - name: "🇫🇮 [WL] Сервер 3"
+  - name: "🇫🇮 [WL] Сервер 2"
     type: vless
     server: 193.148.56.106
     port: 8446
@@ -42,7 +28,7 @@ proxies:
       short-id: "bcefc042d39188e0"
     xhttp-opts:
       path: "/somonxh"
-  - name: "🇫🇮 [WL] Сервер 4"
+  - name: "🇫🇮 [WL] Сервер 3"
     type: vless
     server: 193.148.56.106
     port: 8446
@@ -59,9 +45,20 @@ proxies:
       path: "/somonxh"
       host: "193.148.56.106"
       mode: "auto"
-  - name: "🇫🇮 [BL] Сервер 5"
+  - name: "🇫🇮 [BL] Сервер 4"
     type: vless
     server: 196.198.111.166
+    port: 8443
+    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "usr-6b09ce88-api-v3.alcors.net"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+  - name: "🇫🇮 [BL] Сервер 5"
+    type: vless
+    server: 165.231.157.162
     port: 8443
     uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
     network: "tcp"
@@ -84,7 +81,49 @@ proxies:
     reality-opts:
       public-key: "CfkGhr_sLpU9RJouAtTUnX1CpDTK6hRKEl01wMtN4Ro"
       short-id: "ff67a6fea811a566"
-  - name: "🇫🇮 [BL] Сервер 7"
+  - name: "🇫🇮 [BL/AI] Сервер 7"
+    type: vless
+    server: 193.124.66.208
+    port: 443
+    uuid: "f4b08bf1-d9bd-4755-aa88-ba922282c608"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "rufinmicro1.gangplatform.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "7LBetmnWiUHWLTnW_sflaJvDfgSkTIe1BE6zw_dg1xY"
+      short-id: "899cbfb833ccbe51"
+  - name: "🇫🇮 [BL/CF] Сервер 8"
+    type: vless
+    server: 171.22.236.162
+    port: 54812
+    uuid: "ec152e1a-ea91-4b7a-a095-624d9d9f8de8"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "samsung.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "Wo4wsZ0Jxjspf4Yz-JuXLjZCmtXrhQEDBilYX-vcjWE"
+      short-id: "ea08adfb319cae"
+  - name: "🇫🇮 [BL] Сервер 9"
+    type: vless
+    server: 201.58.176.19
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "lesson9.schoolpizorbz.xyz"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8"
+      short-id: "06df4d3e93672c24"
+  - name: "🇫🇮 [BL] Сервер 10"
     type: vless
     server: 89.167.80.209
     port: 443
@@ -94,116 +133,21 @@ proxies:
     client-fingerprint: "firefox"
     udp: true
     tls: true
-  - name: "🇫🇮 [BL] Сервер 8"
-    type: vless
-    server: 144.31.90.44
-    port: 8443
-    uuid: "75e38d32-763c-4ec4-b651-425ad1676346"
-    network: "xhttp"
-    servername: "api-81ee.qorecache.cc"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "9YODtx3Flz7_r4Q8v6t5YaP5lD7Ed7ebZYt4FVjsGVY"
-      short-id: "427501beb89ffaec"
-    xhttp-opts:
-      path: "/edge/0ec204dffd44/"
-      host: "api-81ee.qorecache.cc"
-      mode: "packet-up"
-  - name: "🇫🇮 [BL] Сервер 9"
-    type: vless
-    server: 201.58.176.19
-    port: 443
-    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "lesson9.schoolpizorbz.xyz"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8"
-      short-id: "06df4d3e93672c24"
-  - name: "🇫🇮 [BL] Сервер 10"
-    type: vless
-    server: 85.234.84.227
-    port: 443
-    uuid: "12755d63-ea77-4c60-ad26-0d83ae7a2fed"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "wargaming.net"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "Mxaw6zfHftkK1NBLqLKGTQ9NQjCcWSY4eHLSJGzI3Xc"
-      short-id: "c28fef206ef396db"
   - name: "🇫🇮 [BL] Сервер 11"
     type: vless
-    server: 48.102.138.212
-    port: 443
+    server: 48.102.138.175
+    port: 8443
     uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
-    network: "tcp"
+    network: "raw"
     flow: "xtls-rprx-vision"
-    servername: "lesson13.schoolpizorbz.xyz"
+    servername: "www.google.com"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "luf3doVXhkblZF7R3E5m1hc_e6dYmEn2rrgoGBvQaEU"
-      short-id: "68bf8009e520f8da"
+      public-key: "25QzRZqG6_xhYTy3Be7EXiE8UgaVyRl_GFx8mfXBLWc"
+      short-id: "6aee1e2cdc4d33dd"
   - name: "🇫🇮 [BL] Сервер 12"
-    type: vless
-    server: lesson13.schoolpizorbz.xyz
-    port: 443
-    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "lesson13.schoolpizorbz.xyz"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "luf3doVXhkblZF7R3E5m1hc_e6dYmEn2rrgoGBvQaEU"
-      short-id: "68bf8009e520f8da"
-  - name: "🇫🇮 [BL] Сервер 13"
-    type: vless
-    server: mail1.besttotaldns.com
-    port: 443
-    uuid: "da14e323-6af7-406f-a5c2-1eb7975ada8b"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "mail1.besttotaldns.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-  - name: "🇫🇮 [BL] Сервер 14"
-    type: vless
-    server: 65.109.171.194
-    port: 443
-    uuid: "da14e323-6af7-406f-a5c2-1eb7975ada8b"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "mail1.besttotaldns.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-  - name: "🇫🇮 [BL] Сервер 15"
-    type: vless
-    server: 48.102.201.124
-    port: 443
-    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "lesson11.schoolpizorbz.xyz"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "bkgMxOi6NnagiY8Cc8PzW9skQSk9LDKmFtjGfqrlXHE"
-      short-id: "a16c828fc2b70207"
-  - name: "🇫🇮 [BL] Сервер 16"
     type: vless
     server: 31.76.8.195
     port: 443
@@ -217,24 +161,7 @@ proxies:
     reality-opts:
       public-key: "pFmgbfd2eUSmge-8f0dF7Yjo8OFaZWuZ3UWC7EXjwmg"
       short-id: "ae3cdc4eca7374a8"
-  - name: "🇫🇮 [BL] Сервер 17"
-    type: vless
-    server: 85.192.48.59
-    port: 8443
-    uuid: "75e38d32-763c-4ec4-b651-425ad1676346"
-    network: "xhttp"
-    servername: "assets-ed0e.qorecache.cc"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "9YODtx3Flz7_r4Q8v6t5YaP5lD7Ed7ebZYt4FVjsGVY"
-      short-id: "427501beb89ffaec"
-    xhttp-opts:
-      path: "/edge/0ec204dffd44/"
-      host: "assets-ed0e.qorecache.cc"
-      mode: "packet-up"
-  - name: "🇫🇮 [BL] Сервер 18"
+  - name: "🇫🇮 [BL] Сервер 13"
     type: vless
     server: 193.233.199.233
     port: 8443
@@ -248,22 +175,18 @@ proxies:
     reality-opts:
       public-key: "G-gvvhMGDyYjowI5r23AuPbWe4INjqIAIZCFN5lCI2M"
       short-id: "5f72ca3cb6ccd3f7"
-  - name: "🇫🇮 [BL] Сервер 19"
+  - name: "🇫🇮 [BL] Сервер 14"
     type: vless
-    server: 168.113.255.225
-    port: 2443
-    uuid: "e2b2b2bb-1f26-45ab-9a7d-ca6bbcdcd4d2"
-    network: "grpc"
-    servername: "ru-cdn.cdn-ozon.icu"
+    server: 65.109.197.143
+    port: 443
+    uuid: "894bfb03-ccd6-46b8-bc62-42a081b3e539"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "cd6-46b8-b-fi-d.pclients.de"
     client-fingerprint: "firefox"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8"
-      short-id: "ab90218fde328913"
-    grpc-opts:
-      grpc-service-name: "grpc-service"
-  - name: "🇫🇮 [BL] Сервер 20"
+  - name: "🇫🇮 [BL] Сервер 15"
     type: vless
     server: 31.76.21.252
     port: 443
@@ -277,7 +200,7 @@ proxies:
     reality-opts:
       public-key: "hkbj7k2VDqVjrwQLXhoWIgjUwGOKFJ9Y1gdCv2YGQik"
       short-id: "190004e1840538bf"
-  - name: "🇫🇮 [BL] Сервер 21"
+  - name: "🇫🇮 [BL] Сервер 16"
     type: vless
     server: 31.77.17.137
     port: 443
@@ -291,7 +214,7 @@ proxies:
     reality-opts:
       public-key: "kEtGermhVoTO4QWTy88C6Y52xDqOyR9f3bxR2oWqUA8"
       short-id: "32772060abd44e31"
-  - name: "🇫🇮 [BL] Сервер 22"
+  - name: "🇫🇮 [BL] Сервер 17"
     type: vless
     server: 83.143.112.79
     port: 443
@@ -305,7 +228,7 @@ proxies:
     reality-opts:
       public-key: "IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA"
       short-id: "c9899c71959d69e4"
-  - name: "🇫🇮 [BL] Сервер 23"
+  - name: "🇫🇮 [BL] Сервер 18"
     type: vless
     server: 78.40.209.80
     port: 8443
@@ -321,21 +244,7 @@ proxies:
     xhttp-opts:
       path: "/fb807c95ba03"
       mode: "auto"
-  - name: "🇫🇮 [BL] Сервер 24"
-    type: vless
-    server: 31.76.240.210
-    port: 443
-    uuid: "848951d4-c5a5-484c-897d-d777929bcdc2"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "gateway.icloud.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "aykMwW19tGa685HLa9yI8FDTH567ovT4KipCSUHEySk"
-      short-id: "54325343"
-  - name: "🇫🇮 [BL] Сервер 25"
+  - name: "🇫🇮 [BL] Сервер 19"
     type: vless
     server: 95.216.27.15
     port: 2053
@@ -348,7 +257,49 @@ proxies:
     reality-opts:
       public-key: "Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM"
       short-id: "c3c2decd9adc6231"
-  - name: "🇫🇮 [BL] Сервер 26"
+  - name: "🇫🇮 [BL] Сервер 20"
+    type: vless
+    server: 48.102.138.212
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "lesson13.schoolpizorbz.xyz"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "luf3doVXhkblZF7R3E5m1hc_e6dYmEn2rrgoGBvQaEU"
+      short-id: "68bf8009e520f8da"
+  - name: "🇫🇮 [BL] Сервер 21"
+    type: vless
+    server: 48.102.201.124
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "lesson11.schoolpizorbz.xyz"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "bkgMxOi6NnagiY8Cc8PzW9skQSk9LDKmFtjGfqrlXHE"
+      short-id: "a16c828fc2b70207"
+  - name: "🇫🇮 [BL/CF] Сервер 22"
+    type: vless
+    server: 89.22.224.146
+    port: 43788
+    uuid: "49a6eeaf-7dbf-4aa5-ba21-b36cd47e724e"
+    network: "ws"
+    servername: "kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev"
+  - name: "🇫🇮 [BL] Сервер 23"
     type: vless
     server: 87.121.89.165
     port: 443
@@ -362,21 +313,7 @@ proxies:
     reality-opts:
       public-key: "eHdHpA-hKq3aXoVTW_ysflcYKmNbuCSExN167jKtnAY"
       short-id: "fa6ca0ce38e58033"
-  - name: "🇫🇮 [BL] Сервер 27"
-    type: vless
-    server: 201.24.204.71
-    port: 443
-    uuid: "d86e6fda-e519-46ab-98eb-9ff9a9da5984"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "quill-marsh.cdn.cachefleet.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "xSdOk3W0M_3Cnu8rPipYoiwnw1DOkv8DfHwVLuAGMBA"
-      short-id: "1cbb10b8b9e1b4b8"
-  - name: "🇫🇮 [BL] Сервер 28"
+  - name: "🇫🇮 [BL] Сервер 24"
     type: vless
     server: 92.242.165.10
     port: 2083

@@ -1,6 +1,20 @@
 proxies:
   - name: "🇭🇰 [BL] Сервер 1"
     type: vless
+    server: 204.115.18.142
+    port: 443
+    uuid: "3bfaf855-a05a-482a-93d3-d66388c5506c"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "hk01.static-s3.org"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "l2LZUHHMVVbZwaIhBlMr-Vdpfo7I6_oFyOQdgZywOjI"
+      short-id: "2fa9b0474b689aff"
+  - name: "🇭🇰 [BL] Сервер 2"
+    type: vless
     server: 8.210.92.38
     port: 443
     uuid: "4fc9dc3d-0d57-49e7-9bc0-e323165241bf"
@@ -13,7 +27,7 @@ proxies:
     reality-opts:
       public-key: "vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA"
       short-id: "d78318845237d9a9"
-  - name: "🇭🇰 [BL/CF] Сервер 2"
+  - name: "🇭🇰 [BL/CF] Сервер 3"
     type: vless
     server: 185.206.171.66
     port: 8443
@@ -26,19 +40,6 @@ proxies:
       path: "/"
       headers:
         Host: "senflarelink-node-7uv.pages.dev"
-  - name: "🇭🇰 [BL/CF] Сервер 3"
-    type: vless
-    server: 216.236.51.44
-    port: 1891
-    uuid: "e9923122-5d88-43f1-8548-5771d7750ef5"
-    network: "ws"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "senflarelink-node-71i.pages.dev"
   - name: "🇭🇰 [BL] Сервер 4"
     type: vless
     server: 38.207.178.28
@@ -65,31 +66,12 @@ proxies:
     reality-opts:
       public-key: "GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw"
       short-id: "d9f3337cac6cfb"
-  - name: "🇭🇰 [BL/CF] Сервер 6"
+  - name: "🇭🇰 [BL] Сервер 6"
     type: vless
-    server: 154.40.61.186
-    port: 8443
-    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
-    network: "ws"
-    servername: "senflarelink-node-wj1gsa.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "%2Fflow%3Dfp%3Dchrome"
-      headers:
-        Host: "senflarelink-node-wj1gsa.pages.dev"
-  - name: "🇭🇰 [BL] Сервер 7"
-    type: vless
-    server: hk3n.wxgqlfx.vip
-    port: 35193
-    uuid: "35cbae61-ee10-4cb9-abb8-4950b35e9851"
+    server: 91.199.84.134
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
     network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
+    servername: "kuruish.org"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE"
-      short-id: "e8daed2d"

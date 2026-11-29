@@ -1,18 +1,5 @@
 proxies:
-  - name: "🇩🇪 [AI] Сервер 1"
-    type: vless
-    server: cd11m.clonodes.top
-    port: 6443
-    uuid: "0d4807a7-260b-4d66-a71e-5e793c46c66e"
-    network: "tcp"
-    servername: "max.ru"
-    client-fingerprint: "qq"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "pGFgy_rrpU51v3IFm-dYHOJskMDJO0kCAkIIHJdUSF8"
-      short-id: "f3e8b2b1"
-  - name: "🇬🇧 [AI] Сервер 2"
+  - name: "🇬🇧 [AI] Сервер 1"
     type: vless
     server: 82.202.183.11
     port: 443
@@ -25,7 +12,7 @@ proxies:
     tls: true
     reality-opts:
       public-key: "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI"
-  - name: "🇳🇱 [AI] Сервер 3"
+  - name: "🇳🇱 [AI] Сервер 2"
     type: vless
     server: 5.188.72.82
     port: 443
@@ -39,7 +26,7 @@ proxies:
     reality-opts:
       public-key: "4yLVV3M8vaHpurPJ2NvTwhWkhWmsNxPYtQMwEHYQBxc"
       short-id: "e6accea441fd1d07"
-  - name: "🇷🇸 [AI] Сервер 4"
+  - name: "🇷🇸 [AI] Сервер 3"
     type: vless
     server: 5.188.72.82
     port: 443
@@ -53,50 +40,52 @@ proxies:
     reality-opts:
       public-key: "x910I7Wil3raynZ53xYCmpVny4HNz-0WVgQyTGqf-hE"
       short-id: "e9b480652b6411ea"
-  - name: "🇺🇸 [AI] Сервер 5"
+  - name: "🇺🇸 [AI] Сервер 4"
     type: ss
     server: 185.215.132.9
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇷🇺 [AI] Сервер 6"
+  - name: "🇫🇮 [AI] Сервер 5"
     type: vless
-    server: 176.57.215.54
-    port: 37508
-    uuid: "ef02c262-77a0-429f-8b8f-9eb6ad18f8c0"
-    network: "grpc"
-    servername: "www.oracle.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "_Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8"
-      short-id: "d3"
-  - name: "🇷🇸 [AI] Сервер 7"
-    type: vless
-    server: 136.234.44.18
+    server: 193.124.66.208
     port: 443
     uuid: "f4b08bf1-d9bd-4755-aa88-ba922282c608"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "nevelo741.digritallol.com"
-    client-fingerprint: "qq"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "Yyii7Nm8YylYkUu4oVquoamx9fBOSdSW9c3h7uMyeHo"
-      short-id: "1adc6c35bbd8b3cb"
-  - name: "🇩🇪 [AI] Сервер 8"
-    type: vless
-    server: 2.31.211.177
-    port: 3939
-    uuid: "378a0205-c4a4-4c03-b015-5c4cbff77f6c"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "ai.android"
+    servername: "rufinmicro1.gangplatform.com"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA"
-      short-id: "d9a2600fdecd7be2"
+      public-key: "7LBetmnWiUHWLTnW_sflaJvDfgSkTIe1BE6zw_dg1xY"
+      short-id: "899cbfb833ccbe51"
+  - name: "🇳🇱 [AI] Сервер 6"
+    type: vless
+    server: 188.225.36.178
+    port: 443
+    uuid: "97d77144-5d92-41dd-994c-c4a3004fe4f0"
+    network: "grpc"
+    servername: "easystatic.org"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "_BkY8JU-ZLaCqwfdW1SRAlrektLv1WX4tNbQrO62PXc"
+      short-id: "4ecb1d8f6aa31c90"
+    grpc-opts:
+      grpc-service-name: "grpc"
+      grpc-mode: "gun"
+  - name: "🇵🇱 [AI] Сервер 7"
+    type: vless
+    server: 188.225.83.89
+    port: 443
+    uuid: "cfa7fab8-9aef-4291-b4a2-9b0fd464457a"
+    network: "tcp"
+    servername: "188.225.83.89"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI"
+      short-id: "db04ce8bdb8900f1"

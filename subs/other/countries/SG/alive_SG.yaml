@@ -1,6 +1,34 @@
 proxies:
   - name: "🇸🇬 [WL] Сервер 1"
     type: vless
+    server: 147.93.173.45
+    port: 10444
+    uuid: "75c5f51b-d548-4eab-a26e-aa10fc3dbc7b"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "video.yandex.ru"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo"
+      short-id: "8debcf36f1cc69ff"
+  - name: "🇸🇬 [WL] Сервер 2"
+    type: vless
+    server: 147.93.173.45
+    port: 10444
+    uuid: "75c5f51b-d548-4eab-a26e-aa10fc3dbc7b"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "video.yandex.ru"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo"
+      short-id: "8debcf36f1cc69ff"
+  - name: "🇸🇬 [WL] Сервер 3"
+    type: vless
     server: 88.216.66.7
     port: 8443
     uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
@@ -13,34 +41,6 @@ proxies:
       path: "/"
       headers:
         Host: "speed.dulacloud.store"
-  - name: "🇸🇬 [WL/CF] Сервер 2"
-    type: vless
-    server: 185.220.68.226
-    port: 20205
-    uuid: "61e6b8d1-1b09-4a04-8567-6d8b89722dca"
-    network: "ws"
-    servername: "3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev"
-  - name: "🇸🇬 [WL/CF] Сервер 3"
-    type: vless
-    server: 46.149.66.235
-    port: 443
-    uuid: "1c0250ec-2dbc-40be-bd18-90b5e812ceaa"
-    network: "ws"
-    servername: "pg.fm6dw.dpdns.org"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/?ed=2048"
-      headers:
-        Host: "pg.fm6dw.dpdns.org"
   - name: "🇸🇬 [WL] Сервер 4"
     type: vless
     server: 88.216.67.7
@@ -57,18 +57,6 @@ proxies:
         Host: "speed.dulacloud.store"
   - name: "🇸🇬 [BL] Сервер 5"
     type: vless
-    server: 103.106.229.177
-    port: 21004
-    uuid: "67952583-8572-42e1-943d-0602794f885b"
-    network: "tcp"
-    servername: "www.cloudflare.com"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
-      short-id: "4e0418d648f86141"
-  - name: "🇸🇬 [BL] Сервер 6"
-    type: vless
     server: 5.34.177.164
     port: 443
     uuid: "ca678d26-5435-4d13-b378-06c4c3b070ff"
@@ -81,7 +69,35 @@ proxies:
     reality-opts:
       public-key: "cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA"
       short-id: "b2efed6d157e7bb0"
+  - name: "🇸🇬 [BL] Сервер 6"
+    type: vless
+    server: 103.106.229.177
+    port: 21004
+    uuid: "67952583-8572-42e1-943d-0602794f885b"
+    network: "tcp"
+    servername: "www.cloudflare.com"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
+      short-id: "4e0418d648f86141"
   - name: "🇸🇬 [BL] Сервер 7"
+    type: vless
+    server: 194.135.23.163
+    port: 443
+    uuid: "2444df7f-4a0c-45bd-9c62-25a7ff8c4dba"
+    network: "xhttp"
+    servername: "www.sutd.edu.sg"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8"
+      short-id: "0123456789abcdef"
+    xhttp-opts:
+      path: "/"
+      mode: "auto"
+  - name: "🇸🇬 [BL] Сервер 8"
     type: vless
     server: 194.233.67.103
     port: 2053
@@ -94,7 +110,7 @@ proxies:
     reality-opts:
       public-key: "un_9X4oh5ODWIcXl_jiuUaox4XOJE7oZpSPWGb46tRI"
       short-id: "07a66150eac3db28"
-  - name: "🇸🇬 [BL] Сервер 8"
+  - name: "🇸🇬 [BL] Сервер 9"
     type: vless
     server: 140.245.113.33
     port: 443
@@ -108,7 +124,7 @@ proxies:
     reality-opts:
       public-key: "tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY"
       short-id: "c940a3b6d60b8611"
-  - name: "🇸🇬 [BL] Сервер 9"
+  - name: "🇸🇬 [BL] Сервер 10"
     type: vless
     server: 141.193.213.21
     port: 8443
@@ -122,7 +138,7 @@ proxies:
       path: "/"
       headers:
         Host: "matrix.learnpodedu.com"
-  - name: "🇸🇬 [BL] Сервер 10"
+  - name: "🇸🇬 [BL] Сервер 11"
     type: vless
     server: 47.84.226.221
     port: 443
@@ -136,23 +152,9 @@ proxies:
     reality-opts:
       public-key: "gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo"
       short-id: "e1c483f9d4437d42"
-  - name: "🇸🇬 [BL] Сервер 11"
-    type: vless
-    server: 167.150.100.106
-    port: 443
-    uuid: "2098ca45-e61c-4a92-ad7d-8badb6b154f4"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "sg-sin1.connect.accessboy.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "1TtWNQhTJr_3H7-ypMw4EiLzVxy22AzUtMiE5JmQMl4"
-      short-id: "1c5869a95671bcb0"
   - name: "🇸🇬 [BL] Сервер 12"
     type: vless
-    server: 188.42.145.7
+    server: 155.46.213.7
     port: 8443
     uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
     network: "ws"
@@ -166,7 +168,7 @@ proxies:
         Host: "speed.dulacloud.store"
   - name: "🇸🇬 [BL] Сервер 13"
     type: vless
-    server: 45.85.118.7
+    server: 167.68.4.7
     port: 8443
     uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
     network: "ws"
@@ -180,7 +182,7 @@ proxies:
         Host: "speed.dulacloud.store"
   - name: "🇸🇬 [BL] Сервер 14"
     type: vless
-    server: 185.162.228.7
+    server: 185.193.31.7
     port: 8443
     uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
     network: "ws"
@@ -206,151 +208,3 @@ proxies:
     reality-opts:
       public-key: "UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ"
       short-id: "133a3f10a1581047"
-  - name: "🇸🇬 [BL/CF] Сервер 16"
-    type: vless
-    server: 188.164.248.61
-    port: 443
-    uuid: "099244b9-2168-4dbd-870e-cbbe9d6eb573"
-    network: "ws"
-    servername: "whitecreeper.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/proxyip=ProxyIP.SG.CMLiussss.Net"
-      headers:
-        Host: "whitecreeper.pages.dev"
-  - name: "🇸🇬 [BL/CF] Сервер 17"
-    type: vless
-    server: 161.118.220.38
-    port: 443
-    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
-    network: "ws"
-    servername: "vp58.cc.cd"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-  - name: "🇸🇬 [BL/CF] Сервер 18"
-    type: vless
-    server: 43.134.187.97
-    port: 8443
-    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
-    network: "ws"
-    servername: "senflarelink-node-2ott2x.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/flow="
-      headers:
-        Host: "senflarelink-node-2ott2x.pages.dev"
-  - name: "🇸🇬 [BL/CF] Сервер 19"
-    type: vless
-    server: 156.224.76.205
-    port: 443
-    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
-    network: "ws"
-    servername: "vp10.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vp10.pages.dev"
-  - name: "🇸🇬 [BL/CF] Сервер 20"
-    type: vless
-    server: 85.206.161.209
-    port: 443
-    uuid: "20e565e1-3858-40bf-94e8-4ec9624fc985"
-    network: "ws"
-    servername: "wallweb8.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "wallweb8.pages.dev"
-  - name: "🇸🇬 [BL/CF] Сервер 21"
-    type: vless
-    server: 146.235.22.161
-    port: 443
-    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
-    network: "ws"
-    servername: "vp58.cc.cd"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vp58.cc.cd"
-  - name: "🇸🇬 [BL/CF] Сервер 22"
-    type: vless
-    server: 5.223.95.244
-    port: 8443
-    uuid: "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
-    network: "ws"
-    servername: "mohammad38526.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "mohammad38526.pages.dev"
-  - name: "🇸🇬 [BL/CF] Сервер 23"
-    type: vless
-    server: 206.189.95.233
-    port: 443
-    uuid: "24916ad0-847d-4522-9e17-f4347dee57fd"
-    network: "ws"
-    servername: "kv.074167.xyz"
-    client-fingerprint: "random"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "kv.074167.xyz"
-  - name: "🇸🇬 [BL/CF] Сервер 24"
-    type: vless
-    server: 161.118.250.135
-    port: 443
-    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
-    network: "ws"
-    servername: "vp58.cc.cd"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vp58.cc.cd"
-  - name: "🇸🇬 [BL/CF] Сервер 25"
-    type: vless
-    server: 103.232.94.154
-    port: 443
-    uuid: "20e565e1-3858-40bf-94e8-4ec9624fc985"
-    network: "ws"
-    servername: "wallweb8.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "wallweb8.pages.dev"
-  - name: "🇸🇬 [BL] Сервер 26"
-    type: vmess
-    server: 149.88.23.207
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    cipher: "auto"
-    alterId: 0
-    network: "tcp"
-    ws-opts:
-      path: "/"
