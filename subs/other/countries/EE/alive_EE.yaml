@@ -38,7 +38,7 @@ proxies:
     tls: true
   - name: "🇪🇪 [BL] Сервер 4"
     type: vless
-    server: 196.198.111.173
+    server: 196.198.111.182
     port: 8443
     uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
     network: "tcp"
@@ -48,29 +48,6 @@ proxies:
     udp: true
     tls: true
   - name: "🇪🇪 [BL] Сервер 5"
-    type: vless
-    server: 95.215.108.91
-    port: 2083
-    uuid: "fb721937-6284-0024-9cbd-c3ba2cb66b4a"
-    network: "xhttp"
-    servername: "95-215-108-91.sslip.io"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    xhttp-opts:
-      path: "/transport/xhttp"
-  - name: "🇪🇪 [BL] Сервер 6"
-    type: vless
-    server: 196.198.111.181
-    port: 8443
-    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "usr-6b09ce88-api-v3.alcors.net"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-  - name: "🇪🇪 [BL] Сервер 7"
     type: vless
     server: 89.125.13.161
     port: 8443
@@ -86,3 +63,17 @@ proxies:
     xhttp-opts:
       path: "/810011f9c542"
       mode: "auto"
+  - name: "🇪🇪 [BL] Сервер 6"
+    type: vless
+    server: 31.58.212.76
+    port: 8443
+    uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "frames.larchstatic.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM"
+      short-id: "8c5d1aac44870976"

@@ -1,5 +1,19 @@
 proxies:
-  - name: "🇬🇧 [AI] Сервер 1"
+  - name: "🇷🇺 [AI] Сервер 1"
+    type: vless
+    server: 159.194.229.179
+    port: 443
+    uuid: "de541dcc-653b-42a9-9609-ce3646cb81d1"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "static.rutube.ru"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
+      short-id: "00000000"
+  - name: "🇬🇧 [AI] Сервер 2"
     type: vless
     server: 82.202.183.11
     port: 443
@@ -12,80 +26,78 @@ proxies:
     tls: true
     reality-opts:
       public-key: "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI"
-  - name: "🇳🇱 [AI] Сервер 2"
-    type: vless
-    server: 5.188.72.82
-    port: 443
-    uuid: "f4b08bf1-d9bd-4755-aa88-ba922282c608"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "natakeh743.lkfnvflknsdn.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "4yLVV3M8vaHpurPJ2NvTwhWkhWmsNxPYtQMwEHYQBxc"
-      short-id: "e6accea441fd1d07"
-  - name: "🇷🇸 [AI] Сервер 3"
-    type: vless
-    server: 5.188.72.82
-    port: 443
-    uuid: "f4b08bf1-d9bd-4755-aa88-ba922282c608"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "nevelo737.lkfnvflknsdn.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "x910I7Wil3raynZ53xYCmpVny4HNz-0WVgQyTGqf-hE"
-      short-id: "e9b480652b6411ea"
-  - name: "🇺🇸 [AI] Сервер 4"
+  - name: "🇺🇸 [AI] Сервер 3"
     type: ss
     server: 185.215.132.9
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
+  - name: "🇷🇺 [AI] Сервер 4"
+    type: vless
+    server: 176.57.215.54
+    port: 37508
+    uuid: "ef02c262-77a0-429f-8b8f-9eb6ad18f8c0"
+    network: "grpc"
+    servername: "www.oracle.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "_Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8"
+      short-id: "d3"
   - name: "🇫🇮 [AI] Сервер 5"
     type: vless
-    server: 193.124.66.208
+    server: 2.26.89.19
     port: 443
-    uuid: "f4b08bf1-d9bd-4755-aa88-ba922282c608"
+    uuid: "b8bc7065-dc18-4a1a-a376-e7385012cce9"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "rufinmicro1.gangplatform.com"
-    client-fingerprint: "firefox"
+    servername: "assets-ms-38.ecom-ai-solutions.com"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "7LBetmnWiUHWLTnW_sflaJvDfgSkTIe1BE6zw_dg1xY"
-      short-id: "899cbfb833ccbe51"
-  - name: "🇳🇱 [AI] Сервер 6"
+      public-key: "nW0lYcH6WQFuN_CAOP4LKdZvIdxbuPWMLKxq-18KQBA"
+      short-id: "7ad73ab960ab7556"
+  - name: "🇺🇸 [AI] Сервер 6"
     type: vless
-    server: 188.225.36.178
+    server: 45.86.158.201
     port: 443
-    uuid: "97d77144-5d92-41dd-994c-c4a3004fe4f0"
-    network: "grpc"
-    servername: "easystatic.org"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "_BkY8JU-ZLaCqwfdW1SRAlrektLv1WX4tNbQrO62PXc"
-      short-id: "4ecb1d8f6aa31c90"
-    grpc-opts:
-      grpc-service-name: "grpc"
-      grpc-mode: "gun"
-  - name: "🇵🇱 [AI] Сервер 7"
-    type: vless
-    server: 188.225.83.89
-    port: 443
-    uuid: "cfa7fab8-9aef-4291-b4a2-9b0fd464457a"
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
     network: "tcp"
-    servername: "188.225.83.89"
+    flow: "xtls-rprx-vision"
+    servername: "e293c7t.us3.h1clayd.click"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI"
-      short-id: "db04ce8bdb8900f1"
+      public-key: "cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w"
+      short-id: "449f801b009f33f4"
+  - name: "🇱🇻 [AI] Сервер 7"
+    type: vless
+    server: 104.171.139.172
+    port: 443
+    uuid: "42d9e647-3176-4753-9a03-c114c54650bc"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "naiti.stroimvmeste.icu"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "he69aiGpjMvuSvrd2U-zHYe-g5GJz3dgMfbiEXb-9RI"
+      short-id: "d8bebe86e31c66d7"
+  - name: "🇩🇪 [AI] Сервер 8"
+    type: vless
+    server: 2.31.211.177
+    port: 3939
+    uuid: "378a0205-c4a4-4c03-b015-5c4cbff77f6c"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "ai.android"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA"
+      short-id: "d9a2600fdecd7be2"
