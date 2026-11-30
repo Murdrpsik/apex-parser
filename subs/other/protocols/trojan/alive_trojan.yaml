@@ -1,33 +1,41 @@
 proxies:
-  - name: "🇸🇪 [WL] Сервер 1"
+  - name: "🇫🇮 [BL] Сервер 1"
     type: trojan
-    server: 177.3.250.36
-    port: 2084
-    password: "8VeC-yh3BZ3Y_NQqPB5NaZQeNJKAsxbC"
-    sni: "login.vk.com"
-    client-fingerprint: "chrome"
-    udp: true
-    grpc-opts:
-      grpc-service-name: "grpc-health-check"
-      grpc-mode: "gun"
-  - name: "🇮🇳 [WL/CF] Сервер 2"
-    type: trojan
-    server: 103.111.114.87
-    port: 443
-    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
-    sni: "likejennie.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    ws-opts:
-      path: "/"
-  - name: "🇮🇱 [WL/CF] Сервер 3"
-    type: trojan
-    server: 185.239.48.154
-    port: 8443
-    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
+    server: 171.22.74.159
+    port: 56443
+    password: "5VuLBwLyypLp732j0PvFEJSF7qEf-Tfw"
+    sni: "chemws.cryposikel.ru"
     client-fingerprint: "firefox"
     udp: true
     ws-opts:
-      path: "/"
-      headers:
-        Host: "likejennie.pages.dev"
+      path: "/trojan"
+  - name: "🇵🇱 [BL] Сервер 2"
+    type: trojan
+    server: 151.115.101.137
+    port: 443
+    password: "2LveMLnhVdVZGxMknLo46bpC3JVKq47N"
+    sni: "static.24ip.me"
+    client-fingerprint: "firefox"
+    udp: true
+  - name: "🇳🇱 [BL] Сервер 3"
+    type: trojan
+    server: msk-nl-102.marshonet.com
+    port: 8228
+    password: "G7YD13HhpbAdrL89PMAMXJK50u_314s-"
+    sni: "msk-nl-102.marshonet.com"
+    client-fingerprint: "edge"
+    udp: true
+    grpc-opts:
+      grpc-service-name: "trgrpc"
+      grpc-mode: "gun"
+  - name: "🇳🇱 [BL] Сервер 4"
+    type: trojan
+    server: 170.168.5.157
+    port: 8228
+    password: "G7YD13HhpbAdrL89PMAMXJK50u_314s-"
+    sni: "msk-nl-102.marshonet.com"
+    client-fingerprint: "edge"
+    udp: true
+    grpc-opts:
+      grpc-service-name: "trgrpc"
+      grpc-mode: "gun"

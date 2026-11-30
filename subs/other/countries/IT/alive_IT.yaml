@@ -1,5 +1,5 @@
 proxies:
-  - name: "🇮🇹 [WL] Сервер 1"
+  - name: "🇮🇹 [BL] Сервер 1"
     type: vless
     server: 168.113.143.31
     port: 443
@@ -7,7 +7,7 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "glyphs.larchstatic.com"
-    client-fingerprint: "edge"
+    client-fingerprint: "ios"
     udp: true
     tls: true
     reality-opts:
@@ -44,7 +44,7 @@ proxies:
     server: 217.60.57.76
     port: 8443
     uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
-    network: "tcp"
+    network: "raw"
     flow: "xtls-rprx-vision"
     servername: "glyphs.larchstatic.com"
     client-fingerprint: "firefox"
@@ -54,51 +54,32 @@ proxies:
       public-key: "17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM"
       short-id: "c41e35299956dfb4"
   - name: "🇮🇹 [BL] Сервер 5"
-    type: vless
-    server: 213.183.45.22
-    port: 8553
-    uuid: "9708a7c5-cf08-454c-bde8-c2100d854b56"
-    network: "tcp"
-    servername: "www.samsung.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI"
-      short-id: "0c519095"
-  - name: "🇮🇹 [BL] Сервер 6"
     type: ss
-    server: 57.131.27.21
-    port: 8388
-    password: "itzvpn@321"
-    cipher: "aes-256-gcm"
-  - name: "🇮🇹 [BL] Сервер 7"
-    type: ss
-    server: 202.50.253.63
+    server: 202.50.253.54
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇮🇹 [BL] Сервер 8"
+  - name: "🇮🇹 [BL] Сервер 6"
     type: ss
     server: 202.50.253.72
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇮🇹 [BL] Сервер 9"
+  - name: "🇮🇹 [BL] Сервер 7"
     type: ss
-    server: 202.50.253.18
+    server: 202.50.253.81
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇮🇹 [BL] Сервер 10"
+  - name: "🇮🇹 [BL] Сервер 8"
     type: ss
     server: 202.50.253.99
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇮🇹 [BL] Сервер 11"
+  - name: "🇮🇹 [BL] Сервер 9"
     type: ss
-    server: 202.50.253.36
+    server: 202.50.253.63
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"

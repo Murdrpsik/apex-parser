@@ -1,28 +1,29 @@
 proxies:
-  - name: "🇱🇹 [WL] Сервер 1"
+  - name: "🇱🇹 [WL/CF] Сервер 1"
     type: vless
-    server: 5.188.150.156
-    port: 48213
-    uuid: "8a1690bf-8392-451b-a2f2-ef84a7bde4b2"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "profitscheck.com"
-    client-fingerprint: "qq"
+    server: 185.237.219.224
+    port: 8443
+    uuid: "bf14dc50-e9f2-49fd-8642-620446edeafb"
+    network: "ws"
+    servername: "v5-4b5.pages.dev"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "vUqDEx0U33StHVKNQz11H_FsuwVmfqwUZlRNv0zmvzY"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "v5-4b5.pages.dev"
   - name: "🇱🇹 [BL] Сервер 2"
     type: vless
-    server: 45.66.165.39
+    server: 144.31.243.187
     port: 443
-    uuid: "d94fc5c6-f0b6-4e7a-ade3-bafd43207d0e"
+    uuid: "b3d99426-0dd3-495a-aad7-a2885a0804b6"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "lit.shtormovoy.online"
+    servername: "70033cc8.con.rasterparcel.tech"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "MDzfJtPzT4Iteq30yms-40mcTASRBo1rk4OE1ezWk28"
-      short-id: "58d4f2b939438e47"
+      public-key: "PAqGM0sKOwWkHhhI8UKztzThI1V7o994ZwD6V8qYd0s"
+      short-id: "5823fa569cc01687"

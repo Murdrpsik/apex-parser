@@ -1,19 +1,6 @@
 proxies:
   - name: "🇰🇷 [BL] Сервер 1"
     type: vless
-    server: 151.245.106.49
-    port: 2053
-    uuid: "97b915bb-f536-4565-8044-8c11b6cf8fd7"
-    network: "tcp"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY"
-      short-id: "c78cf8492031bfb0"
-  - name: "🇰🇷 [BL] Сервер 2"
-    type: vless
     server: 43.164.191.170
     port: 443
     uuid: "db906786-8c49-4b17-9182-cea680ef954d"
@@ -26,17 +13,17 @@ proxies:
       path: "/kw7x2mq9"
       headers:
         Host: "krd.80782636.xyz"
-  - name: "🇰🇷 [BL/CF] Сервер 3"
+  - name: "🇰🇷 [BL] Сервер 2"
     type: vless
-    server: 131.186.22.95
-    port: 8443
-    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
+    server: krd.80782636.xyz
+    port: 443
+    uuid: "db906786-8c49-4b17-9182-cea680ef954d"
     network: "ws"
-    servername: "senflarelink-node-il65vh.pages.dev"
+    servername: "krd.80782636.xyz"
     client-fingerprint: "chrome"
     udp: true
     tls: true
     ws-opts:
-      path: "/flow="
+      path: "/kw7x2mq9"
       headers:
-        Host: "senflarelink-node-il65vh.pages.dev"
+        Host: "krd.80782636.xyz"

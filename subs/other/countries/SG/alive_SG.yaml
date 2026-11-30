@@ -1,33 +1,45 @@
 proxies:
   - name: "🇸🇬 [WL] Сервер 1"
     type: vless
-    server: 88.216.66.7
-    port: 8443
-    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
-    network: "ws"
-    servername: "speed.dulacloud.store"
+    server: 147.93.173.45
+    port: 10444
+    uuid: "75c5f51b-d548-4eab-a26e-aa10fc3dbc7b"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "video.yandex.ru"
     client-fingerprint: "chrome"
     udp: true
     tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "speed.dulacloud.store"
+    reality-opts:
+      public-key: "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo"
+      short-id: "8debcf36f1cc69ff"
   - name: "🇸🇬 [WL] Сервер 2"
     type: vless
-    server: 88.216.67.7
-    port: 8443
-    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
-    network: "ws"
-    servername: "speed.dulacloud.store"
+    server: 147.93.173.45
+    port: 10444
+    uuid: "75c5f51b-d548-4eab-a26e-aa10fc3dbc7b"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "video.yandex.ru"
     client-fingerprint: "chrome"
     udp: true
     tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "speed.dulacloud.store"
+    reality-opts:
+      public-key: "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo"
+      short-id: "8debcf36f1cc69ff"
   - name: "🇸🇬 [BL] Сервер 3"
+    type: vless
+    server: 103.106.229.177
+    port: 21004
+    uuid: "67952583-8572-42e1-943d-0602794f885b"
+    network: "tcp"
+    servername: "www.cloudflare.com"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
+      short-id: "4e0418d648f86141"
+  - name: "🇸🇬 [BL] Сервер 4"
     type: vless
     server: 5.34.177.164
     port: 443
@@ -41,295 +53,7 @@ proxies:
     reality-opts:
       public-key: "cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA"
       short-id: "b2efed6d157e7bb0"
-  - name: "🇸🇬 [BL/CF] Сервер 4"
-    type: vless
-    server: 188.164.248.61
-    port: 443
-    uuid: "099244b9-2168-4dbd-870e-cbbe9d6eb573"
-    network: "ws"
-    servername: "whitecreeper.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/proxyip=ProxyIP.SG.CMLiussss.Net"
-      headers:
-        Host: "whitecreeper.pages.dev"
   - name: "🇸🇬 [BL] Сервер 5"
-    type: vless
-    server: 103.106.229.177
-    port: 21004
-    uuid: "67952583-8572-42e1-943d-0602794f885b"
-    network: "tcp"
-    servername: "www.cloudflare.com"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
-      short-id: "4e0418d648f86141"
-  - name: "🇸🇬 [BL] Сервер 6"
-    type: vless
-    server: 510.150333.xyz
-    port: 21001
-    uuid: "67952583-8572-42e1-943d-0602794f885b"
-    network: "tcp"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
-      short-id: "a51c3ccb2320024a"
-  - name: "🇸🇬 [BL] Сервер 7"
-    type: vless
-    server: 89.116.161.7
-    port: 8443
-    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
-    network: "ws"
-    servername: "speed.dulacloud.store"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "speed.dulacloud.store"
-  - name: "🇸🇬 [BL] Сервер 8"
-    type: vless
-    server: 154.194.0.7
-    port: 8443
-    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
-    network: "ws"
-    servername: "speed.dulacloud.store"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "speed.dulacloud.store"
-  - name: "🇸🇬 [BL] Сервер 9"
-    type: vless
-    server: 104.254.140.7
-    port: 8443
-    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
-    network: "ws"
-    servername: "speed.dulacloud.store"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "speed.dulacloud.store"
-  - name: "🇸🇬 [BL] Сервер 10"
-    type: vless
-    server: 45.12.30.7
-    port: 8443
-    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
-    network: "ws"
-    servername: "speed.dulacloud.store"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "speed.dulacloud.store"
-  - name: "🇸🇬 [BL] Сервер 11"
-    type: vless
-    server: 164.38.155.7
-    port: 8443
-    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
-    network: "ws"
-    servername: "speed.dulacloud.store"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "speed.dulacloud.store"
-  - name: "🇸🇬 [BL] Сервер 12"
-    type: vless
-    server: 185.158.133.7
-    port: 8443
-    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
-    network: "ws"
-    servername: "speed.dulacloud.store"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "speed.dulacloud.store"
-  - name: "🇸🇬 [BL] Сервер 13"
-    type: vless
-    server: 185.225.195.7
-    port: 8443
-    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
-    network: "ws"
-    servername: "speed.dulacloud.store"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "speed.dulacloud.store"
-  - name: "🇸🇬 [BL] Сервер 14"
-    type: vless
-    server: 74.49.214.7
-    port: 8443
-    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
-    network: "ws"
-    servername: "speed.dulacloud.store"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "speed.dulacloud.store"
-  - name: "🇸🇬 [BL] Сервер 15"
-    type: vless
-    server: 185.135.9.7
-    port: 8443
-    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
-    network: "ws"
-    servername: "speed.dulacloud.store"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "speed.dulacloud.store"
-  - name: "🇸🇬 [BL] Сервер 16"
-    type: vless
-    server: 155.46.213.7
-    port: 8443
-    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
-    network: "ws"
-    servername: "speed.dulacloud.store"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "speed.dulacloud.store"
-  - name: "🇸🇬 [BL] Сервер 17"
-    type: vless
-    server: 80.93.202.7
-    port: 8443
-    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
-    network: "ws"
-    servername: "speed.dulacloud.store"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "speed.dulacloud.store"
-  - name: "🇸🇬 [BL] Сервер 18"
-    type: vless
-    server: 45.131.7.7
-    port: 8443
-    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
-    network: "ws"
-    servername: "speed.dulacloud.store"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "speed.dulacloud.store"
-  - name: "🇸🇬 [BL] Сервер 19"
-    type: vless
-    server: 89.116.250.7
-    port: 8443
-    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
-    network: "ws"
-    servername: "speed.dulacloud.store"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "speed.dulacloud.store"
-  - name: "🇸🇬 [BL] Сервер 20"
-    type: vless
-    server: 45.135.235.7
-    port: 8443
-    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
-    network: "ws"
-    servername: "speed.dulacloud.store"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "speed.dulacloud.store"
-  - name: "🇸🇬 [BL] Сервер 21"
-    type: vless
-    server: 5.10.244.7
-    port: 8443
-    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
-    network: "ws"
-    servername: "speed.dulacloud.store"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "speed.dulacloud.store"
-  - name: "🇸🇬 [BL] Сервер 22"
-    type: vless
-    server: 171.22.130.69
-    port: 443
-    uuid: "85a2710a-2436-4233-a4f4-164c77cb8fc9"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "7.festroku.online"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "QI_uuIxv9ihWJW_etAKVwGF6h8qK15W4RTr21tILhHo"
-      short-id: "3081aaff8f8800c1"
-  - name: "🇸🇬 [BL] Сервер 23"
-    type: vless
-    server: 194.233.67.103
-    port: 2053
-    uuid: "100cfbe2-afd5-40cf-84df-063b010ee759"
-    network: "tcp"
-    servername: "www.apple.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "un_9X4oh5ODWIcXl_jiuUaox4XOJE7oZpSPWGb46tRI"
-      short-id: "07a66150eac3db28"
-  - name: "🇸🇬 [BL] Сервер 24"
-    type: vless
-    server: 140.245.113.33
-    port: 443
-    uuid: "f4ca59b2-767d-3425-8dfc-95a96a0e6802"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "learn.microsoft.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY"
-      short-id: "c940a3b6d60b8611"
-  - name: "🇸🇬 [BL] Сервер 25"
     type: vless
     server: 146.235.18.14
     port: 47776
@@ -343,77 +67,62 @@ proxies:
     reality-opts:
       public-key: "-8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM"
       short-id: "d819a4be9016"
-  - name: "🇸🇬 [BL] Сервер 26"
+  - name: "🇸🇬 [BL] Сервер 6"
     type: vless
-    server: 141.193.213.21
-    port: 8443
-    uuid: "4d8d9640-7cc7-4c55-ba54-6ce0d1709541"
-    network: "ws"
-    servername: "matrix.learnpodedu.com"
+    server: 194.233.67.103
+    port: 2053
+    uuid: "100cfbe2-afd5-40cf-84df-063b010ee759"
+    network: "tcp"
+    servername: "www.apple.com"
     client-fingerprint: "chrome"
     udp: true
     tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "matrix.learnpodedu.com"
-  - name: "🇸🇬 [BL] Сервер 27"
+    reality-opts:
+      public-key: "un_9X4oh5ODWIcXl_jiuUaox4XOJE7oZpSPWGb46tRI"
+      short-id: "07a66150eac3db28"
+  - name: "🇸🇬 [BL] Сервер 7"
     type: vless
     server: 47.84.226.221
     port: 443
     uuid: "49b91402-f8e3-4390-9d7b-b7eddc2684a4"
-    network: "tcp"
+    network: "raw"
     flow: "xtls-rprx-vision"
     servername: "www.samsung.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
       public-key: "gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo"
       short-id: "e1c483f9d4437d42"
-  - name: "🇸🇬 [BL] Сервер 28"
+  - name: "🇸🇬 [BL] Сервер 8"
     type: vless
-    server: 188.42.145.7
-    port: 8443
-    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
+    server: 139.162.27.96
+    port: 2096
+    uuid: "6e59d5c5-7aa3-4c36-a4c4-e3b899525ed2"
     network: "ws"
-    servername: "speed.dulacloud.store"
+    servername: "free-server.techsonic.dev"
     client-fingerprint: "chrome"
     udp: true
     tls: true
     ws-opts:
-      path: "/"
+      path: "/free-server.techsonic.dev"
       headers:
-        Host: "speed.dulacloud.store"
-  - name: "🇸🇬 [BL] Сервер 29"
+        Host: "free-server.techsonic.dev"
+  - name: "🇸🇬 [BL] Сервер 9"
     type: vless
-    server: 139.64.235.7
-    port: 8443
-    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
-    network: "ws"
-    servername: "speed.dulacloud.store"
+    server: 37.221.76.116
+    port: 2089
+    uuid: "e1eaef08-e4ff-4843-9926-c0c84a034bad"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
     client-fingerprint: "chrome"
     udp: true
     tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "speed.dulacloud.store"
-  - name: "🇸🇬 [BL] Сервер 30"
-    type: vless
-    server: 154.211.8.7
-    port: 8443
-    uuid: "7967bf59-57e3-4cde-9898-527b0fe60022"
-    network: "ws"
-    servername: "speed.dulacloud.store"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "speed.dulacloud.store"
-  - name: "🇸🇬 [BL] Сервер 31"
+    reality-opts:
+      public-key: "oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34"
+      short-id: "deccc6fac1ddb0ff"
+  - name: "🇸🇬 [BL] Сервер 10"
     type: vless
     server: 206.206.78.36
     port: 443
@@ -427,145 +136,31 @@ proxies:
     reality-opts:
       public-key: "UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ"
       short-id: "133a3f10a1581047"
-  - name: "🇸🇬 [BL/CF] Сервер 32"
+  - name: "🇸🇬 [BL] Сервер 11"
     type: vless
-    server: 146.235.22.161
+    server: 140.245.113.33
     port: 443
-    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
-    network: "ws"
-    servername: "vp58.cc.cd"
+    uuid: "f4ca59b2-767d-3425-8dfc-95a96a0e6802"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "learn.microsoft.com"
     client-fingerprint: "chrome"
     udp: true
     tls: true
+    reality-opts:
+      public-key: "tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY"
+      short-id: "c940a3b6d60b8611"
+  - name: "🇸🇬 [BL] Сервер 12"
+    type: vmess
+    server: 149.88.23.207
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    cipher: "auto"
+    alterId: 0
+    network: "tcp"
     ws-opts:
       path: "/"
-      headers:
-        Host: "vp58.cc.cd"
-  - name: "🇸🇬 [BL/CF] Сервер 33"
-    type: vless
-    server: 43.134.187.97
-    port: 8443
-    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
-    network: "ws"
-    servername: "senflarelink-node-2ott2x.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/flow="
-      headers:
-        Host: "senflarelink-node-2ott2x.pages.dev"
-  - name: "🇸🇬 [BL/CF] Сервер 34"
-    type: vless
-    server: 85.206.161.209
-    port: 443
-    uuid: "20e565e1-3858-40bf-94e8-4ec9624fc985"
-    network: "ws"
-    servername: "wallweb8.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "wallweb8.pages.dev"
-  - name: "🇸🇬 [BL/CF] Сервер 35"
-    type: vless
-    server: 156.224.76.205
-    port: 443
-    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
-    network: "ws"
-    servername: "vp10.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vp10.pages.dev"
-  - name: "🇸🇬 [BL/CF] Сервер 36"
-    type: vless
-    server: 31.56.227.253
-    port: 443
-    uuid: "20e565e1-3858-40bf-94e8-4ec9624fc985"
-    network: "ws"
-    servername: "wallweb8.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "wallweb8.pages.dev"
-  - name: "🇸🇬 [BL/CF] Сервер 37"
-    type: vless
-    server: 103.232.94.154
-    port: 443
-    uuid: "20e565e1-3858-40bf-94e8-4ec9624fc985"
-    network: "ws"
-    servername: "wallweb8.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "wallweb8.pages.dev"
-  - name: "🇸🇬 [BL/CF] Сервер 38"
-    type: vless
-    server: 5.223.95.244
-    port: 8443
-    uuid: "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
-    network: "ws"
-    servername: "mohammad38526.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "mohammad38526.pages.dev"
-  - name: "🇸🇬 [BL/CF] Сервер 39"
-    type: vless
-    server: 161.118.250.135
-    port: 443
-    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
-    network: "ws"
-    servername: "vp58.cc.cd"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vp58.cc.cd"
-  - name: "🇸🇬 [BL/CF] Сервер 40"
-    type: vless
-    server: 206.189.95.233
-    port: 443
-    uuid: "24916ad0-847d-4522-9e17-f4347dee57fd"
-    network: "ws"
-    servername: "kv.074167.xyz"
-    client-fingerprint: "random"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "kv.074167.xyz"
-  - name: "🇸🇬 [BL/CF] Сервер 41"
-    type: vless
-    server: 161.118.220.38
-    port: 443
-    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
-    network: "ws"
-    servername: "vp58.cc.cd"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-  - name: "🇸🇬 [BL] Сервер 42"
+  - name: "🇸🇬 [BL] Сервер 13"
     type: vmess
     server: 149.88.23.202
     port: 18000
