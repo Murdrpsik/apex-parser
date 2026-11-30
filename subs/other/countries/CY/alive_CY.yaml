@@ -1,6 +1,34 @@
 proxies:
   - name: "🇨🇾 [BL] Сервер 1"
     type: vless
+    server: 45.92.143.2
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "f309e0t.fi24.h1clayd.shop"
+    client-fingerprint: "safari"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU"
+      short-id: "6fddab1e1e358290"
+  - name: "🇨🇾 [BL] Сервер 2"
+    type: vless
+    server: 94.183.234.245
+    port: 443
+    uuid: "5de0c218-0138-45d8-94d2-c2c3f37a1a6d"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.bing.com"
+    client-fingerprint: "qq"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc"
+      short-id: "7f1e29593aa94ad1"
+  - name: "🇨🇾 [BL] Сервер 3"
+    type: vless
     server: 45.88.176.223
     port: 443
     uuid: "d73e3cdc-a80b-4e73-a11b-cc467d7a84f8"

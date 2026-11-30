@@ -1,21 +1,18 @@
 proxies:
   - name: "🇰🇿 [WL] Сервер 1"
     type: vless
-    server: 85.198.89.248
+    server: 45.8.98.88
     port: 443
-    uuid: "2b945ff2-9a39-40e8-9b4f-8582643f63e9"
-    network: "xhttp"
-    servername: "static.yandex.net"
+    uuid: "403eb770-0355-4406-be4a-4f73ffc83b71"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "stats.vk-portal.net"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ"
-      short-id: "c44bcdb731f12c41"
-    xhttp-opts:
-      path: "/api/v1/data"
-      host: "kz.x8lab.org"
-      mode: "auto"
+      public-key: "XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc"
+      short-id: "e76f536369f582ce"
   - name: "🇰🇿 [WL] Сервер 2"
     type: vless
     server: 185.99.96.81
@@ -32,7 +29,7 @@ proxies:
     type: vless
     server: 185.99.96.81
     port: 443
-    uuid: "b56d4606-cb16-0002-969f-8b770092e2a2"
+    uuid: "cc2332ab-4470-0002-9ca9-72d743b4b961"
     network: "ws"
     servername: "edgequote.comparecarprices.org"
     client-fingerprint: "firefox"
@@ -40,7 +37,90 @@ proxies:
     tls: true
     ws-opts:
       path: "/media/ws/"
-  - name: "🇰🇿 [BL] Сервер 4"
+  - name: "🇰🇿 [WL] Сервер 4"
+    type: vless
+    server: 5.35.89.180
+    port: 2083
+    uuid: "fb721937-6284-000a-9cbd-c3ba2cb66b4a"
+    network: "xhttp"
+    servername: "5-35-89-180.sslip.io"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/transport/xhttp"
+  - name: "🇰🇿 [BL] Сервер 5"
+    type: vless
+    server: 95.57.50.158
+    port: 443
+    uuid: "6ced1584-8340-47b1-a618-cf7c3b87f076"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "kz2.sky-vault.top"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0"
+      short-id: "ae64c9b46bff174a"
+  - name: "🇰🇿 [BL] Сервер 6"
+    type: vless
+    server: 5.35.89.180
+    port: 2083
+    uuid: "fb721937-6284-4892-9cbd-c3ba2cb66b4a"
+    network: "xhttp"
+    servername: "5-35-89-180.sslip.io"
+    client-fingerprint: "edge"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/transport/xhttp"
+      mode: "auto"
+  - name: "🇰🇿 [BL] Сервер 7"
+    type: vless
+    server: 5.180.27.134
+    port: 443
+    uuid: "fa906181-5d9b-4ff6-8a81-e6148ce4ece7"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "kz.koteika3528.dev"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "qljbddkyGqBkkOnPdvgw4s6HX_iyEUB2qesNM1qiFg0"
+      short-id: "36f3c7"
+  - name: "🇰🇿 [BL] Сервер 8"
+    type: vless
+    server: 138.16.200.248
+    port: 443
+    uuid: "7961285d-ede4-4548-841f-65cb7ed37bf9"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "kz1.stich.my"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU"
+      short-id: "305321c34191f1f3"
+  - name: "🇰🇿 [BL] Сервер 9"
+    type: vless
+    server: 179.236.129.184
+    port: 3443
+    uuid: "d1f5e425-5c73-4138-a061-c3cc38245eed"
+    network: "xhttp"
+    servername: "umac3566w7.hueproof.org"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "ZdAXfoMnDD9oDxVUKE_PnTF-j1p3sl95SsSYfWs5w3s"
+      short-id: "2628cf5f98e72500"
+    xhttp-opts:
+      path: "/ernr9085i"
+      host: "umac3566w7.hueproof.org"
+  - name: "🇰🇿 [BL] Сервер 10"
     type: vless
     server: 38.107.234.57
     port: 8443
@@ -51,7 +131,7 @@ proxies:
     tls: true
     ws-opts:
       path: "/vless/"
-  - name: "🇰🇿 [BL] Сервер 5"
+  - name: "🇰🇿 [BL] Сервер 11"
     type: vless
     server: 109.248.170.119
     port: 13447
@@ -64,110 +144,17 @@ proxies:
     reality-opts:
       public-key: "_0wM2ep44eAcrgf5PflKaBivknCWT6kMvQBQUoScCkE"
       short-id: "83"
-  - name: "🇰🇿 [BL] Сервер 6"
+  - name: "🇰🇿 [BL] Сервер 12"
     type: vless
-    server: 5.180.27.134
-    port: 443
-    uuid: "fa906181-5d9b-4ff6-8a81-e6148ce4ece7"
+    server: 83.229.15.59
+    port: 59873
+    uuid: "7548b727-a9fc-43d1-95b5-524f3aa4c546"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "kz.koteika3528.dev"
+    servername: "www.cloudflare.com"
     client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "qljbddkyGqBkkOnPdvgw4s6HX_iyEUB2qesNM1qiFg0"
-      short-id: "36f3c7"
-  - name: "🇰🇿 [BL] Сервер 7"
-    type: vless
-    server: 85.198.90.209
-    port: 443
-    uuid: "2b945ff2-9a39-40e8-9b4f-8582643f63e9"
-    network: "xhttp"
-    servername: "static.yandex.net"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ"
-      short-id: "c44bcdb731f12c41"
-    xhttp-opts:
-      path: "/api/v1/data"
-      host: "kz.x8lab.org"
-  - name: "🇰🇿 [BL] Сервер 8"
-    type: vless
-    server: 85.198.89.9
-    port: 443
-    uuid: "2b945ff2-9a39-40e8-9b4f-8582643f63e9"
-    network: "xhttp"
-    servername: "static.yandex.net"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ"
-      short-id: "c44bcdb731f12c41"
-    xhttp-opts:
-      path: "/api/v1/data"
-      host: "kz.x8lab.org"
-  - name: "🇰🇿 [BL] Сервер 9"
-    type: vless
-    server: 85.198.88.20
-    port: 443
-    uuid: "2b945ff2-9a39-40e8-9b4f-8582643f63e9"
-    network: "xhttp"
-    servername: "static.yandex.net"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ"
-      short-id: "c44bcdb731f12c41"
-    xhttp-opts:
-      path: "/api/v1/data"
-      host: "kz.x8lab.org"
-  - name: "🇰🇿 [BL] Сервер 10"
-    type: vless
-    server: 185.36.144.119
-    port: 443
-    uuid: "2b945ff2-9a39-40e8-9b4f-8582643f63e9"
-    network: "xhttp"
-    servername: "static.yandex.net"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ"
-      short-id: "c44bcdb731f12c41"
-    xhttp-opts:
-      path: "/api/v1/data"
-      host: "kz.x8lab.org"
-  - name: "🇰🇿 [BL] Сервер 11"
-    type: vless
-    server: 217.180.1.204
-    port: 443
-    uuid: "2b945ff2-9a39-40e8-9b4f-8582643f63e9"
-    network: "xhttp"
-    servername: "static.yandex.net"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ"
-      short-id: "c44bcdb731f12c41"
-    xhttp-opts:
-      path: "/api/v1/data"
-      host: "kz.x8lab.org"
-  - name: "🇰🇿 [BL] Сервер 12"
-    type: vless
-    server: 5.180.21.26
-    port: 443
-    uuid: "e6d056ff-9fdf-49ce-8368-5b3c9815187b"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "cdn642sik.rucdn.pro"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "VjlkrkeNT74SVwlIiCyubUzQYgrl0xXj7A07Mw2MoHc"
+      public-key: "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU"
+      short-id: "1f2519bb96e5589c"

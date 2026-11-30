@@ -1,5 +1,20 @@
 proxies:
-  - name: "🌐 [AI] Сервер 1"
+  - name: "🇫🇷 [AI] Сервер 1"
+    type: vless
+    server: 82.202.179.113
+    port: 443
+    uuid: "081fa8c0-724c-4b0a-aa76-6380ec91b387"
+    network: "grpc"
+    servername: "h5.smart-life.agency"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0"
+      short-id: "316d0a3751f3122d"
+    grpc-opts:
+      grpc-service-name: "google.storage.v2.Storage"
+  - name: "🇷🇺 [AI] Сервер 2"
     type: vless
     server: 159.194.229.179
     port: 443
@@ -13,59 +28,110 @@ proxies:
     reality-opts:
       public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
       short-id: "00000000"
-  - name: "🇩🇪 [AI] Сервер 2"
+  - name: "🇯🇵 [AI] Сервер 3"
     type: vless
-    server: 178.248.236.229
+    server: 5.188.3.173
     port: 443
-    uuid: "a71d6c6d-c95e-4ec1-a892-22e21733bf09"
+    uuid: "86786547-147f-4414-a846-9cde0e5fb0c3"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "144.hexdey.com"
+    servername: "edge-habarovsk.zalupa231313.shop"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "Oy2qH2q5DkJgT0mt0N3Ec48NzAUsI2YlulZlaavs1QI"
+      short-id: "def012"
+  - name: "🇷🇺 [AI] Сервер 4"
+    type: vless
+    server: 176.57.215.54
+    port: 37508
+    uuid: "ef02c262-77a0-429f-8b8f-9eb6ad18f8c0"
+    network: "grpc"
+    servername: "www.oracle.com"
     client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "_3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0"
-      short-id: "d05a120d3506d2cc"
-  - name: "🇳🇱 [AI] Сервер 3"
+      public-key: "_Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8"
+      short-id: "d3"
+  - name: "🇫🇮 [AI] Сервер 5"
     type: vless
-    server: 185.141.34.4
+    server: 2.26.89.19
     port: 443
-    uuid: "eb184e9e-822e-4c01-8bd8-e92b8fe41efb"
+    uuid: "b8bc7065-dc18-4a1a-a376-e7385012cce9"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "arjw1f6.4games.top"
+    servername: "assets-ms-38.ecom-ai-solutions.com"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "BEjAEAl6JXlv07JdKxakyb25Z2gCfTBTsOG3JQ6L6iA"
-      short-id: "48a9bac65754a80d"
-  - name: "🇫🇷 [AI] Сервер 4"
+      public-key: "nW0lYcH6WQFuN_CAOP4LKdZvIdxbuPWMLKxq-18KQBA"
+      short-id: "7ad73ab960ab7556"
+  - name: "🇺🇸 [AI] Сервер 6"
     type: vless
-    server: 82.47.1.240
+    server: 193.38.233.104
     port: 443
-    uuid: "d5ad49ab-e34c-49d2-ab1a-018db707e570"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "demo-us-east.livemusic.ac"
-    client-fingerprint: "qq"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "CUfIHVvZtTD1RlJabgO3S-G-6Gyp_jZc8CE1gQd8YyE"
-      short-id: "b0d86cfde3454d28"
-  - name: "🇲🇰 [AI] Сервер 5"
-    type: vless
-    server: 31.59.83.73
-    port: 443
-    uuid: "e55bffe8-4ffb-43e5-8e65-807c6010dc70"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "mk.global-cdn.org"
+    uuid: "09cf3270-bf1a-42fd-b70b-4b41a6ca25a3"
+    network: "grpc"
+    servername: "ru3.jetservaki.fit"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "BSPkA0yUFBZ7JS7rD69rLaTn_5QSAaPQZtO7HV_et30"
-      short-id: "b868b87c347a451e"
+      public-key: "nCK1qJAKqZ9B6Rw_Sc-MXjTi4eL0xFj-oJydCPWA2jY"
+      short-id: "35029f8f54e0a537"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇳🇱 [AI] Сервер 7"
+    type: vless
+    server: 171.22.183.156
+    port: 443
+    uuid: "09cf3270-bf1a-42fd-b70b-4b41a6ca25a3"
+    network: "grpc"
+    servername: "nl1.jetservaki.fit"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "qYmjDdoe-W9e55-Rs6u_G4HCHMk31G_qj0t1Q4_BcUg"
+      short-id: "884b938083b628d2"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇳🇱 [AI] Сервер 8"
+    type: vless
+    server: 89.248.65.78
+    port: 443
+    uuid: "291583e8-46e5-4ee8-b669-3628bb967c25"
+    network: "grpc"
+    servername: "user1.appstop.link"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "qwWVzpasDBoJmPK53Rw02cAdbY9ayCwkxA63oeMShQg"
+      short-id: "2d1d83bf4df4964b"
+    grpc-opts:
+      grpc-service-name: "stats"
+      grpc-mode: "gun"
+  - name: "🇳🇱 [AI] Сервер 9"
+    type: vless
+    server: 45.141.202.245
+    port: 443
+    uuid: "878d48c7-5179-4b9d-87f2-4a2d9153d9e9"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "ap.appstop.link"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "Xu2v9eYh-0BNBfI-BlcamRxbQEmu6jvFvX3uDfBVgkA"
+      short-id: "c9781a9df572e036"
+  - name: "🇨🇦 [AI] Сервер 10"
+    type: ss
+    server: 184.107.106.78
+    port: 8388
+    password: "itzvpn@321"
+    cipher: "aes-256-gcm"

@@ -7,9 +7,22 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "dash.syn2.online"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
       public-key: "2okfB1oMV1oQX1QZLbd_gQx4ZGtIDkP8KkELglZIBys"
       short-id: "accded3297"
+  - name: "🇦🇹 [BL/CF] Сервер 2"
+    type: vless
+    server: 171.22.130.152
+    port: 443
+    uuid: "054fc52d-defd-4e16-8477-a2b556d574e6"
+    network: "xhttp"
+    servername: "api-as.data-media-social.org"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/content/8c2246"
+      mode: "auto"

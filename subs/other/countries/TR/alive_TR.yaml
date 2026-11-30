@@ -1,6 +1,20 @@
 proxies:
   - name: "🇹🇷 [BL] Сервер 1"
     type: vless
+    server: 191.217.243.77
+    port: 8443
+    uuid: "d6f86ea2-e932-1b5c-aa54-e5203d42c173"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "charts.larchstatic.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw"
+      short-id: "165001f96060b6bd"
+  - name: "🇹🇷 [BL] Сервер 2"
+    type: vless
     server: 45.92.143.5
     port: 443
     uuid: "32161ae2-1a2d-4016-b765-0057247b366c"
@@ -12,3 +26,26 @@ proxies:
     reality-opts:
       public-key: "Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE"
       short-id: "246659a22149b0bf"
+  - name: "🇹🇷 [BL] Сервер 3"
+    type: vless
+    server: 38.17.64.6
+    port: 443
+    uuid: "32161ae2-1a2d-4016-b765-0057247b366c"
+    network: "tcp"
+    servername: "b2f3fet.tr2.h1clayd.click"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE"
+      short-id: "246659a22149b0bf"
+  - name: "🇹🇷 [BL] Сервер 4"
+    type: vless
+    server: 212.115.103.143
+    port: 443
+    uuid: "81fca083-427c-4832-b8c8-b6186ce544ee"
+    network: "tcp"
+    servername: "red.sorixset.ir"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true

@@ -10,56 +10,71 @@ proxies:
     tls: true
   - name: "🇨🇦 [BL] Сервер 2"
     type: vless
-    server: 66.163.113.9
-    port: 443
-    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
-    network: "tcp"
-    servername: "kuruish.org"
-    udp: true
-    tls: true
-  - name: "🇨🇦 [BL] Сервер 3"
-    type: vless
     server: 209.200.246.148
     port: 443
     uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
-  - name: "🇨🇦 [BL] Сервер 4"
+  - name: "🇨🇦 [BL] Сервер 3"
     type: vless
-    server: 184.107.179.150
-    port: 8443
-    uuid: "d3895603-3164-4003-b85c-70f171ab30b5"
+    server: 66.70.179.198
+    port: 2053
+    uuid: "54e63e71-e69e-4955-ad51-20b8dcb23587"
     network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.kpn.com"
+    servername: "www.google.com"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "FZvOenkKu_0DspnZA7Nc7xgWhR0_Z0MvqhntPqPchV4"
-      short-id: "40a4615253b8f75d"
+      public-key: "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU"
+      short-id: "d9706edfd06bbdd1"
+  - name: "🇨🇦 [BL] Сервер 4"
+    type: vless
+    server: 78.17.93.181
+    port: 6789
+    uuid: "4748fc40-2026-4d6a-a64d-5dba4f7f6ef8"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "orvexe.app"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "45XSrBkQt7S1y2XaD51M3dmF4MjBfIrg5vF-56EeeEw"
   - name: "🇨🇦 [BL] Сервер 5"
+    type: vless
+    server: 69.8.129.43
+    port: 443
+    uuid: "e1ce77dc-8bb4-4f53-a791-a93a0ab04f54"
+    network: "ws"
+    servername: "us1.1am.cc.cd"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/492fbb0e1ab5996d"
+      headers:
+        Host: "us1.1am.cc.cd"
+  - name: "🇨🇦 [BL] Сервер 6"
+    type: ss
+    server: 149.22.95.183
+    port: 443
+    password: "shadowsocks"
+    cipher: "aes-128-gcm"
+  - name: "🇨🇦 [BL/AI] Сервер 7"
     type: ss
     server: 184.107.106.78
     port: 8388
     password: "itzvpn@321"
     cipher: "aes-256-gcm"
-  - name: "🇨🇦 [BL] Сервер 6"
-    type: vmess
-    server: 134.195.196.211
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    cipher: "auto"
-    alterId: 0
-    network: "tcp"
-  - name: "🇨🇦 [BL] Сервер 7"
+  - name: "🇨🇦 [BL] Сервер 8"
     type: vmess
     server: 23.162.200.198
     port: 18000

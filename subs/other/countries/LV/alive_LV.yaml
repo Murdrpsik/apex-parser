@@ -1,5 +1,53 @@
 proxies:
-  - name: "🇱🇻 [BL] Сервер 1"
+  - name: "🇱🇻 [WL] Сервер 1"
+    type: vless
+    server: 188.72.112.1
+    port: 443
+    uuid: "9ec5a6c1-5f9e-45ec-94f0-07fa5969745c"
+    network: "xhttp"
+    servername: "ne.alpan.rushtaxi4.ru"
+    client-fingerprint: "edge"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/api/lte/caec7dc45078b81b49fef29a/"
+      host: "ne.alpan.rushtaxi4.ru"
+      mode: "packet-up"
+  - name: "🇱🇻 [WL] Сервер 2"
+    type: vless
+    server: 31.58.46.237
+    port: 2096
+    uuid: "8a8f65ab-e50c-4003-a05a-f4767166e334"
+    network: "grpc"
+    servername: "max.ru"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "-Dg4mGAAM5Lwe9ri7Bx5WlYdPBsyYJy-Pai2Z0FGlyc"
+      short-id: "afee962d"
+    grpc-opts:
+      grpc-service-name: "grpc2"
+  - name: "🇱🇻 [WL] Сервер 3"
+    type: trojan
+    server: 185.134.201.231
+    port: 2226
+    password: "tKWYgKbf02jpeWghapEWeJyaCSG0CeNN"
+    sni: "vkc9.secured-by-tenzo.sbs"
+    client-fingerprint: "edge"
+    udp: true
+  - name: "🇱🇻 [BL] Сервер 4"
+    type: vless
+    server: 194.156.117.6
+    port: 443
+    uuid: "5c22376c-beb2-441d-a5b6-cc91e996af49"
+    network: "grpc"
+    servername: "v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com"
+    udp: true
+    tls: true
+    grpc-opts:
+      grpc-service-name: "v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com"
+  - name: "🇱🇻 [BL] Сервер 5"
     type: vless
     server: 195.123.213.28
     port: 443
@@ -13,3 +61,16 @@ proxies:
     reality-opts:
       public-key: "NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo"
       short-id: "5c256336e3b673fa"
+  - name: "🇱🇻 [BL] Сервер 6"
+    type: vless
+    server: 46.247.41.18
+    port: 443
+    uuid: "81c91c05-179f-4b87-95ca-3306677fb310"
+    network: "grpc"
+    servername: "g-it-3.newdomainreska.beer"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    grpc-opts:
+      grpc-service-name: "g3x"
+      grpc-mode: "multi"

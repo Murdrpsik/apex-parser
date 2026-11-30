@@ -1,41 +1,17 @@
 proxies:
-  - name: "🇫🇮 [BL] Сервер 1"
+  - name: "🇵🇱 [WL] Сервер 1"
     type: trojan
-    server: 171.22.74.159
-    port: 56443
-    password: "5VuLBwLyypLp732j0PvFEJSF7qEf-Tfw"
-    sni: "chemws.cryposikel.ru"
-    client-fingerprint: "firefox"
-    udp: true
-    ws-opts:
-      path: "/trojan"
-  - name: "🇵🇱 [BL] Сервер 2"
-    type: trojan
-    server: 151.115.101.137
-    port: 443
-    password: "2LveMLnhVdVZGxMknLo46bpC3JVKq47N"
-    sni: "static.24ip.me"
-    client-fingerprint: "firefox"
-    udp: true
-  - name: "🇳🇱 [BL] Сервер 3"
-    type: trojan
-    server: msk-nl-102.marshonet.com
-    port: 8228
-    password: "G7YD13HhpbAdrL89PMAMXJK50u_314s-"
-    sni: "msk-nl-102.marshonet.com"
+    server: 185.86.147.171
+    port: 2223
+    password: "oek2a4E9bAqSgomASXFryor2TREFgVt3"
+    sni: "vkc9.secured-by-tenzo.sbs"
     client-fingerprint: "edge"
     udp: true
-    grpc-opts:
-      grpc-service-name: "trgrpc"
-      grpc-mode: "gun"
-  - name: "🇳🇱 [BL] Сервер 4"
+  - name: "🇱🇻 [WL] Сервер 2"
     type: trojan
-    server: 170.168.5.157
-    port: 8228
-    password: "G7YD13HhpbAdrL89PMAMXJK50u_314s-"
-    sni: "msk-nl-102.marshonet.com"
+    server: 185.134.201.231
+    port: 2226
+    password: "tKWYgKbf02jpeWghapEWeJyaCSG0CeNN"
+    sni: "vkc9.secured-by-tenzo.sbs"
     client-fingerprint: "edge"
     udp: true
-    grpc-opts:
-      grpc-service-name: "trgrpc"
-      grpc-mode: "gun"
