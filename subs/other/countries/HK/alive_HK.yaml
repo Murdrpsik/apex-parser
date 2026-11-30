@@ -1,28 +1,5 @@
 proxies:
-  - name: "🇭🇰 [BL] Сервер 1"
-    type: vless
-    server: 91.199.84.134
-    port: 443
-    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
-    network: "tcp"
-    servername: "kuruish.org"
-    udp: true
-    tls: true
-  - name: "🇭🇰 [BL] Сервер 2"
-    type: vless
-    server: 8.210.92.38
-    port: 443
-    uuid: "4fc9dc3d-0d57-49e7-9bc0-e323165241bf"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.ebay.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA"
-      short-id: "d78318845237d9a9"
-  - name: "🇭🇰 [BL/CF] Сервер 3"
+  - name: "🇭🇰 [BL/CF] Сервер 1"
     type: vless
     server: 185.206.171.66
     port: 8443
@@ -35,7 +12,7 @@ proxies:
       path: "/"
       headers:
         Host: "senflarelink-node-7uv.pages.dev"
-  - name: "🇭🇰 [BL] Сервер 4"
+  - name: "🇭🇰 [BL] Сервер 2"
     type: vless
     server: 38.207.178.28
     port: 20086
@@ -48,16 +25,43 @@ proxies:
     tls: true
     reality-opts:
       public-key: "fSVnXtIce23KOtqQjDuwRkNCM3mvWlva7bPNMfODv04"
-  - name: "🇭🇰 [BL] Сервер 5"
+  - name: "🇭🇰 [BL] Сервер 3"
     type: vless
     server: 210.0.244.192
     port: 443
     uuid: "bce79198-02ad-498a-82a1-cbf913a70bf3"
     network: "tcp"
     servername: "cloudflare.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
       public-key: "GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw"
       short-id: "d9f3337cac6cfb"
+  - name: "🇭🇰 [BL/CF] Сервер 4"
+    type: vless
+    server: 154.40.61.186
+    port: 8443
+    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
+    network: "ws"
+    servername: "senflarelink-node-wj1gsa.pages.dev"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "%2Fflow%3Dfp%3Dchrome"
+      headers:
+        Host: "senflarelink-node-wj1gsa.pages.dev"
+  - name: "🇭🇰 [BL] Сервер 5"
+    type: vless
+    server: 204.115.18.143
+    port: 443
+    uuid: "e55bffe8-4ffb-43e5-8e65-807c6010dc70"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "hk01.static-s3.org"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "l2LZUHHMVVbZwaIhBlMr-Vdpfo7I6_oFyOQdgZywOjI"
+      short-id: "2fa9b0474b689aff"

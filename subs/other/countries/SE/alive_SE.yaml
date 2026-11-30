@@ -1,16 +1,160 @@
 proxies:
   - name: "🇸🇪 [WL] Сервер 1"
     type: vless
-    server: 188.225.77.71
-    port: 443
-    uuid: "faf6b8af-e741-4ef5-b1e2-25a3f413cc8e"
-    network: "raw"
-    flow: "xtls-rprx-vision-udp443"
-    servername: "spb2.b2ai.top"
-    client-fingerprint: "random"
+    server: 177.3.250.255
+    port: 2083
+    uuid: "d58b56b8-a79d-4259-8f7c-f7669d573bc4"
+    network: "grpc"
+    servername: "login.vk.com"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
-  - name: "🇸🇪 [BL] Сервер 2"
+    reality-opts:
+      public-key: "Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU"
+      short-id: "58c5b3ee013bdc8f"
+    grpc-opts:
+      grpc-service-name: "grpc-health-check"
+      grpc-mode: "gun"
+  - name: "🇸🇪 [WL] Сервер 2"
+    type: vless
+    server: 88.216.130.144
+    port: 8450
+    uuid: "d5e69da7-9f77-4998-9326-c18f15301489"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "se-edge.airlinesvpn.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "Q7sxkYZI8_spO92K6SQ1uRRhol1jsKLGGEH8I3n1dGk"
+      short-id: "dfcaa73fff344242"
+  - name: "🇸🇪 [WL] Сервер 3"
+    type: trojan
+    server: 177.3.250.36
+    port: 2084
+    password: "8VeC-yh3BZ3Y_NQqPB5NaZQeNJKAsxbC"
+    sni: "login.vk.com"
+    client-fingerprint: "chrome"
+    udp: true
+    grpc-opts:
+      grpc-service-name: "grpc-health-check"
+      grpc-mode: "gun"
+  - name: "🇸🇪 [WL/CF] Сервер 4"
+    type: vless
+    server: 185.237.219.224
+    port: 8443
+    uuid: "bf14dc50-e9f2-49fd-8642-620446edeafb"
+    network: "ws"
+    servername: "v5-4b5.pages.dev"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "v5-4b5.pages.dev"
+  - name: "🇸🇪 [WL/CF] Сервер 5"
+    type: vless
+    server: 185.58.115.45
+    port: 443
+    uuid: "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962"
+    network: "ws"
+    servername: "app-base-njw3ky.pages.dev"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/ws?ip=185.58.115.45:443"
+      headers:
+        Host: "app-base-njw3ky.pages.dev"
+  - name: "🇸🇪 [BL] Сервер 6"
+    type: vless
+    server: 188.72.112.2
+    port: 443
+    uuid: "7e97f067-aebe-4251-a0e3-5eeaabdced61"
+    network: "xhttp"
+    servername: "cdnok.b2ai.top"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/api/v1/telemetry/call/"
+      host: "cdnok.b2ai.top"
+      mode: "packet-up"
+  - name: "🇸🇪 [BL] Сервер 7"
+    type: vless
+    server: 31.207.7.181
+    port: 8443
+    uuid: "55ba7b31-b0eb-4362-9c9b-fc53b0a53fab"
+    network: "xhttp"
+    servername: "se2.setlocation.top"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "lya2dqMRkfYPsewu8xXFBIa9t8bbAcOKbHOcvZekpVw"
+      short-id: "8d26268c8aae812c"
+    xhttp-opts:
+      path: "/"
+      mode: "auto"
+  - name: "🇸🇪 [BL] Сервер 8"
+    type: vless
+    server: 87.121.105.99
+    port: 443
+    uuid: "d94fc5c6-f0b6-4e7a-ade3-bafd43207d0e"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "swe-two.shtormovoy.online"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "f8uc-yb0_jMk5uhnZSks7PdgyQzDTTef5UsrdOoWLHI"
+      short-id: "58c22cbe0349450a"
+  - name: "🇸🇪 [BL] Сервер 9"
+    type: vless
+    server: 48.102.139.171
+    port: 443
+    uuid: "d94fc5c6-f0b6-4e7a-ade3-bafd43207d0e"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "swe-one.shtormovoy.online"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "PamDI45iRlLo7v3uhGl_7Uu2M3ougSZrBWV2KgsCcEo"
+      short-id: "85aa61bb16f3d4c0"
+  - name: "🇸🇪 [BL] Сервер 10"
+    type: vless
+    server: game2.stich.my
+    port: 8444
+    uuid: "7961285d-ede4-4548-841f-65cb7ed37bf9"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "game2.stich.my"
+    client-fingerprint: "qq"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "h16vbQ_IBohiTlEVzz1oEZBf63peHSTbhQ3sJuQO-Vw"
+      short-id: "eab3935b74dd7756"
+  - name: "🇸🇪 [BL] Сервер 11"
+    type: vless
+    server: 83.166.237.124
+    port: 8444
+    uuid: "7961285d-ede4-4548-841f-65cb7ed37bf9"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "game2.stich.my"
+    client-fingerprint: "qq"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "h16vbQ_IBohiTlEVzz1oEZBf63peHSTbhQ3sJuQO-Vw"
+      short-id: "eab3935b74dd7756"
+  - name: "🇸🇪 [BL] Сервер 12"
     type: vless
     server: 31.77.144.255
     port: 8444
@@ -25,23 +169,7 @@ proxies:
       short-id: "635a76c25a4b1820"
     xhttp-opts:
       path: "/xh"
-  - name: "🇸🇪 [BL] Сервер 3"
-    type: vless
-    server: 31.207.7.181
-    port: 8443
-    uuid: "55ba7b31-b0eb-4362-9c9b-fc53b0a53fab"
-    network: "xhttp"
-    servername: "se2.setlocation.top"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "lya2dqMRkfYPsewu8xXFBIa9t8bbAcOKbHOcvZekpVw"
-      short-id: "8d26268c8aae812c"
-    xhttp-opts:
-      path: "/26248d10d830"
-      mode: "auto"
-  - name: "🇸🇪 [BL] Сервер 4"
+  - name: "🇸🇪 [BL] Сервер 13"
     type: vless
     server: 138.124.86.230
     port: 48115
@@ -53,7 +181,37 @@ proxies:
     tls: true
     grpc-opts:
       grpc-service-name: "138-124-86-230-sslip-io"
-  - name: "🇸🇪 [BL] Сервер 5"
+  - name: "🇸🇪 [BL] Сервер 14"
+    type: vless
+    server: 2.56.120.58
+    port: 443
+    uuid: "5c9c01b2-91dd-44d9-90de-318e9c94308d"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "addons.mozilla.org"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "6eTNHX_npN0Aque_9DzrUuEAG9l3BPwYYWHCYj4v-2U"
+      short-id: "fa25a553"
+  - name: "🇸🇪 [BL] Сервер 15"
+    type: vless
+    server: 187.54.12.144
+    port: 8443
+    uuid: "ccfe4701-f831-4531-b189-41c17a610824"
+    network: "xhttp"
+    servername: "addons.mozilla.org"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "NoLIbCssob6T9HvprXBoNoYsZyDN650OViyAMePwp1c"
+      short-id: "54cd1667f48828f9"
+    xhttp-opts:
+      path: "/api"
+      mode: "auto"
+  - name: "🇸🇪 [BL] Сервер 16"
     type: vless
     server: 150.241.75.79
     port: 443
@@ -67,7 +225,7 @@ proxies:
     reality-opts:
       public-key: "bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ"
       short-id: "6ba85179e30d4fc2"
-  - name: "🇸🇪 [BL] Сервер 6"
+  - name: "🇸🇪 [BL] Сервер 17"
     type: vless
     server: 13.51.167.89
     port: 443
@@ -81,3 +239,59 @@ proxies:
     reality-opts:
       public-key: "yMYWijK43WMI0voEhf7EEPvZCjo0vtCPoQibqqPlGn4"
       short-id: "7c4e91ab"
+  - name: "🇸🇪 [BL] Сервер 18"
+    type: vless
+    server: 150.241.87.52
+    port: 443
+    uuid: "ecc0e60a-f2cc-4266-8353-b228df89730a"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "pl.galacticworld.online"
+    client-fingerprint: "qq"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4"
+  - name: "🇸🇪 [BL] Сервер 19"
+    type: vless
+    server: 31.77.111.11
+    port: 43439
+    uuid: "03446511-2806-4fc0-b02f-f10d2d3a33c6"
+    network: "grpc"
+    servername: "cdn.higames.ru"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "b4n1pcO8ST3JkGtj8YymXVrW17LEe2EHec5wY7hMMR4"
+      short-id: "ae99c61853e8a6ae"
+    grpc-opts:
+      grpc-service-name: "streaming"
+  - name: "🇸🇪 [BL] Сервер 20"
+    type: vless
+    server: 144.31.179.240
+    port: 2053
+    uuid: "87438aed-8cb5-4542-95e3-42b0d7fbb8ef"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.samsung.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y"
+      short-id: "cc981b746a300649"
+  - name: "🇸🇪 [BL] Сервер 21"
+    type: vless
+    server: 94.185.83.38
+    port: 443
+    uuid: "cc7ae966-65a4-0002-968e-55ea6906f20d"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "brointelengence.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY"
+      short-id: "1c3e8241a8743df9"

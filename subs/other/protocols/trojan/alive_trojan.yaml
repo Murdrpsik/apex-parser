@@ -1,40 +1,16 @@
 proxies:
-  - name: "🇺🇸 [WL/CF] Сервер 1"
+  - name: "🇸🇪 [WL] Сервер 1"
     type: trojan
-    server: 82.27.116.181
-    port: 443
-    password: "b95ed9ae-517c-4905-b051-b8873c99a1b6"
-    sni: "jszzlanand.pages.dev"
-    udp: true
-    ws-opts:
-      path: "%252F%253Fed%253D2048"
-      headers:
-        Host: "jszzlanand.pages.dev"
-  - name: "🇺🇸 [WL/CF] Сервер 2"
-    type: trojan
-    server: 82.27.116.181
-    port: 443
-    password: "b95ed9ae-517c-4905-b051-b8873c99a1b6"
-    sni: "jszzlanand.pages.dev"
+    server: 177.3.250.36
+    port: 2084
+    password: "8VeC-yh3BZ3Y_NQqPB5NaZQeNJKAsxbC"
+    sni: "login.vk.com"
     client-fingerprint: "chrome"
     udp: true
-    ws-opts:
-      path: "/?ed=2048"
-      headers:
-        Host: "jszzlanand.pages.dev"
-  - name: "🇺🇸 [WL/CF] Сервер 3"
-    type: trojan
-    server: 82.27.116.181
-    port: 443
-    password: "b95ed9ae-517c-4905-b051-b8873c99a1b6"
-    sni: "jszzlanand.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    ws-opts:
-      path: "/?ed=2048"
-      headers:
-        Host: "jszzlanand.pages.dev"
-  - name: "🇮🇳 [WL/CF] Сервер 4"
+    grpc-opts:
+      grpc-service-name: "grpc-health-check"
+      grpc-mode: "gun"
+  - name: "🇮🇳 [WL/CF] Сервер 2"
     type: trojan
     server: 103.111.114.87
     port: 443
@@ -44,7 +20,7 @@ proxies:
     udp: true
     ws-opts:
       path: "/"
-  - name: "🇮🇱 [WL/CF] Сервер 5"
+  - name: "🇮🇱 [WL/CF] Сервер 3"
     type: trojan
     server: 185.239.48.154
     port: 8443
