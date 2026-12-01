@@ -1,15 +1,17 @@
 proxies:
   - name: "🇧🇷 [BL] Сервер 1"
     type: vless
-    server: 103.119.15.175
-    port: 443
-    uuid: "89be587f-0e93-4c67-822e-98ad0a56c29e"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.amazon.com"
+    server: b37.jetstoreapp.ru
+    port: 37812
+    uuid: "366d045b-511c-416f-8083-f469fcd58d1a"
+    network: "grpc"
+    servername: "br.jetstoreapp.ru"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "vQgrNIQTmbTIqtauDixzp2ePvd-aK_zlTctIDRPk3wQ"
-      short-id: "ce90a4459f024897"
+      public-key: "TYP2sKeM2Qmw79MSWgrsPuU2f4B0-p7pv9DX4N7tkV0"
+      short-id: "5ccea3d9736f71d6"
+    grpc-opts:
+      grpc-service-name: "1591dda31035"
+      grpc-mode: "gun"

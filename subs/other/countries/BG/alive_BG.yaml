@@ -1,18 +1,5 @@
 proxies:
-  - name: "🇧🇬 [WL] Сервер 1"
-    type: vless
-    server: 87.229.34.231
-    port: 6789
-    uuid: "4748fc40-2026-4d6a-a64d-5dba4f7f6ef8"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "orvexe.app"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "45XSrBkQt7S1y2XaD51M3dmF4MjBfIrg5vF-56EeeEw"
-  - name: "🇧🇬 [BL] Сервер 2"
+  - name: "🇧🇬 [BL] Сервер 1"
     type: vless
     server: 195.123.226.21
     port: 443
@@ -26,7 +13,35 @@ proxies:
     reality-opts:
       public-key: "rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo"
       short-id: "77bb0d07bddbc832"
+  - name: "🇧🇬 [BL] Сервер 2"
+    type: vless
+    server: 194.147.88.91
+    port: 20116
+    uuid: "cc84e386-b814-4cc8-bef1-a0732da9a6b3"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "betmenvpn.store"
+    client-fingerprint: "edge"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA"
+      short-id: "c8ac2d3510a3907b"
   - name: "🇧🇬 [BL] Сервер 3"
+    type: vless
+    server: 170.168.43.28
+    port: 443
+    uuid: "cc84e386-b814-4cc8-bef1-a0732da9a6b3"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "betmenvpn.store"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA"
+      short-id: "c8ac2d3510a3907b"
+  - name: "🇧🇬 [BL] Сервер 4"
     type: vless
     server: 213.183.53.49
     port: 8465
@@ -38,32 +53,3 @@ proxies:
     tls: true
     ws-opts:
       path: "/ws"
-      headers:
-        Host: "packs.plumstatic.com"
-  - name: "🇧🇬 [BL] Сервер 4"
-    type: vless
-    server: 170.168.43.28
-    port: 443
-    uuid: "cc84e386-b814-4cc8-bef1-a0732da9a6b3"
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    servername: "betmenvpn.store"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA"
-      short-id: "c8ac2d3510a3907b"
-  - name: "🇧🇬 [BL] Сервер 5"
-    type: vless
-    server: 185.120.136.187
-    port: 8443
-    uuid: "ee77291e-68c9-4eb8-8da0-53fe8350077d"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "bunny.net"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "92bt1gYq9EAz3SSOtKDrmqnbetNcaStEDicwrFg0_Rc"

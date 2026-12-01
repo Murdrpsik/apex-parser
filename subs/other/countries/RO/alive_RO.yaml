@@ -1,12 +1,51 @@
 proxies:
   - name: "🇷🇴 [BL] Сервер 1"
     type: vless
+    server: 188.225.78.4
+    port: 443
+    uuid: "71d9c5bf-6bc3-400b-807e-6b4eb04a1dc3"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "ru15.cloud-metrica.ru"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "OYVtWnqVgPRCwPtEjE9pWX-iy_fdXtuDn1DfkvsXNB0"
+  - name: "🇷🇴 [BL] Сервер 2"
+    type: vless
+    server: 188.225.44.50
+    port: 443
+    uuid: "71d9c5bf-6bc3-400b-807e-6b4eb04a1dc3"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "edge.cloud-metrica.ru"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "NiUsL7f8tuEUltpr9UC98fnZQs510PlQDCCi32WbgAA"
+  - name: "🇷🇴 [BL] Сервер 3"
+    type: vless
+    server: 188.225.35.106
+    port: 443
+    uuid: "71d9c5bf-6bc3-400b-807e-6b4eb04a1dc3"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "s1.lorecloude.ru"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "j24Zqrhxhglb-3dMUZu6V5YTbXEvxN1lhmtpwA7iLH0"
+  - name: "🇷🇴 [BL] Сервер 4"
+    type: vless
     server: 103.76.130.155
     port: 443
     uuid: "09cf3270-bf1a-42fd-b70b-4b41a6ca25a3"
     network: "grpc"
     servername: "ge1.jetservaki.fit"
-    client-fingerprint: "firefox"
+    client-fingerprint: "safari"
     udp: true
     tls: true
     reality-opts:
@@ -14,7 +53,21 @@ proxies:
       short-id: "884b938083b628d2"
     grpc-opts:
       grpc-service-name: "grpc"
-  - name: "🇷🇴 [BL] Сервер 2"
+  - name: "🇷🇴 [BL] Сервер 5"
+    type: vless
+    server: 81.180.93.75
+    port: 858
+    uuid: "240cb330-efc6-4d06-b5de-eb5fa8c7cc47"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "mobile.telekom.ro"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE"
+      short-id: "b25fad35f7a026d8"
+  - name: "🇷🇴 [BL] Сервер 6"
     type: vless
     server: 46.28.67.55
     port: 443
