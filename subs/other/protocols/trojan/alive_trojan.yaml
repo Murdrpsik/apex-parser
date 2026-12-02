@@ -1,13 +1,27 @@
 proxies:
-  - name: "🇳🇱 [BL] Сервер 1"
+  - name: "🇷🇺 [WL] Сервер 1"
     type: trojan
-    server: 195.137.226.81
-    port: 2087
-    password: "QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ"
-    sni: "gtavi.xelviro.ir"
-    client-fingerprint: "firefox"
+    server: 185.86.147.19
+    port: 9443
+    password: "JQAkQKV4VSpPU_u-2_8LEra8K0vL71gS"
+    sni: "www.cenza.cloud"
+    client-fingerprint: "edge"
     udp: true
-    ws-opts:
-      path: "/wss"
-      headers:
-        Host: "gtavi.xelviro.ir"
+  - name: "🇸🇪 [WL] Сервер 2"
+    type: trojan
+    server: 177.3.250.36
+    port: 2084
+    password: "t6dwk90Y0UM0gvAa6FRL6um2vAMULY_f"
+    sni: "login.vk.com"
+    client-fingerprint: "chrome"
+    udp: true
+    grpc-opts:
+      grpc-service-name: "grpc-health-check"
+  - name: "🇳🇱 [BL] Сервер 3"
+    type: trojan
+    server: 152.89.29.103
+    port: 8443
+    password: "G9Mt7a1zffmM-62m8Damhz80Y95vUqqP"
+    sni: "nl.cishosts.org"
+    client-fingerprint: "safari"
+    udp: true

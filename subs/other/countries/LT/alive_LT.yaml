@@ -1,40 +1,87 @@
 proxies:
-  - name: "🇱🇹 [WL] Сервер 1"
+  - name: "🇱🇹 [BL] Сервер 1"
     type: vless
-    server: 88.216.127.48
+    server: 2.152.87.142
     port: 443
-    uuid: "ae110488-2586-4390-962e-fed4a1b9df82"
-    network: "grpc"
-    servername: "app.tronglob5.net"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "catalog.media.v2.Chunk"
-      grpc-mode: "gun"
-  - name: "🇱🇹 [WL] Сервер 2"
-    type: vless
-    server: 88.216.127.48
-    port: 443
-    uuid: "ae110488-2586-4390-962e-fed4a1b9df82"
-    network: "grpc"
-    servername: "app.tronglob5.net"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    grpc-opts:
-      grpc-service-name: "catalog.media.v2.Chunk"
-  - name: "🇱🇹 [BL] Сервер 3"
-    type: vless
-    server: 188.214.129.133
-    port: 443
-    uuid: "ae110488-2586-4390-962e-fed4a1b9df82"
-    network: "tcp"
+    uuid: "c749851d-0872-5c91-9454-42e3519ec1e8"
+    network: "raw"
     flow: "xtls-rprx-vision"
-    servername: "app.streamru15.net"
-    client-fingerprint: "edge"
+    servername: "as202831.network"
+    client-fingerprint: "qq"
     udp: true
     tls: true
     reality-opts:
-      public-key: "bkKOiMl4vnU10lZSEEL0Uj5dqKKNXW8I2t86Fo9sVmw"
-      short-id: "7594d4e0"
+      public-key: "B0ENx-COUyjG8dT22uTeNZQSnJ8IfTuaA9c1Lc5z01E"
+      short-id: "5e7b1ebd"
+  - name: "🇱🇹 [BL] Сервер 2"
+    type: vless
+    server: 31.76.83.28
+    port: 443
+    uuid: "0cfba3b9-17fb-4411-adff-d4d9d7902a70"
+    network: "grpc"
+    servername: "lt.point.cookie-line.cc"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "GEdaG9SYtib6PMEFY-kJktgbD0sd0FMFNzOgvSV1P1k"
+      short-id: "ef44f8b49e663417"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇱🇹 [BL] Сервер 3"
+    type: vless
+    server: lt.point.cookie-line.cc
+    port: 443
+    uuid: "0cfba3b9-17fb-4411-adff-d4d9d7902a70"
+    network: "grpc"
+    servername: "lt.point.cookie-line.cc"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "GEdaG9SYtib6PMEFY-kJktgbD0sd0FMFNzOgvSV1P1k"
+      short-id: "ef44f8b49e663417"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+      grpc-mode: "multi"
+  - name: "🇱🇹 [BL] Сервер 4"
+    type: vless
+    server: 8e6bb6t.lt4.h1clayd.click
+    port: 443
+    uuid: "cc7e05d4-33de-4fc5-862b-391484e5ae28"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "8e6bb6t.lt4.h1clayd.click"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "fHff09fvQeBpw3zczO4b0vWU2MH26Da9LUb4qhVEPho"
+      short-id: "9c145a27121cb35b"
+  - name: "🇱🇹 [BL] Сервер 5"
+    type: vless
+    server: 144.31.243.187
+    port: 443
+    uuid: "b3d99426-0dd3-495a-aad7-a2885a0804b6"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "70033cc8.con.rasterparcel.tech"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "PAqGM0sKOwWkHhhI8UKztzThI1V7o994ZwD6V8qYd0s"
+      short-id: "5823fa569cc01687"
+  - name: "🇱🇹 [BL] Сервер 6"
+    type: vless
+    server: bdc5a0t.lt1.h1clayd.click
+    port: 443
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    network: "tcp"
+    servername: "bdc5a0t.lt1.h1clayd.click"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo"
+      short-id: "0b7a02ad3ef5b4e3"

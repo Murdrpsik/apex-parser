@@ -1,17 +1,11 @@
 proxies:
   - name: "🇧🇷 [BL] Сервер 1"
-    type: vless
-    server: b37.jetstoreapp.ru
-    port: 37812
-    uuid: "366d045b-511c-416f-8083-f469fcd58d1a"
-    network: "grpc"
-    servername: "br.jetstoreapp.ru"
-    client-fingerprint: "firefox"
-    udp: true
+    type: vmess
+    server: 103.14.27.207
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    cipher: "auto"
+    alterId: 0
+    network: "tcp"
+    servername: "xmfhlpy.com"
     tls: true
-    reality-opts:
-      public-key: "TYP2sKeM2Qmw79MSWgrsPuU2f4B0-p7pv9DX4N7tkV0"
-      short-id: "5ccea3d9736f71d6"
-    grpc-opts:
-      grpc-service-name: "1591dda31035"
-      grpc-mode: "gun"

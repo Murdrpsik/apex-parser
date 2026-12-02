@@ -1,18 +1,18 @@
 proxies:
-  - name: "🇭🇰 [WL] Сервер 1"
+  - name: "🇭🇰 [BL] Сервер 1"
     type: vless
-    server: 168.113.141.103
-    port: 443
-    uuid: "d6f86ea2-e932-1b5b-aa54-e5203d42c173"
+    server: no.cloudbai.bond
+    port: 12960
+    uuid: "5084f2b7-ebe1-4a8d-857a-559a9343fbb9"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "charts.larchstatic.com"
-    client-fingerprint: "random"
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw"
-      short-id: "165001f96060b6bd"
+      public-key: "ePOhpMPbSyTZ2nrQHnvA9UEvOhX7Rm50jJ92Ldhe0gw"
+      short-id: "f1d06fbb"
   - name: "🇭🇰 [BL] Сервер 2"
     type: vless
     server: 103.238.227.211
@@ -27,67 +27,19 @@ proxies:
       short-id: "eb9539689690d35c"
   - name: "🇭🇰 [BL] Сервер 3"
     type: vless
-    server: 31.59.74.120
-    port: 6789
-    uuid: "4748fc40-2026-4d6a-a64d-5dba4f7f6ef8"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "orvexe.app"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "45XSrBkQt7S1y2XaD51M3dmF4MjBfIrg5vF-56EeeEw"
-  - name: "🇭🇰 [BL] Сервер 4"
-    type: vless
-    server: 85.189.89.161
-    port: 20087
-    uuid: "2e4adfb0-96ff-4dcc-8a7d-a9833472dcb1"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.ebay.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "6LTR8g6loBKuQU4_ClXBcNJ0RGYAv7DLoXlCRiYLjwA"
-  - name: "🇭🇰 [BL] Сервер 5"
-    type: vless
-    server: 112.119.146.104
-    port: 443
-    uuid: "6d56436c-150d-11f0-b0c8-f23c913c8d2b"
-    network: "tcp"
-    servername: "download.windowsupdate.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo"
-  - name: "🇭🇰 [BL] Сервер 6"
-    type: vless
-    server: e1043905-tokio0-tpkogt-1ryup.hk2.hyhuawei.com
-    port: 443
-    uuid: "3ee091ca-ab9c-11ef-a791-f23c9164ca5d"
-    network: "tcp"
-    servername: "download.windowsupdate.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo"
-  - name: "🇭🇰 [BL] Сервер 7"
-    type: vless
-    server: a736eb68-tmb1c0-tpkh0c-1r7od.hk2.hyhuawei.com
-    port: 443
-    uuid: "6d56436c-150d-11f0-b0c8-f23c913c8d2b"
+    server: free.fugui.lol
+    port: 54075
+    uuid: "1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9"
     network: "raw"
-    servername: "download.windowsupdate.com"
+    flow: "xtls-rprx-vision"
+    servername: "swdist.apple.com"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo"
-  - name: "🇭🇰 [BL] Сервер 8"
+      public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
+      short-id: "fa514b83"
+  - name: "🇭🇰 [BL] Сервер 4"
     type: vless
     server: 38.207.178.28
     port: 20086
@@ -100,130 +52,71 @@ proxies:
     tls: true
     reality-opts:
       public-key: "fSVnXtIce23KOtqQjDuwRkNCM3mvWlva7bPNMfODv04"
+  - name: "🇭🇰 [BL] Сервер 5"
+    type: vless
+    server: 8.210.92.38
+    port: 443
+    uuid: "4fc9dc3d-0d57-49e7-9bc0-e323165241bf"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.ebay.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA"
+      short-id: "d78318845237d9a9"
+  - name: "🇭🇰 [BL] Сервер 6"
+    type: vless
+    server: 8.217.1.203
+    port: 8443
+    uuid: "8b17beac-b143-447d-aa68-14cbb121a602"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38"
+      short-id: "0bf55f64"
+  - name: "🇭🇰 [BL] Сервер 7"
+    type: vless
+    server: hk3n.wxgqlfx.vip
+    port: 35193
+    uuid: "35cbae61-ee10-4cb9-abb8-4950b35e9851"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE"
+      short-id: "e8daed2d"
+  - name: "🇭🇰 [BL/CF] Сервер 8"
+    type: vless
+    server: 185.206.171.66
+    port: 8443
+    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
+    network: "ws"
+    servername: "senflarelink-node-7uv.pages.dev"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "senflarelink-node-7uv.pages.dev"
   - name: "🇭🇰 [BL] Сервер 9"
     type: vless
-    server: 91.199.84.134
-    port: 443
-    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
-    network: "tcp"
-    servername: "kuruish.org"
-    udp: true
-    tls: true
-  - name: "🇭🇰 [BL] Сервер 10"
-    type: vless
-    server: 45.136.14.186
-    port: 20087
-    uuid: "fcc6c010-c16f-43d4-a190-698584051101"
+    server: uhu834jwe.hk-node.552213.xyz
+    port: 20000
+    uuid: "6cdc1a00-e9e7-4ef2-8d53-541688f9324c"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "www.amazon.com"
-    client-fingerprint: "firefox"
+    servername: "access.baswaredev.com"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "WSBXvKYNzPjC4qzW1ZA4fgAwkKHpdwg215YRhiWCZnQ"
-  - name: "🇭🇰 [BL] Сервер 11"
-    type: vless
-    server: 119.28.90.128
-    port: 443
-    uuid: "e1be6941-0667-469c-9224-6f34adb549ba"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "dl.google.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "qzoG-cG8dG_C1T2tsWnWgooE9eekntARY0fVGIyg4Fg"
-      short-id: "c11a9913"
-  - name: "🇭🇰 [BL/AI] Сервер 12"
-    type: vless
-    server: 45.152.64.77
-    port: 20087
-    uuid: "01816c53-3f30-47d6-923a-1b76aaf8a133"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.amazon.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "gH9zGoyk29-Evj9KNcD_YFZJSuVh7AC_gp0I44rmqEM"
-  - name: "🇭🇰 [BL/AI] Сервер 13"
-    type: vless
-    server: 45.152.64.55
-    port: 20087
-    uuid: "0418c0bb-101b-4974-a62b-1b5dae7749ac"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "aws.amazon.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "1dUWjcbtjv24fyObEYLGJL8c17YYoC4MseN0xbGvLGU"
-  - name: "🇭🇰 [BL/AI] Сервер 14"
-    type: vless
-    server: 85.189.89.168
-    port: 20087
-    uuid: "0c38a108-ce01-478a-bb0d-7e8d7956a3a2"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.paypal.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "HsjWALtbHmbLiZo-u8gXc1ESXfBy-qBt8GYgaXPNWHc"
-  - name: "🇭🇰 [BL/AI] Сервер 15"
-    type: vless
-    server: 38.207.177.206
-    port: 20087
-    uuid: "628cd8f8-ee09-4e79-8f3b-d7e8787a1d88"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.paypal.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "lXnyL6nDhuuADH9PltHYIFDjlQrJFP67EsbLYfcJywM"
-  - name: "🇭🇰 [BL/AI] Сервер 16"
-    type: vless
-    server: 38.147.173.119
-    port: 20087
-    uuid: "9eb3cf97-89f0-4817-a56a-1ea9e0d20f2c"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.ebay.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "S9NY4MTQ4_TcYT3RvdUERbDW6Dfn74ba1qQ7rtyV-3E"
-  - name: "🇭🇰 [BL/AI] Сервер 17"
-    type: vless
-    server: 45.136.14.83
-    port: 20087
-    uuid: "e1ab22b4-3f79-4dd3-99d9-75da82ca2544"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.ebay.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "T_X2XQ4_LG38ueptBYxfFTKBen10UYm2ntePnuZ8F2o"
-  - name: "🇭🇰 [BL/AI] Сервер 18"
-    type: vless
-    server: 85.189.89.191
-    port: 20087
-    uuid: "fa2db24a-e5cc-45e4-a035-6558b333a4f8"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.paypal.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "3ZUIYcvud5o3yOyR8C0tTHgw4oZeiLIHeQj1RZ_CoEA"
+      public-key: "l5ojauVwrOl4iNiX9mjrn1V6s5b9roQdzMWt1XJcYmg"
+      short-id: "6f2adf66"

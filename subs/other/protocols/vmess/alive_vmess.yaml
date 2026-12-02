@@ -9,7 +9,38 @@ proxies:
     network: "tcp"
     servername: "xmfhlpy.com"
     tls: true
-  - name: "🇺🇸 [BL] Сервер 2"
+  - name: "🇩🇪 [WL] Сервер 2"
+    type: vmess
+    server: 185.177.229.95
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    cipher: "auto"
+    alterId: 0
+    network: "tcp"
+    servername: "xmfhlpy.com"
+    tls: true
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "xmfhlpy.com"
+  - name: "🇺🇸 [BL] Сервер 3"
+    type: vmess
+    server: 38.91.107.49
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    cipher: "auto"
+    alterId: 0
+    network: "tcp"
+  - name: "🇨🇦 [BL] Сервер 4"
+    type: vmess
+    server: 23.162.200.198
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    cipher: "auto"
+    alterId: 0
+    network: "tcp"
+    servername: "23.162.200.198"
+  - name: "🇺🇸 [BL] Сервер 5"
     type: vmess
     server: 84.17.41.2
     port: 18000
@@ -17,60 +48,20 @@ proxies:
     cipher: "auto"
     alterId: 0
     network: "tcp"
-    servername: "US032021.ssgreen.org"
-    ws-opts:
-      path: "/wes"
-      headers:
-        Host: "US032021.ssgreen.org"
-  - name: "🇺🇸 [BL] Сервер 3"
-    type: vmess
-    server: 162.251.60.97
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    cipher: "auto"
-    alterId: 0
-    network: "tcp"
-    servername: "xmfhlpy.com"
-    tls: true
-  - name: "🇬🇧 [BL] Сервер 4"
-    type: vmess
-    server: 142.202.51.42
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    cipher: "auto"
-    alterId: 0
-    network: "tcp"
-    servername: "xmfhlpy.com"
-    tls: true
-    ws-opts:
-      path: "/"
-  - name: "🇦🇹 [BL] Сервер 5"
-    type: vmess
-    server: 154.47.19.225
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    cipher: "auto"
-    alterId: 0
-    network: "tcp"
-    servername: "xmfhlpy.com"
-    tls: true
+    servername: "84.17.41.2"
   - name: "🇺🇸 [BL] Сервер 6"
     type: vmess
-    server: 91.149.239.165
-    port: 443
-    uuid: "598395e6-f4e3-46fa-ba85-0a8e48c9d677"
-    cipher: "auto"
+    server: 67.220.85.46
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    cipher: "aes-128-gcm"
     alterId: 0
-    network: "ws"
-    servername: "cg1c14.waimaojd.com"
-    tls: true
+    network: "tcp"
     ws-opts:
-      path: "/api/v1/graphql"
-      headers:
-        Host: "cg1c14.waimaojd.com"
-  - name: "🇳🇱 [BL] Сервер 7"
+      path: "/"
+  - name: "🇺🇸 [BL] Сервер 7"
     type: vmess
-    server: 188.166.81.135
+    server: 172.111.36.126
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     cipher: "auto"
@@ -78,11 +69,9 @@ proxies:
     network: "tcp"
     servername: "xmfhlpy.com"
     tls: true
-    ws-opts:
-      path: "/"
-  - name: "🇫🇷 [BL] Сервер 8"
+  - name: "🇺🇸 [BL] Сервер 8"
     type: vmess
-    server: 23.162.152.127
+    server: 172.111.36.253
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     cipher: "auto"
@@ -92,21 +81,17 @@ proxies:
     tls: true
   - name: "🇺🇸 [BL] Сервер 9"
     type: vmess
-    server: 166.1.18.196
-    port: 443
-    uuid: "598395e6-f4e3-46fa-ba85-0a8e48c9d677"
+    server: 66.163.125.51
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     cipher: "auto"
     alterId: 0
-    network: "ws"
-    servername: "cg1c15.waimaojd.com"
+    network: "tcp"
+    servername: "xmfhlpy.com"
     tls: true
-    ws-opts:
-      path: "/api/v1/graphql"
-      headers:
-        Host: "cg1c15.waimaojd.com"
-  - name: "🇫🇷 [BL] Сервер 10"
+  - name: "🇺🇸 [BL] Сервер 10"
     type: vmess
-    server: 172.99.189.239
+    server: 23.150.152.65
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     cipher: "auto"
@@ -124,13 +109,9 @@ proxies:
     network: "tcp"
     servername: "xmfhlpy.com"
     tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "xmfhlpy.com"
-  - name: "🇺🇸 [BL] Сервер 12"
+  - name: "🇳🇱 [BL] Сервер 12"
     type: vmess
-    server: 162.251.61.46
+    server: 151.241.19.44
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     cipher: "auto"
@@ -140,7 +121,7 @@ proxies:
     tls: true
   - name: "🇺🇸 [BL] Сервер 13"
     type: vmess
-    server: 66.163.125.51
+    server: 172.111.36.137
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     cipher: "auto"
@@ -148,9 +129,9 @@ proxies:
     network: "tcp"
     servername: "xmfhlpy.com"
     tls: true
-  - name: "🇺🇸 [BL] Сервер 14"
+  - name: "🇸🇪 [BL] Сервер 14"
     type: vmess
-    server: 162.251.62.31
+    server: 62.93.166.184
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     cipher: "auto"
@@ -158,9 +139,11 @@ proxies:
     network: "tcp"
     servername: "xmfhlpy.com"
     tls: true
-  - name: "🇺🇸 [BL] Сервер 15"
+    ws-opts:
+      path: "/"
+  - name: "🇫🇷 [BL] Сервер 15"
     type: vmess
-    server: 162.251.62.44
+    server: 23.162.152.127
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     cipher: "auto"
@@ -168,9 +151,53 @@ proxies:
     network: "tcp"
     servername: "xmfhlpy.com"
     tls: true
-  - name: "🇺🇸 [BL] Сервер 16"
+  - name: "🇳🇱 [BL] Сервер 16"
+    type: vmess
+    server: 188.166.81.135
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    cipher: "auto"
+    alterId: 0
+    network: "tcp"
+    servername: "xmfhlpy.com"
+    tls: true
+  - name: "🇦🇹 [BL] Сервер 17"
+    type: vmess
+    server: 154.47.19.225
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    cipher: "auto"
+    alterId: 0
+    network: "tcp"
+    servername: "xmfhlpy.com"
+    tls: true
+  - name: "🇺🇸 [BL] Сервер 18"
     type: vmess
     server: 66.163.125.149
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    cipher: "auto"
+    alterId: 0
+    network: "tcp"
+    servername: "xmfhlpy.com"
+    tls: true
+  - name: "🇬🇧 [BL] Сервер 19"
+    type: vmess
+    server: 149.7.16.228
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    cipher: "auto"
+    alterId: 0
+    network: "tcp"
+    servername: "xmfhlpy.com"
+    tls: true
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "xmfhlpy.com"
+  - name: "🇧🇷 [BL] Сервер 20"
+    type: vmess
+    server: 103.14.27.207
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     cipher: "auto"
