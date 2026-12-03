@@ -1,157 +1,80 @@
 proxies:
-  - name: "🇬🇧 [AI] Сервер 1"
+  - name: "🇫🇮 [AI] Сервер 1"
     type: vless
-    server: 82.202.183.11
-    port: 443
-    uuid: "59c583be-e58b-4ca7-8fd3-23312c3ddf21"
+    server: 46.149.68.20
+    port: 2099
+    uuid: "482ae334-1152-4b69-bc9e-b797918e9a57"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "smart-api02.burevestnik.io"
+    servername: "sberbank.ru"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U"
+      short-id: "af6bd9c40ec3b19b"
+  - name: "🌐 [AI] Сервер 2"
+    type: vless
+    server: 159.194.229.179
+    port: 443
+    uuid: "de541dcc-653b-42a9-9609-ce3646cb81d1"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "static.rutube.ru"
+    client-fingerprint: "edge"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
+  - name: "🇩🇪 [AI] Сервер 3"
+    type: vless
+    server: 94.103.183.68
+    port: 10064
+    uuid: "9e42c913-9d18-46ba-8017-93bcd6fce6c2"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.github.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU"
+      short-id: "10e6b484e4ec"
+  - name: "🇷🇺 [AI] Сервер 4"
+    type: vless
+    server: 178.20.208.174
+    port: 443
+    uuid: "11f09daa-9895-49a3-b296-f2c636fa0c11"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "api.troyinc.tech"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "HAa7kh5Q2fGd79w4-RwvDRWvEpDZlXkCCE_ZicLwMWg"
+      short-id: "abaa"
+  - name: "🇦🇱 [AI] Сервер 5"
+    type: vless
+    server: 151.123.187.195
+    port: 443
+    uuid: "910135d0-9f6a-4ce5-a924-c7f79679215c"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "ai-coding.blue-orchard.org"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+  - name: "🇵🇱 [AI] Сервер 6"
+    type: vless
+    server: 157.22.192.226
+    port: 8445
+    uuid: "a39d759f-e24f-4be1-b6d4-2829c40a7621"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "cdn.pl9.h1clayd.click"
     client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI"
-  - name: "🇵🇱 [AI] Сервер 2"
-    type: vless
-    server: dasd930.yarkiye-okna-defiz.pro
-    port: 10492
-    uuid: "ce7a74f9-5f0c-401a-85e8-609400e84919"
-    network: "tcp"
-    servername: "passport.yandex.ru"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "tlIYt2dRs0sqU8AedGUiC3Q53BIlrjO6mfkxeNhRqVk"
-      short-id: "8235ba5709d2d4c6"
-  - name: "🇫🇮 [AI] Сервер 3"
-    type: vless
-    server: 5.42.99.7
-    port: 1443
-    uuid: "b3f07862-662a-4a8a-9858-e8f6638a021a"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "eh.vk.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "X9Md1KG2Li--JKWVjv9Xvz2TL8yjf8nYBlkQ-fqWtg4"
-  - name: "🇱🇻 [AI] Сервер 4"
-    type: vless
-    server: 45.11.26.4
-    port: 8443
-    uuid: "90ed3991-1c25-44e9-b03f-0b40a7a9dd90"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "ru.appstop.link"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "117ka9eg9EGHS9TEwYRQq4-20VVcKADARXD7KR4V1G4"
-      short-id: "8d71b4ac8cd9c553"
-  - name: "🇱🇻 [AI] Сервер 5"
-    type: vless
-    server: 193.68.67.70
-    port: 57304
-    uuid: "073d3af8-207c-4c11-b59e-cbd82b604c0f"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "lv-1.cutemedia.lol"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0"
-      short-id: "4c9499e6fc251e0c"
-  - name: "🇪🇪 [AI] Сервер 6"
-    type: vless
-    server: 178.130.46.218
-    port: 443
-    uuid: "04d06e4e-eb19-4f6f-8939-b50f093c3c3a"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "ne08.kubservice.icu"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "kHp8RolYMT9Wa5KJf6tA2uMWBp1ckYkWh_sfE7lLtGs"
-  - name: "🇩🇪 [AI] Сервер 7"
-    type: vless
-    server: 31.58.213.138
-    port: 2443
-    uuid: "eace6069-a907-499e-baae-6609074472f8"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "de2.hys.braidx.tech"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "gMkxxxFo7F0gLBe93tRyfDKFSH0YlfTFPd7X-fHfJ1s"
-      short-id: "abcded1950c35dcc"
-  - name: "🇵🇱 [AI] Сервер 8"
-    type: vless
-    server: 145.79.141.130
-    port: 3261
-    uuid: "7fa46e5b-ccaf-420e-be61-68be9e55819f"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "pl3-g75.wcloud.su"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "Sy4jpdfNrS3KAnES_Dv8kqJIpRWSDmFIu65b6kVFNnk"
-      short-id: "81ed8dbd61958c47"
-  - name: "🇷🇸 [AI] Сервер 9"
-    type: vless
-    server: 187.55.169.119
-    port: 443
-    uuid: "9ca17d35-a25b-4ac9-886c-3a614416ccf4"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "gnl7847.maxleshax.icu"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "SUhJ4k2qX791MtexRs-RYx8VkNbIZQoh_2S-j1qRsgA"
-      short-id: "58116b824e4487d0"
-  - name: "🇫🇮 [AI] Сервер 10"
-    type: vless
-    server: 193.223.106.67
-    port: 443
-    uuid: "a2b19e6d-1a73-407d-abb8-af939cc85669"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "planer.grani-gaming.shop"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "GwZSw_UNV7QA5fYmmATlRqASCKtMV9pWkeSgxB41tT8"
-      short-id: "91b7c3a4e6d2f058"
-  - name: "🇵🇱 [AI] Сервер 11"
-    type: vless
-    server: 45.66.15.253.sslip.io
-    port: 443
-    uuid: "b49ce097-461f-462f-bd00-177f2387bd51"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "146.59.3.116.sslip.io"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "i0fNscVaPIEq8BaIKEicE6Uz7ccXAMYuQMpRDD5-32U"
-      short-id: "41092990080671d2"
-  - name: "🇨🇦 [AI] Сервер 12"
-    type: ss
-    server: 184.107.106.78
-    port: 8388
-    password: "itzvpn@321"
-    cipher: "aes-256-gcm"
+      public-key: "KYtJJ_vpgfSod4XHA1vFE4_xe5nABx5_jel5P-asd2U"
+      short-id: "022706ea9525069e"

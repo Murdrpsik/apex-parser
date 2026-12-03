@@ -1,29 +1,46 @@
 proxies:
-  - name: "🇦🇲 [WL/CF] Сервер 1"
+  - name: "🇦🇲 [WL] Сервер 1"
     type: vless
-    server: 88.218.92.157
-    port: 8443
-    uuid: "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
-    network: "ws"
-    servername: "v2n4.11676767.xyz"
+    server: 88.218.94.135
+    port: 2053
+    uuid: "65e6ce01-105c-4c53-b93e-2a3a9b7ab631"
+    network: "grpc"
+    servername: "www.apple.com"
     client-fingerprint: "chrome"
     udp: true
     tls: true
-    ws-opts:
-      path: "/resource/topics"
-      headers:
-        Host: "v2n4.11676767.xyz"
-  - name: "🇦🇲 [BL] Сервер 2"
+    reality-opts:
+      public-key: "II3B4t8G_pXk56OuQO0x2UtXOU2WdazFfIElfnQCYGs"
+      short-id: "35f7730dd4269c5d"
+    grpc-opts:
+      grpc-service-name: "eclipse"
+      grpc-mode: "gun"
+  - name: "🇦🇲 [WL] Сервер 2"
     type: vless
-    server: 153.52.128.107
+    server: 88.218.94.135
+    port: 2053
+    uuid: "65e6ce01-105c-4c53-b93e-2a3a9b7ab631"
+    network: "grpc"
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "II3B4t8G_pXk56OuQO0x2UtXOU2WdazFfIElfnQCYGs"
+      short-id: "35f7730dd4269c5d"
+    grpc-opts:
+      grpc-service-name: "eclipse"
+  - name: "🇦🇲 [WL] Сервер 3"
+    type: vless
+    server: 88.218.92.113
     port: 443
-    uuid: "ccb8ff48-3934-4250-b4ec-bb76b95d154f"
+    uuid: "48ef1e11-090a-4079-aa3c-e2a36320ecfb"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "am1.fox-lisa.ru"
+    servername: "armenian-dream.justext.space"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "NaCZ-sS4poEbFwKmD7ePAVyc5OhHxsD9nkAStjXkoWs"
-      short-id: "027af64166562b09"
+      public-key: "AH8E2UtnifgXcpkqC9P9UZ6lOLMwl4KBetLjS4dp1wc"
+      short-id: "03a55323"
