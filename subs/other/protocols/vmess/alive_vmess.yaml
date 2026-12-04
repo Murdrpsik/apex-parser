@@ -9,17 +9,17 @@ proxies:
     network: "tcp"
     servername: "xmfhlpy.com"
     tls: true
-  - name: "🇨🇦 [BL] Сервер 2"
+  - name: "🇺🇸 [BL] Сервер 2"
     type: vmess
-    server: 134.195.196.211
+    server: 67.220.95.3
     port: 18000
     uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     cipher: "auto"
     alterId: 0
     network: "tcp"
-  - name: "🇺🇸 [BL] Сервер 3"
+  - name: "🇨🇦 [BL] Сервер 3"
     type: vmess
-    server: 38.91.107.49
+    server: 134.195.196.211
     port: 18000
     uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     cipher: "auto"
@@ -59,17 +59,7 @@ proxies:
     network: "tcp"
     ws-opts:
       path: "/"
-  - name: "🇸🇬 [BL] Сервер 7"
-    type: vmess
-    server: 149.88.23.202
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    cipher: "auto"
-    alterId: 0
-    network: "tcp"
-    ws-opts:
-      path: "/"
-  - name: "🇺🇸 [BL] Сервер 8"
+  - name: "🇺🇸 [BL] Сервер 7"
     type: vmess
     server: 67.220.85.46
     port: 18000
@@ -77,6 +67,15 @@ proxies:
     cipher: "auto"
     alterId: 0
     network: "tcp"
+  - name: "🇸🇬 [BL] Сервер 8"
+    type: vmess
+    server: 149.88.23.202
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    cipher: "auto"
+    alterId: 0
+    network: "tcp"
+    servername: "149.88.23.202"
   - name: "🇨🇦 [BL] Сервер 9"
     type: vmess
     server: 23.162.200.198
@@ -90,30 +89,9 @@ proxies:
       path: "/"
       headers:
         Host: "learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com"
-  - name: "🌐 [BL] Сервер 10"
+  - name: "🇫🇷 [BL] Сервер 10"
     type: vmess
-    server: 47.244.120.197
-    port: 44867
-    uuid: "845e6b08-2919-4290-ade0-5dc7dcea59ca"
-    cipher: "auto"
-    alterId: 0
-    network: "ws"
-    servername: "47.244.120.197"
-    ws-opts:
-      path: "/arki"
-      headers:
-        Host: "47.244.120.197"
-  - name: "🇭🇰 [BL] Сервер 11"
-    type: vmess
-    server: dog-us.kunlun01dns.com
-    port: 21011
-    uuid: "9464ca40-dd75-3742-a628-d931a9f413b2"
-    cipher: "auto"
-    alterId: 0
-    network: "tcp"
-  - name: "🇺🇸 [BL] Сервер 12"
-    type: vmess
-    server: 172.111.36.147
+    server: 172.99.189.239
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     cipher: "auto"
@@ -121,9 +99,9 @@ proxies:
     network: "tcp"
     servername: "xmfhlpy.com"
     tls: true
-  - name: "🇳🇱 [BL] Сервер 13"
+  - name: "🇺🇸 [BL] Сервер 11"
     type: vmess
-    server: 151.241.19.44
+    server: 172.111.36.123
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     cipher: "auto"

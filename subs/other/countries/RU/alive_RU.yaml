@@ -1,5 +1,5 @@
 proxies:
-  - name: "🇷🇺 [WL/AI] Сервер 1"
+  - name: "🇷🇺 [WL] Сервер 1"
     type: vless
     server: 159.194.229.179
     port: 443
@@ -7,11 +7,12 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "static.rutube.ru"
-    client-fingerprint: "edge"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
       public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
+      short-id: "00000000"
   - name: "🇷🇺 [WL/AI] Сервер 2"
     type: vless
     server: 159.194.229.179
@@ -25,59 +26,7 @@ proxies:
     tls: true
     reality-opts:
       public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
-      short-id: "00000000"
   - name: "🇷🇺 [WL] Сервер 3"
-    type: vless
-    server: 176.108.248.203
-    port: 9443
-    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.io.ozone.ru"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "im7-98zxWz_OGimQfeoN_Y5p1tAy8KoZCxOe2wOeWS4"
-  - name: "🇷🇺 [WL] Сервер 4"
-    type: vless
-    server: login-5.zanarod.pro
-    port: 443
-    uuid: "c72b9dcb-019f-4f5f-a5ec-ec449e271ef5"
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    servername: "login-5.zanarod.pro"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "UPNP-HfohtZYQ35VRxembJlIvHs4JAbzHjqQiYlzExE"
-      short-id: "ddbb19627e2b8271"
-  - name: "🇷🇺 [WL/CF] Сервер 5"
-    type: vless
-    server: ru1.meowcat.me
-    port: 443
-    uuid: "9a14a0b0-fe92-4d5e-aeb6-2367c8440207"
-    network: "xhttp"
-    servername: "ru1.meowcat.me"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    xhttp-opts:
-      path: "/3d1dff6cb6b2"
-      host: "ru1.meowcat.me"
-      mode: "auto"
-  - name: "🇷🇺 [WL] Сервер 6"
-    type: vless
-    server: 176.114.83.136
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    network: "raw"
-    servername: "qmhqtjkrnwqriwdqek.fcloudservices.site"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-  - name: "🇷🇺 [WL] Сервер 7"
     type: vless
     server: 200.169.179.233
     port: 443
@@ -89,19 +38,31 @@ proxies:
     tls: true
     grpc-opts:
       grpc-service-name: "mobile.api.Event"
-  - name: "🇷🇺 [WL] Сервер 8"
+  - name: "🇷🇺 [WL] Сервер 4"
     type: vless
-    server: 176.114.83.135
+    server: 82.202.138.92
     port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    network: "raw"
-    servername: "hhilnutrflfrukmlno.fcloudservices.site"
+    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "user-ru24.nfnpx.online"
     client-fingerprint: "firefox"
     udp: true
     tls: true
-  - name: "🇷🇺 [WL] Сервер 9"
-    type: ss
-    server: 90.156.203.62
-    port: 5112
-    password: "VVlAff77CnAU43Aoc5j15Y"
-    cipher: "chacha20-ietf-poly1305"
+    reality-opts:
+      public-key: "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30"
+      short-id: "ce4cd8d433634055"
+  - name: "🇷🇺 [WL] Сервер 5"
+    type: vless
+    server: 85.208.86.15
+    port: 443
+    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "user-ru24.nfnpx.online"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30"
+      short-id: "ce4cd8d433634055"

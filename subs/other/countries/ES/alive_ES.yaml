@@ -14,20 +14,6 @@ proxies:
       short-id: "81aa48dc17a132ee"
   - name: "🇪🇸 [BL] Сервер 2"
     type: vless
-    server: 145.249.109.248
-    port: 443
-    uuid: "85efb161-05b3-4329-a061-4a9acf11cd0c"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "mcsp.67resserv67.info"
-    client-fingerprint: "edge"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4"
-      short-id: "29455a3a790acbd0"
-  - name: "🇪🇸 [BL] Сервер 3"
-    type: vless
     server: 212.227.235.66
     port: 2053
     uuid: "06b21aa9-65fe-4896-b0b6-a72182e1ed8a"
@@ -39,7 +25,32 @@ proxies:
     reality-opts:
       public-key: "vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU"
       short-id: "385366c80310403d"
+  - name: "🇪🇸 [BL] Сервер 3"
+    type: vless
+    server: 145.249.109.248
+    port: 443
+    uuid: "85efb161-05b3-4329-a061-4a9acf11cd0c"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "mcsp.67resserv67.info"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4"
+      short-id: "29455a3a790acbd0"
   - name: "🇪🇸 [BL] Сервер 4"
+    type: vless
+    server: 194.87.45.118
+    port: 443
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    network: "tcp"
+    servername: "3146e2t.es15.h1clayd.shop"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04"
+      short-id: "3989d4c92a195470"
+  - name: "🇪🇸 [BL] Сервер 5"
     type: ss
     server: 108.181.121.170
     port: 443

@@ -1,23 +1,12 @@
 proxies:
   - name: "🇦🇹 [BL] Сервер 1"
     type: vless
-    server: 31.76.69.96
-    port: 443
-    uuid: "d038d3e0-dec3-42d7-bcc9-9ce49ded507a"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "av-forum-mirror-ppprrsv.s-keno.ru"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-  - name: "🇦🇹 [BL] Сервер 2"
-    type: vless
     server: 95.163.153.141
     port: 8443
     uuid: "04cbe9ea-9791-4195-827f-5d4cabbdba10"
     network: "xhttp"
     servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
@@ -25,17 +14,17 @@ proxies:
       short-id: "c9ea2355ddeab39b"
     xhttp-opts:
       path: "/"
-  - name: "🇦🇹 [BL] Сервер 3"
+  - name: "🇦🇹 [BL/AI] Сервер 2"
     type: vless
-    server: api.mediaroshcha.cc
-    port: 443
-    uuid: "6d6ea19b-a328-473d-ae22-6ee17092822a"
+    server: 153.52.79.93
+    port: 8443
+    uuid: "b7921e96-01b2-465b-a890-31981272acec"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "api.mediaroshcha.cc"
+    servername: "vandrel.cloud"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
-      short-id: "a8"
+      public-key: "cynncQk7kKzEQaExg-FN7pMqFaZPSXEi_Ggy7AXXmVg"
+      short-id: "3f8ad1"

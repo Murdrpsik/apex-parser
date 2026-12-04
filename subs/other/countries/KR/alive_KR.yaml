@@ -1,20 +1,6 @@
 proxies:
   - name: "🇰🇷 [BL] Сервер 1"
     type: vless
-    server: 168.113.141.180
-    port: 443
-    uuid: "d6f86ea2-e932-1b5f-aa54-e5203d42c173"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "charts.larchstatic.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw"
-      short-id: "165001f96060b6bd"
-  - name: "🇰🇷 [BL] Сервер 2"
-    type: vless
     server: 151.245.106.49
     port: 2053
     uuid: "97b915bb-f536-4565-8044-8c11b6cf8fd7"
@@ -26,16 +12,3 @@ proxies:
     reality-opts:
       public-key: "x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY"
       short-id: "c78cf8492031bfb0"
-  - name: "🇰🇷 [BL/CF] Сервер 3"
-    type: vless
-    server: 140.245.78.119
-    port: 8443
-    uuid: "b789f9f2-4c24-49f5-8c8d-d023b8777f3f"
-    network: "ws"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "senflarelink-node-4ov84o.pages.dev"
