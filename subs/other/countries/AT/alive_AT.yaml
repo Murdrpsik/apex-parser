@@ -1,50 +1,23 @@
 proxies:
   - name: "🇦🇹 [BL] Сервер 1"
     type: vless
-    server: 66.90.106.210
+    server: 31.76.69.96
     port: 443
-    uuid: "7af8ad56-33ce-4f3d-ad15-ef32a71d67f7"
+    uuid: "d038d3e0-dec3-42d7-bcc9-9ce49ded507a"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "dash.syn2.online"
-    client-fingerprint: "chrome"
+    servername: "av-forum-mirror-ppprrsv.s-keno.ru"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "2okfB1oMV1oQX1QZLbd_gQx4ZGtIDkP8KkELglZIBys"
-      short-id: "accded3297"
   - name: "🇦🇹 [BL] Сервер 2"
-    type: vless
-    server: velvet-ridge.justext.space
-    port: 2096
-    uuid: "af9471f2-9344-4d84-9fe1-72a264fde38e"
-    network: "tcp"
-    servername: "velvet-ridge.justext.space"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-  - name: "🇦🇹 [BL] Сервер 3"
-    type: vless
-    server: 195.133.88.165
-    port: 8443
-    uuid: "af9471f2-9344-4d84-9fe1-72a264fde38e"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "cdn.jsdelivr.net"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "j17SuE11NmoZ5fBLd0iIAWeNlO-qIhE1yeRSpCUnxwg"
-      short-id: "ebdc8f92b955fe00"
-  - name: "🇦🇹 [BL] Сервер 4"
     type: vless
     server: 95.163.153.141
     port: 8443
     uuid: "04cbe9ea-9791-4195-827f-5d4cabbdba10"
     network: "xhttp"
     servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
@@ -52,3 +25,17 @@ proxies:
       short-id: "c9ea2355ddeab39b"
     xhttp-opts:
       path: "/"
+  - name: "🇦🇹 [BL] Сервер 3"
+    type: vless
+    server: api.mediaroshcha.cc
+    port: 443
+    uuid: "6d6ea19b-a328-473d-ae22-6ee17092822a"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "api.mediaroshcha.cc"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"

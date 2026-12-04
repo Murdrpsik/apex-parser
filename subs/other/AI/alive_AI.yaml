@@ -1,19 +1,29 @@
 proxies:
-  - name: "🇫🇮 [AI] Сервер 1"
+  - name: "🇫🇷 [AI] Сервер 1"
     type: vless
-    server: 46.149.68.20
-    port: 2099
-    uuid: "482ae334-1152-4b69-bc9e-b797918e9a57"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "sberbank.ru"
-    client-fingerprint: "firefox"
+    server: 88.216.70.194
+    port: 9443
+    uuid: "c00e621e-4292-4800-a9e4-a0e6c3e32534"
+    network: "xhttp"
+    servername: "newmama.baklajann.ru"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U"
-      short-id: "af6bd9c40ec3b19b"
-  - name: "🌐 [AI] Сервер 2"
+    xhttp-opts:
+      path: "/"
+  - name: "🇫🇷 [AI] Сервер 2"
+    type: vless
+    server: 88.216.70.194
+    port: 9443
+    uuid: "c00e621e-4292-4800-a9e4-a0e6c3e32534"
+    network: "xhttp"
+    servername: "145.baklajann.ru"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/"
+  - name: "🇷🇺 [AI] Сервер 3"
     type: vless
     server: 159.194.229.179
     port: 443
@@ -26,55 +36,51 @@ proxies:
     tls: true
     reality-opts:
       public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
-  - name: "🇩🇪 [AI] Сервер 3"
-    type: vless
-    server: 94.103.183.68
-    port: 10064
-    uuid: "9e42c913-9d18-46ba-8017-93bcd6fce6c2"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.github.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU"
-      short-id: "10e6b484e4ec"
   - name: "🇷🇺 [AI] Сервер 4"
     type: vless
-    server: 178.20.208.174
+    server: 159.194.229.179
     port: 443
-    uuid: "11f09daa-9895-49a3-b296-f2c636fa0c11"
+    uuid: "de541dcc-653b-42a9-9609-ce3646cb81d1"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "api.troyinc.tech"
+    servername: "static.rutube.ru"
+    client-fingerprint: "edge"
     udp: true
     tls: true
     reality-opts:
-      public-key: "HAa7kh5Q2fGd79w4-RwvDRWvEpDZlXkCCE_ZicLwMWg"
-      short-id: "abaa"
-  - name: "🇦🇱 [AI] Сервер 5"
+      public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
+      short-id: "00000000"
+  - name: "🇵🇱 [AI] Сервер 5"
     type: vless
-    server: 151.123.187.195
+    server: 189.74.116.43
     port: 443
-    uuid: "910135d0-9f6a-4ce5-a924-c7f79679215c"
+    uuid: "6d6ea19b-a328-473d-ae22-6ee17092822a"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "ai-coding.blue-orchard.org"
+    servername: "api.oblachnyservis.cc"
     client-fingerprint: "firefox"
     udp: true
     tls: true
-  - name: "🇵🇱 [AI] Сервер 6"
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+  - name: "🇺🇸 [AI] Сервер 6"
     type: vless
-    server: 157.22.192.226
-    port: 8445
-    uuid: "a39d759f-e24f-4be1-b6d4-2829c40a7621"
+    server: 95.169.9.188
+    port: 42127
+    uuid: "ab223342-2da1-447b-8c38-6f58f12b92b0"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "cdn.pl9.h1clayd.click"
+    servername: "www.bing.com"
     client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "KYtJJ_vpgfSod4XHA1vFE4_xe5nABx5_jel5P-asd2U"
-      short-id: "022706ea9525069e"
+      public-key: "PrT425XRELfK8LyAggHgC0JvyO7Aow7ccx9safXkjnY"
+      short-id: "13d2fb17c035fa9d"
+  - name: "🇯🇵 [AI] Сервер 8"
+    type: ss
+    server: 8.216.18.189
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"

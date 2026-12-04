@@ -1,5 +1,19 @@
 proxies:
-  - name: "🇨🇿 [BL] Сервер 1"
+  - name: "🇨🇿 [WL] Сервер 1"
+    type: vless
+    server: 5.39.202.66
+    port: 443
+    uuid: "953e3703-4ddc-49a7-a087-c96049d22340"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "storage.yandex.net"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "MJTR5hWXg_OJ472i09Dk8MLct_MbQfPqYwtP2k4viEA"
+      short-id: "3b7d0a91ce46f28a"
+  - name: "🇨🇿 [BL] Сервер 2"
     type: vless
     server: 109.238.94.140
     port: 8443
@@ -13,17 +27,3 @@ proxies:
     reality-opts:
       public-key: "YhT24GkuI1r7Fwo8pxIYH3CmTtbRlYs5X7fWtYp3vTY"
       short-id: "05f4f85fdc6c1379"
-  - name: "🇨🇿 [BL] Сервер 2"
-    type: vless
-    server: 48.103.209.133
-    port: 443
-    uuid: "b07a2461-c665-4b21-a805-0b8d02623ce7"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "willow-works.fastlanehosting.ru"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "wFFII_xAUvk4gpUNCyUuWwwFJZRvHHGHdlB2a9FyISE"
-      short-id: "743dbb6e"
