@@ -1,5 +1,33 @@
 proxies:
-  - name: "🇨🇿 [BL] Сервер 1"
+  - name: "🇨🇿 [WL] Сервер 1"
+    type: vless
+    server: 5.39.202.66
+    port: 443
+    uuid: "953e3703-4ddc-49a7-a087-c96049d22340"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "storage.yandex.net"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "MJTR5hWXg_OJ472i09Dk8MLct_MbQfPqYwtP2k4viEA"
+      short-id: "3b7d0a91ce46f28a"
+  - name: "🇨🇿 [BL] Сервер 2"
+    type: vless
+    server: 92.118.149.108
+    port: 8443
+    uuid: "1b35f58b-5fb9-4fae-b4b0-c81eebf601a9"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "cz2.surfcomfort.xyz"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "OrEiUjMHmD164tZvEX4NwckQ8jcFBIqUGgQgO_927wY"
+      short-id: "4aa3a50175bc1dfa"
+  - name: "🇨🇿 [BL] Сервер 3"
     type: vless
     server: 212.102.38.25
     port: 443
@@ -13,7 +41,7 @@ proxies:
     reality-opts:
       public-key: "23cb4W9THzBKsrECsLh-A_FcKZfkAtUONoDze8-GnQE"
       short-id: "e90360ec7cc61b20"
-  - name: "🇨🇿 [BL] Сервер 2"
+  - name: "🇨🇿 [BL] Сервер 4"
     type: vless
     server: 109.238.94.140
     port: 8443
@@ -27,11 +55,11 @@ proxies:
     reality-opts:
       public-key: "YhT24GkuI1r7Fwo8pxIYH3CmTtbRlYs5X7fWtYp3vTY"
       short-id: "05f4f85fdc6c1379"
-  - name: "🇨🇿 [BL] Сервер 3"
+  - name: "🇨🇿 [BL] Сервер 5"
     type: vless
     server: 89.105.208.118
     port: 2083
-    uuid: "d72e1372-90c5-4f46-85cf-ce18d65d1f09"
+    uuid: "1a6063be-dacc-484b-aa0f-42e91e3df5bd"
     network: "ws"
     servername: "onecloudstream.com"
     client-fingerprint: "chrome"
@@ -39,3 +67,17 @@ proxies:
     tls: true
     ws-opts:
       path: "/vless-ws"
+  - name: "🇨🇿 [BL/CF] Сервер 6"
+    type: vless
+    server: 185.72.10.59
+    port: 443
+    uuid: "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
+    network: "ws"
+    servername: "vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev"

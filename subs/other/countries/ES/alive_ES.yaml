@@ -1,6 +1,20 @@
 proxies:
   - name: "🇪🇸 [BL] Сервер 1"
     type: vless
+    server: 145.249.109.248
+    port: 443
+    uuid: "85efb161-05b3-4329-a061-4a9acf11cd0c"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "mcsp.67resserv67.info"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4"
+      short-id: "29455a3a790acbd0"
+  - name: "🇪🇸 [BL] Сервер 2"
+    type: vless
     server: 196.242.3.9
     port: 443
     uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
@@ -12,7 +26,37 @@ proxies:
     reality-opts:
       public-key: "9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w"
       short-id: "81aa48dc17a132ee"
-  - name: "🇪🇸 [BL] Сервер 2"
+  - name: "🇪🇸 [BL] Сервер 3"
+    type: vless
+    server: 135.126.63.89
+    port: 39812
+    uuid: "a449d403-11e5-4378-a215-b9b3c1c4e21d"
+    network: "grpc"
+    servername: "es2.jetstoreapp.ru"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "xHRSLbpAoxGuWocwmQS1UDl2QygQhffqJX-oyATKiwo"
+      short-id: "630fc204d6e622b3"
+    grpc-opts:
+      grpc-service-name: "3782f2ee24a9"
+      grpc-mode: "gun"
+  - name: "🇪🇸 [BL] Сервер 4"
+    type: vless
+    server: 179.255.176.26
+    port: 20113
+    uuid: "cc84e386-b814-4cc8-bef1-a0732da9a6b3"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "betmenvpn.store"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY"
+      short-id: "fcfff30694e4a94b"
+  - name: "🇪🇸 [BL] Сервер 5"
     type: vless
     server: 212.227.235.66
     port: 2053
@@ -25,32 +69,62 @@ proxies:
     reality-opts:
       public-key: "vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU"
       short-id: "385366c80310403d"
-  - name: "🇪🇸 [BL] Сервер 3"
+  - name: "🇪🇸 [BL] Сервер 6"
     type: vless
-    server: 145.249.109.248
+    server: 85.155.226.213
+    port: 8443
+    uuid: "83e9fac4-bcc4-435e-90f1-75778c1aa1ca"
+    network: "tcp"
+    servername: "app.stiga.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "ooQGVwZ19JjKGZAmvKDLwNrzyImHlUQeXBSRYDWJYHU"
+      short-id: "2603b75594eaedc4"
+  - name: "🇪🇸 [BL] Сервер 7"
+    type: vless
+    server: 46.28.71.247
     port: 443
-    uuid: "85efb161-05b3-4329-a061-4a9acf11cd0c"
+    uuid: "12c53e32-e589-47d6-b857-e4132294f767"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "mcsp.67resserv67.info"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "random"
     udp: true
     tls: true
     reality-opts:
-      public-key: "gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4"
-      short-id: "29455a3a790acbd0"
-  - name: "🇪🇸 [BL] Сервер 4"
+      public-key: "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE"
+      short-id: "0dfc23fe80778c00"
+  - name: "🇪🇸 [BL/CF] Сервер 8"
     type: vless
-    server: 194.87.45.118
+    server: 45.86.229.39
     port: 443
-    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
-    network: "tcp"
-    servername: "3146e2t.es15.h1clayd.shop"
+    uuid: "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962"
+    network: "ws"
+    servername: "app-base-njw3ky.pages.dev"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04"
-      short-id: "3989d4c92a195470"
-  - name: "🇪🇸 [BL] Сервер 5"
+    ws-opts:
+      path: "%2Fws%3Fip%3D45.86.229.39%3A443"
+      headers:
+        Host: "app-base-njw3ky.pages.dev"
+  - name: "🇪🇸 [BL/CF] Сервер 9"
+    type: vless
+    server: 217.154.185.87
+    port: 443
+    uuid: "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962"
+    network: "ws"
+    servername: "app-base-njw3ky.pages.dev"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/ws?ip=217.154.185.87:443"
+      headers:
+        Host: "app-base-njw3ky.pages.dev"
+  - name: "🇪🇸 [BL] Сервер 10"
     type: ss
     server: 108.181.121.170
     port: 443
