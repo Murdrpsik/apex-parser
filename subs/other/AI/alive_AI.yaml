@@ -1,95 +1,104 @@
 proxies:
-  - name: "🇪🇪 [AI] Сервер 1"
+  - name: "🇷🇺 [AI] Сервер 1"
     type: vless
-    server: 188.225.18.199
-    port: 38363
-    uuid: "09fc738a-92f2-434e-897b-a07e5d1c8b06"
+    server: 46.243.234.101
+    port: 445
+    uuid: "37af0181-5598-4aad-a040-d926bcb65757"
+    network: "grpc"
+    servername: "passport.yandex.ru"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA"
+    grpc-opts:
+      grpc-service-name: "grpc"
+      grpc-mode: "gun"
+  - name: "🇫🇮 [AI] Сервер 2"
+    type: vless
+    server: 46.149.68.20
+    port: 2101
+    uuid: "4e2534df-7edd-40a7-9da9-9e8eb80cd4e9"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "api.dobro.ru"
-    client-fingerprint: "firefox"
+    servername: "ads.x5.ru"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "Hr0rzQMnA7BsZQ-cBfKdwgF_MXRw3cLZI2dtgaru1nI"
-      short-id: "141c8a15d905cbe9"
-  - name: "🇫🇷 [AI] Сервер 2"
+      public-key: "4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U"
+      short-id: "af6bd9c40ec3b19b"
+  - name: "🇷🇺 [AI] Сервер 3"
     type: vless
-    server: 82.202.178.137
+    server: 95.174.92.199
     port: 443
-    uuid: "008b075f-7e6a-4671-ba93-37a6659d4be3"
-    network: "grpc"
-    servername: "h6.smart-life.agency"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0"
-      short-id: "316d0a3751f3122d"
-    grpc-opts:
-      grpc-service-name: "google.storage.v2.Storage"
-  - name: "🇫🇷 [AI] Сервер 3"
-    type: vless
-    server: 82.202.178.137
-    port: 443
-    uuid: "008b075f-7e6a-4671-ba93-37a6659d4be3"
-    network: "grpc"
-    servername: "h6.smart-life.agency"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0"
-      short-id: "316d0a3751f3122d"
-    grpc-opts:
-      grpc-service-name: "google.storage.v2.Storage"
-      grpc-mode: "gun"
-  - name: "🇫🇷 [AI] Сервер 4"
-    type: vless
-    server: 82.202.179.108
-    port: 443
-    uuid: "081fa8c0-724c-4b0a-aa76-6380ec91b387"
-    network: "grpc"
-    servername: "h5.smart-life.agency"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0"
-      short-id: "316d0a3751f3122d"
-    grpc-opts:
-      grpc-service-name: "google.storage.v2.Storage"
-      grpc-mode: "gun"
-  - name: "🇫🇷 [AI] Сервер 5"
-    type: vless
-    server: 185.86.147.77
-    port: 10002
-    uuid: "b3abcc53-d116-43f2-99a8-0f1fe342223b"
+    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "an.yandex.ru"
+    servername: "user-ru24.nfnpx.online"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "Gc9_EFy9mw5UvB0EjeqcgTFJbwl7y5WxP4RbzN-IFXs"
-      short-id: "e09533c2dc998499"
-  - name: "🇫🇮 [AI] Сервер 6"
+      public-key: "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30"
+      short-id: "ce4cd8d433634055"
+  - name: "🇷🇺 [AI] Сервер 4"
     type: vless
-    server: 31.59.155.39
-    port: 10446
-    uuid: "36c7a91d-d589-4c26-ac59-a4999d700eb2"
-    network: "grpc"
-    servername: "www.microsoft.com"
+    server: 212.233.90.78
+    port: 443
+    uuid: "9548ef84-b54d-41dc-b17c-9da21d52ba82"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "birch-ledger.justext.space"
+    client-fingerprint: "edge"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ"
+      short-id: "2c6df23e"
+  - name: "🇱🇹 [AI] Сервер 5"
+    type: vless
+    server: 185.192.247.74
+    port: 2096
+    uuid: "ccf2ef24-e32b-5835-8dc1-8aa5497d374b"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "timeweb.com"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "IN8KfC6wN3Mxi842pVSMSURahYpfYT4wdF8nvyx280k"
-      short-id: "d66f9ea5"
+      public-key: "VlENbph-nv4ew_PNa88YYatzzLNdZpiYa4y_ACiz5Ss"
+      short-id: "3350508d"
+  - name: "🇸🇪 [AI] Сервер 6"
+    type: vless
+    server: 136.148.211.30
+    port: 443
+    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
+    network: "tcp"
+    servername: "6d0d3ct.se5.h1clayd.shop"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k"
+      short-id: "5d790b096b251cd7"
+  - name: "🇨🇭 [AI] Сервер 7"
+    type: vless
+    server: 132.243.167.204
+    port: 8443
+    uuid: "96c05d38-f509-4968-8970-4a11918983ec"
+    network: "grpc"
+    servername: "chatgpt.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "IjBXHXzQqi_g7x3OPTVkoCRnne4SHm4WMWtWpDOk0ks"
     grpc-opts:
-      grpc-service-name: "81a3e2c9f0"
-  - name: "🇫🇮 [AI] Сервер 7"
+      grpc-service-name: "api"
+      grpc-mode: "gun"
+  - name: "🇫🇮 [AI] Сервер 8"
     type: vless
     server: 177.202.65.183
     port: 8443
@@ -104,106 +113,90 @@ proxies:
     grpc-opts:
       grpc-service-name: "api"
       grpc-mode: "gun"
-  - name: "🇫🇮 [AI] Сервер 8"
+  - name: "🇫🇮 [AI] Сервер 9"
     type: vless
-    server: 185.255.115.31
-    port: 443
-    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
-    network: "tcp"
-    servername: "648bddt.fi6.hopnode.icu"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY"
-      short-id: "2ded94f2e874a146"
-  - name: "🇬🇧 [AI] Сервер 9"
-    type: vless
-    server: 95.182.123.75
-    port: 8122
-    uuid: "b3abcc53-d116-43f2-99a8-0f1fe342223b"
+    server: 193.178.158.138
+    port: 9443
+    uuid: "36c7a91d-d589-4c26-ac59-a4999d700eb2"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "grid.roamnotes.site"
+    servername: "s3.yandexcloud.net"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "N5bq3KqnpqhnIjX6I6RdIaAfmcvS5l1IjOfsF5DJJGI"
-      short-id: "35d294f525d75ad4"
-  - name: "🇺🇸 [AI] Сервер 10"
+      public-key: "t7TvIAb2y4iMTVGCL_wCz0ox9cb3oVDJfC65MSzLimM"
+      short-id: "19e7375c"
+  - name: "🇳🇱 [AI] Сервер 10"
     type: vless
-    server: 172.96.192.167
-    port: 8443
-    uuid: "8bb77b5e-1570-403f-b83c-829c4e455f77"
+    server: 78.137.109.19
+    port: 443
+    uuid: "5db78e15-0491-4c6f-a51e-1428bd7fcfcd"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "legacy.fantoff.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "c8IEc_c_QBmI5YAwILoVH0xw2xC4AJgJDKEYKcmKogo"
+      short-id: "7f2e9c4b1a8d6e55"
+  - name: "🇰🇿 [AI] Сервер 11"
+    type: vless
+    server: 213.189.222.89
+    port: 443
+    uuid: "c358a7b4-d8d4-4762-bb68-d17dcfd023c2"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "kz-kazilik.fantoff.online"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "c8IEc_c_QBmI5YAwILoVH0xw2xC4AJgJDKEYKcmKogo"
+      short-id: "7f2e9c4b1a8d6e55"
+  - name: "🇺🇸 [AI] Сервер 12"
+    type: vless
+    server: 138.124.26.116
+    port: 8880
+    uuid: "31e34c54-4980-49ac-bc5d-c765fe8d5d68"
+    network: "tcp"
+    servername: "stage.partners.nvbugs.nvidia.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "DjfogSJGYLFcYrXArooP3QAApuHNJERdTSGVP-8m9V4"
+      short-id: "3d97b991"
+  - name: "🇺🇸 [AI] Сервер 13"
+    type: vless
+    server: trz.2drive.sbs
+    port: 8880
+    uuid: "31e34c54-4980-49ac-bc5d-c765fe8d5d68"
+    network: "tcp"
+    servername: "stage.partners.nvbugs.nvidia.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "DjfogSJGYLFcYrXArooP3QAApuHNJERdTSGVP-8m9V4"
+      short-id: "3d97b991"
+  - name: "🇺🇸 [AI] Сервер 14"
+    type: vless
+    server: 191.101.44.113
+    port: 32498
+    uuid: "e8b1e648-61d0-4d2b-b201-42ac356208c0"
     network: "tcp"
     servername: "www.cloudflare.com"
     client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "c00UqbEvKwmOxuFrUDwtDUc_pkaSWIJdnNB9oR4j_WU"
-      short-id: "c9de415d4fbfe49f"
-  - name: "🇺🇸 [AI] Сервер 11"
-    type: vless
-    server: 151.101.21.242
-    port: 443
-    uuid: "f80cfcb4-9bd1-4a0d-a50b-28e3eea107d8"
-    network: "ws"
-    servername: "bounded-crammed.video-streams.org"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "bounded-crammed.video-streams.org"
-  - name: "🇯🇵 [AI] Сервер 12"
-    type: vless
-    server: 209.33.170.108
-    port: 443
-    uuid: "37c7d34e-5a84-42e5-bd1f-88c5452c21af"
-    network: "tcp"
-    servername: "212.192.156.15"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "6gCLWyWwNs9gH4yR9uJgiH9-4B-8eqjNBEupcKYWS10"
-      short-id: "509c69140e63847c"
-  - name: "🇹🇷 [AI] Сервер 13"
-    type: vless
-    server: 194.135.34.114
-    port: 8443
-    uuid: "86b88b5a-8842-4b18-8759-4f1b81efe62f"
-    network: "grpc"
-    servername: "tr.whiteinet.click"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "MuInOqllbduaSQ2ApkXHBOlaFvOKFTWOp7WQYi1ptE8"
-      short-id: "58c7cc67eaa135c0"
-    grpc-opts:
-      grpc-service-name: "filesync.v1"
-      grpc-mode: "gun"
-  - name: "🇲🇰 [AI] Сервер 14"
-    type: vless
-    server: 31.59.83.18
-    port: 443
-    uuid: "f152da75-9cd1-4749-a8c1-f46165dd2526"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "mk.global-cdn.org"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "BSPkA0yUFBZ7JS7rD69rLaTn_5QSAaPQZtO7HV_et30"
-      short-id: "b868b87c347a451e"
+      public-key: "pL7pLCpUYQ1D8OM_WxZfLRKtc_gsXJ161YCkEuF6wG4"
+      short-id: "8c026d7eeacbc2b5"
   - name: "🇨🇦 [AI] Сервер 15"
     type: ss
-    server: 184.107.106.78
-    port: 8388
-    password: "itzvpn@321"
+    server: 51.79.49.116
+    port: 8882
+    password: "kDWvXYZoTBcGkC4"
     cipher: "aes-256-gcm"

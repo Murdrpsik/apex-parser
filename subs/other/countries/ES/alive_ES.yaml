@@ -28,20 +28,19 @@ proxies:
       short-id: "81aa48dc17a132ee"
   - name: "🇪🇸 [BL] Сервер 3"
     type: vless
-    server: 135.126.63.89
-    port: 39812
-    uuid: "a449d403-11e5-4378-a215-b9b3c1c4e21d"
+    server: 13.141.37.106
+    port: 443
+    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
     network: "grpc"
-    servername: "es2.jetstoreapp.ru"
+    servername: "3eee18g.es7.h1clayd.click"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "xHRSLbpAoxGuWocwmQS1UDl2QygQhffqJX-oyATKiwo"
-      short-id: "630fc204d6e622b3"
+      public-key: "ZMBsIiSpbCxqFqLF0mQoU6biVUEt4VSBF27yNqGj6CM"
+      short-id: "bcdf2f17d7371e1c"
     grpc-opts:
-      grpc-service-name: "3782f2ee24a9"
-      grpc-mode: "gun"
+      grpc-service-name: "014330a0bc49"
   - name: "🇪🇸 [BL] Сервер 4"
     type: vless
     server: 179.255.176.26
@@ -58,73 +57,30 @@ proxies:
       short-id: "fcfff30694e4a94b"
   - name: "🇪🇸 [BL] Сервер 5"
     type: vless
+    server: 94.183.195.212
+    port: 20026
+    uuid: "1c5bd7a5-319e-47fa-9454-e60e6acb8f39"
+    network: "tcp"
+    servername: "eu124.cdn77.icu"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8"
+  - name: "🇪🇸 [BL] Сервер 6"
+    type: vless
     server: 212.227.235.66
     port: 2053
     uuid: "06b21aa9-65fe-4896-b0b6-a72182e1ed8a"
     network: "tcp"
     servername: "www.apple.com"
-    client-fingerprint: "edge"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
       public-key: "vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU"
       short-id: "385366c80310403d"
-  - name: "🇪🇸 [BL] Сервер 6"
-    type: vless
-    server: 85.155.226.213
-    port: 8443
-    uuid: "83e9fac4-bcc4-435e-90f1-75778c1aa1ca"
-    network: "tcp"
-    servername: "app.stiga.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "ooQGVwZ19JjKGZAmvKDLwNrzyImHlUQeXBSRYDWJYHU"
-      short-id: "2603b75594eaedc4"
   - name: "🇪🇸 [BL] Сервер 7"
-    type: vless
-    server: 46.28.71.247
-    port: 443
-    uuid: "12c53e32-e589-47d6-b857-e4132294f767"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "random"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE"
-      short-id: "0dfc23fe80778c00"
-  - name: "🇪🇸 [BL/CF] Сервер 8"
-    type: vless
-    server: 45.86.229.39
-    port: 443
-    uuid: "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962"
-    network: "ws"
-    servername: "app-base-njw3ky.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "%2Fws%3Fip%3D45.86.229.39%3A443"
-      headers:
-        Host: "app-base-njw3ky.pages.dev"
-  - name: "🇪🇸 [BL/CF] Сервер 9"
-    type: vless
-    server: 217.154.185.87
-    port: 443
-    uuid: "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962"
-    network: "ws"
-    servername: "app-base-njw3ky.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/ws?ip=217.154.185.87:443"
-      headers:
-        Host: "app-base-njw3ky.pages.dev"
-  - name: "🇪🇸 [BL] Сервер 10"
     type: ss
     server: 108.181.121.170
     port: 443
