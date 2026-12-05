@@ -1,19 +1,15 @@
 proxies:
   - name: "🇷🇺 [WL] Сервер 1"
     type: vless
-    server: 46.243.234.101
-    port: 445
-    uuid: "37af0181-5598-4aad-a040-d926bcb65757"
-    network: "grpc"
-    servername: "passport.yandex.ru"
-    client-fingerprint: "firefox"
+    server: 81.163.22.114
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    network: "tcp"
+    servername: "oecxdhvdfbmwptoldi.fcloudservices.lat"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA"
-    grpc-opts:
-      grpc-service-name: "grpc"
-  - name: "🇷🇺 [WL/AI] Сервер 2"
+  - name: "🇷🇺 [WL] Сервер 2"
     type: vless
     server: 46.243.234.101
     port: 445
@@ -30,85 +26,125 @@ proxies:
       grpc-mode: "gun"
   - name: "🇷🇺 [WL] Сервер 3"
     type: vless
-    server: 176.114.83.147
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    network: "tcp"
-    servername: "okaqyrrjjtgvihuows.fcloudservices.site"
+    server: 46.243.234.101
+    port: 445
+    uuid: "37af0181-5598-4aad-a040-d926bcb65757"
+    network: "grpc"
+    servername: "passport.yandex.ru"
     client-fingerprint: "firefox"
     udp: true
     tls: true
+    reality-opts:
+      public-key: "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA"
+    grpc-opts:
+      grpc-service-name: "grpc"
   - name: "🇷🇺 [WL] Сервер 4"
     type: vless
-    server: 213.171.27.66
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    network: "tcp"
-    servername: "drepryrieyhtotvkgf.fcloudservices.site"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-  - name: "🇷🇺 [WL] Сервер 5"
-    type: vless
-    server: 176.114.83.146
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    network: "tcp"
-    servername: "ngblevxjbmevtocdgk.fcloudservices.site"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-  - name: "🇷🇺 [WL] Сервер 6"
-    type: vless
-    server: 82.202.138.92
-    port: 443
-    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "user-ru24.nfnpx.online"
+    server: 78.159.240.11
+    port: 445
+    uuid: "37af0181-5598-4aad-a040-d926bcb65757"
+    network: "grpc"
+    servername: "passport.yandex.ru"
     client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30"
-      short-id: "ce4cd8d433634055"
-  - name: "🇷🇺 [WL] Сервер 7"
+      public-key: "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA"
+    grpc-opts:
+      grpc-service-name: "grpc"
+      grpc-mode: "gun"
+  - name: "🇷🇺 [WL] Сервер 5"
     type: vless
-    server: 176.57.215.54
-    port: 37508
-    uuid: "ef02c262-77a0-429f-8b8f-9eb6ad18f8c0"
+    server: 78.159.240.11
+    port: 445
+    uuid: "37af0181-5598-4aad-a040-d926bcb65757"
     network: "grpc"
-    servername: "www.oracle.com"
+    servername: "passport.yandex.ru"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "_Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8"
-      short-id: "d3"
-  - name: "🇷🇺 [WL/AI] Сервер 8"
+      public-key: "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇷🇺 [WL] Сервер 6"
     type: vless
-    server: 95.174.92.199
+    server: 78.159.246.83
+    port: 445
+    uuid: "37af0181-5598-4aad-a040-d926bcb65757"
+    network: "grpc"
+    servername: "passport.yandex.ru"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇷🇺 [WL/AI] Сервер 7"
+    type: vless
+    server: 78.159.246.83
+    port: 445
+    uuid: "37af0181-5598-4aad-a040-d926bcb65757"
+    network: "grpc"
+    servername: "passport.yandex.ru"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA"
+    grpc-opts:
+      grpc-service-name: "grpc"
+      grpc-mode: "gun"
+  - name: "🇷🇺 [WL] Сервер 8"
+    type: vless
+    server: 188.72.112.1
     port: 443
-    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
+    uuid: "4eef42ea-b8a1-4721-ae4d-e3725354e512"
+    network: "xhttp"
+    servername: "cdn.mossvpn.ru"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/api/v4/media/session/poll"
+      host: "cdn.mossvpn.ru"
+      mode: "packet-up"
+  - name: "🇷🇺 [WL] Сервер 9"
+    type: vless
+    server: 37.48.253.188
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    network: "raw"
+    servername: "knrkqomrwmgogjuzpp.fcloudservices.site"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+  - name: "🇷🇺 [WL] Сервер 10"
+    type: vless
+    server: 45.152.113.206
+    port: 443
+    uuid: "859a537b-09cf-4bce-8da4-ecbb72950e3a"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "user-ru24.nfnpx.online"
+    servername: "1.ru.oncloudnineservicestreang.com"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30"
-      short-id: "ce4cd8d433634055"
-  - name: "🇷🇺 [WL/AI] Сервер 9"
+      public-key: "Thx57ocixT-wpeK_mdnJaluVW6eAwhlMgglxgjxEmhs"
+      short-id: "65557338e1cd5605"
+  - name: "🇷🇺 [WL] Сервер 11"
     type: vless
-    server: 212.233.90.78
+    server: 155.212.190.83
     port: 443
-    uuid: "9548ef84-b54d-41dc-b17c-9da21d52ba82"
+    uuid: "IMBAVPN_ebe820b6_1_1"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "birch-ledger.justext.space"
-    client-fingerprint: "edge"
+    servername: "amd.com"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ"
-      short-id: "2c6df23e"
+      public-key: "bdfd_LB5pYNEg8uYGOikTbAiGnRcvdla0EG5jr99gR0"
+      short-id: "02"
