@@ -1,6 +1,22 @@
 proxies:
   - name: "🇩🇰 [BL] Сервер 1"
     type: vless
+    server: 81.27.110.149
+    port: 2053
+    uuid: "48b4baf5-184c-4ded-84f0-aed211097b86"
+    network: "xhttp"
+    servername: "api.apilibra.xyz"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "nmzlf3OJ3368L71syzaL_RI_ME82dthQ54kluUdyFhU"
+      short-id: "b67a093c14591948"
+    xhttp-opts:
+      path: "/cjgax0w9pxlb"
+      mode: "packet-up"
+  - name: "🇩🇰 [BL] Сервер 2"
+    type: vless
     server: 144.31.242.217
     port: 3443
     uuid: "6b9e1acd-643a-446a-be0b-a59f85d8e9dc"

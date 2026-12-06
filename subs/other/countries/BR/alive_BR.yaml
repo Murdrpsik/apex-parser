@@ -1,0 +1,25 @@
+proxies:
+  - name: "🇧🇷 [BL] Сервер 1"
+    type: vless
+    server: 185.192.124.146
+    port: 443
+    uuid: "73615ac1-d383-4a53-a362-7de354de74ec"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "sao.sys-api-gateway.net"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "4cIODdpKT5X1MtkCKo2_TzgQoB-F39jQ-GQqu7n3jAg"
+      short-id: "1121"
+  - name: "🇧🇷 [BL] Сервер 2"
+    type: vmess
+    server: 103.14.27.207
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    cipher: "auto"
+    alterId: 0
+    network: "tcp"
+    servername: "xmfhlpy.com"
+    tls: true

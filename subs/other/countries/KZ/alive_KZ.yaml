@@ -12,7 +12,7 @@ proxies:
     reality-opts:
       public-key: "UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg"
       short-id: "31"
-  - name: "🇰🇿 [BL] Сервер 2"
+  - name: "🇰🇿 [WL] Сервер 2"
     type: vless
     server: 129.101.97.3
     port: 8443
@@ -26,8 +26,21 @@ proxies:
       public-key: "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo"
     grpc-opts:
       grpc-service-name: "cdnsyncv2"
-      grpc-mode: "multi"
+      grpc-mode: "gun"
   - name: "🇰🇿 [BL] Сервер 3"
+    type: vless
+    server: 89.23.99.233
+    port: 443
+    uuid: "edbe36cb-e322-4e10-ad34-36e6ea72c543"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "ux5gvdg31.cachefront.site"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA"
+  - name: "🇰🇿 [BL] Сервер 4"
     type: vless
     server: 222.167.237.41
     port: 443
@@ -41,7 +54,7 @@ proxies:
     reality-opts:
       public-key: "JJQwSuL_7aAE-FOv2IhdgJDeOhaov6mGy0creHuakTU"
       short-id: "dc3dbf03"
-  - name: "🇰🇿 [BL] Сервер 4"
+  - name: "🇰🇿 [BL] Сервер 5"
     type: vless
     server: 5.180.27.134
     port: 443
@@ -55,3 +68,41 @@ proxies:
     reality-opts:
       public-key: "qljbddkyGqBkkOnPdvgw4s6HX_iyEUB2qesNM1qiFg0"
       short-id: "36f3c7"
+  - name: "🇰🇿 [BL] Сервер 6"
+    type: vless
+    server: 95.57.50.234
+    port: 443
+    uuid: "09cebed6-106d-49a9-8bbf-a27e0fcebd56"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "kz-cdn.cdcult.ru"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+  - name: "🇰🇿 [BL] Сервер 7"
+    type: vless
+    server: 38.180.39.175
+    port: 443
+    uuid: "fe77a8e5-93bc-4465-8352-97c5d0631244"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "ultrakz.scalenot.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "bm_qQyv5nZCpARoXLQ8I4nrm-eP5haUmAVBn6NgPXTc"
+      short-id: "8b40a0bf36ef8128"
+  - name: "🇰🇿 [BL] Сервер 8"
+    type: vless
+    server: 5.180.47.41
+    port: 443
+    uuid: "0ba4fabb-6e74-3215-a5c3-707bd0337ebb"
+    network: "tcp"
+    servername: "budon22.sigmavip.net"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "unTFGKyhO4N3ss6WvIW2E_4X73o7YFuD9e7GZ4zG8z8"
+      short-id: "a1"
