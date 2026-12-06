@@ -4,7 +4,7 @@ proxies:
     server: 144.31.130.96
     port: 443
     uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
-    network: "raw"
+    network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "tr1.nfnpx.online"
     client-fingerprint: "firefox"
@@ -13,3 +13,17 @@ proxies:
     reality-opts:
       public-key: "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I"
       short-id: "76fcb5564b425e62"
+  - name: "🇹🇷 [BL/AI] Сервер 2"
+    type: vless
+    server: 38.17.65.244
+    port: 443
+    uuid: "fe77a8e5-93bc-4465-8352-97c5d0631244"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "ultratr.scalenot.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo"
+      short-id: "48900d5e744ad448"

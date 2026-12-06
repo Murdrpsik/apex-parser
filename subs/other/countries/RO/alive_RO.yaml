@@ -13,26 +13,23 @@ proxies:
       path: "/xhttp"
       host: "vibedamn.ru"
       mode: "packet-up"
-  - name: "🇷🇴 [BL] Сервер 2"
+  - name: "🇷🇴 [WL] Сервер 2"
     type: vless
-    server: 13.143.137.15
-    port: 31503
-    uuid: "400a220c-4092-4a6c-96e5-55d63d88eb67"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "a7e9803d2255.j.cloudfront.hls.ttvnw.net"
-    client-fingerprint: "firefox"
+    server: 185.178.208.140
+    port: 443
+    uuid: "23660041-3245-4df3-8906-e2dc22d141be"
+    network: "xhttp"
+    servername: "vibedamn.ru"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "m78hB03-8SWrJSS8AGOQpqS7AeDKfFNcT7uhW6ixySs"
-      short-id: "baae652d789193fc"
+    xhttp-opts:
+      path: "/xhttp"
   - name: "🇷🇴 [BL] Сервер 3"
     type: vless
     server: 46.28.67.55
     port: 443
     uuid: "d1a6a033-fdbd-46a6-a177-3370ba042b9f"
-    network: "tcp"
+    network: "raw"
     flow: "xtls-rprx-vision"
     servername: "www.cloudflare.com"
     client-fingerprint: "chrome"
@@ -41,16 +38,3 @@ proxies:
     reality-opts:
       public-key: "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU"
       short-id: "d06d78e974491b6e"
-  - name: "🇷🇴 [BL] Сервер 4"
-    type: vless
-    server: 193.26.115.75
-    port: 443
-    uuid: "aec51c1d-4f3c-480f-82a7-34daad8361b5"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "rdpbh.serv-vless.ru"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "wtQ7nhRvDdIS64TTzPAu6ilX18o_hE44h-zZRVWQPmg"
-      short-id: "60dd086656ec1388"

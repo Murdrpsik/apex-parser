@@ -12,33 +12,35 @@ proxies:
     reality-opts:
       public-key: "UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg"
       short-id: "31"
-  - name: "🇰🇿 [BL/CF] Сервер 2"
+  - name: "🇰🇿 [BL] Сервер 2"
     type: vless
-    server: 194.87.138.206
-    port: 443
-    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "kz4.nfnpx.online"
+    server: 129.101.97.3
+    port: 8443
+    uuid: "524d7779-867a-426a-af78-cb282ef48573"
+    network: "grpc"
+    servername: "assets.zorropizza.top"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418"
-      short-id: "c47eebaddf019503"
+      public-key: "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo"
+    grpc-opts:
+      grpc-service-name: "cdnsyncv2"
+      grpc-mode: "multi"
   - name: "🇰🇿 [BL] Сервер 3"
     type: vless
-    server: 109.248.170.119
-    port: 13447
-    uuid: "b573cefb-7bc7-4a42-b407-b8b534e66773"
+    server: 222.167.237.41
+    port: 443
+    uuid: "845e6531-adaf-03f6-b123-50e72ea76266"
     network: "tcp"
-    servername: "yahoo.com"
-    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    servername: "sable-moor.cdn.cachefleet.com"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "_0wM2ep44eAcrgf5PflKaBivknCWT6kMvQBQUoScCkE"
-      short-id: "83"
+      public-key: "JJQwSuL_7aAE-FOv2IhdgJDeOhaov6mGy0creHuakTU"
+      short-id: "dc3dbf03"
   - name: "🇰🇿 [BL] Сервер 4"
     type: vless
     server: 5.180.27.134
@@ -47,7 +49,7 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "kz.koteika3528.dev"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:

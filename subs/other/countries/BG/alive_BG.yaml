@@ -1,27 +1,5 @@
 proxies:
-  - name: "🇧🇬 [WL] Сервер 1"
-    type: vless
-    server: 185.86.147.170
-    port: 16789
-    uuid: "18010dd9-f3e5-4e78-ad53-519f9601e3b7"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "wn-bg48.static-s3.org"
-    client-fingerprint: "edge"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "LIdtXXWCDi10q6rJu4ekhzUnejIzHNwQZ9PpSpBG9FI"
-      short-id: "63e382265811d152"
-  - name: "🇧🇬 [WL] Сервер 2"
-    type: trojan
-    server: 185.141.60.248
-    port: 8443
-    password: "96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY"
-    sni: "bg.cloudload.org"
-    client-fingerprint: "safari"
-    udp: true
-  - name: "🇧🇬 [BL] Сервер 3"
+  - name: "🇧🇬 [BL] Сервер 1"
     type: vless
     server: 195.123.226.21
     port: 443
@@ -35,7 +13,7 @@ proxies:
     reality-opts:
       public-key: "rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo"
       short-id: "77bb0d07bddbc832"
-  - name: "🇧🇬 [BL] Сервер 4"
+  - name: "🇧🇬 [BL] Сервер 2"
     type: vless
     server: 170.168.43.28
     port: 443
@@ -43,13 +21,13 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "betmenvpn.store"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
       public-key: "vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA"
       short-id: "c8ac2d3510a3907b"
-  - name: "🇧🇬 [BL] Сервер 5"
+  - name: "🇧🇬 [BL] Сервер 3"
     type: vless
     server: 194.147.88.91
     port: 20116
