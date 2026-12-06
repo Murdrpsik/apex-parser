@@ -1,17 +1,52 @@
 proxies:
-  - name: "🇺🇸 [WL] Сервер 1"
+  - name: "🇸🇪 [WL] Сервер 1"
+    type: trojan
+    server: 185.86.145.223
+    port: 8449
+    password: "96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY"
+    sni: "sw-one.quickgo.cc"
+    client-fingerprint: "firefox"
+    udp: true
+  - name: "🇸🇪 [WL] Сервер 2"
+    type: trojan
+    server: 185.86.147.170
+    port: 24764
+    password: "96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY"
+    sni: "node1-sw.quickgo.cc"
+    client-fingerprint: "firefox"
+    udp: true
+  - name: "🇺🇸 [WL] Сервер 3"
+    type: trojan
+    server: 217.77.8.203
+    port: 443
+    password: "DEVV-ACON"
+    sni: "pme.acon-script.store"
+    udp: true
+    ws-opts:
+      path: "/acon-trojan-ws"
+      headers:
+        Host: "pme.acon-script.store"
+  - name: "🇺🇸 [WL] Сервер 4"
     type: trojan
     server: 5.45.119.170
     port: 8443
     password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
     sni: "uuu-2-8uuu.ccc3cosmo.top"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     udp: true
     ws-opts:
       path: "/images"
       headers:
         Host: "uuu-2-8uuu.ccc3cosmo.top"
-  - name: "🇲🇾 [WL] Сервер 2"
+  - name: "🇧🇬 [WL] Сервер 5"
+    type: trojan
+    server: 185.141.60.248
+    port: 8443
+    password: "96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY"
+    sni: "bg.cloudload.org"
+    client-fingerprint: "safari"
+    udp: true
+  - name: "🇲🇾 [WL] Сервер 6"
     type: trojan
     server: 62.171.141.237
     port: 2053
@@ -20,59 +55,21 @@ proxies:
     udp: true
     ws-opts:
       path: "/images"
-  - name: "🇧🇬 [WL] Сервер 3"
+  - name: "🇪🇺 [WL] Сервер 7"
     type: trojan
-    server: 185.141.60.248
-    port: 8443
+    server: 185.86.147.108
+    port: 7447
     password: "96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY"
-    sni: "bg.cloudload.org"
-    client-fingerprint: "safari"
-    udp: true
-  - name: "🇬🇧 [BL] Сервер 4"
-    type: trojan
-    server: 77.239.98.161
-    port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    sni: "0o3vr2n5k2.bpuk2026.top"
-    udp: true
-    ws-opts:
-      path: "/images"
-  - name: "🇬🇧 [BL] Сервер 5"
-    type: trojan
-    server: 144.217.93.183
-    port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    sni: "0o3vr2n5k2.bpuk2026.top"
-    udp: true
-    ws-opts:
-      path: "/images"
-      headers:
-        Host: "0o3vr2n5k2.bpuk2026.top"
-  - name: "🇬🇧 [BL] Сервер 6"
-    type: trojan
-    server: 165.22.87.79
-    port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    sni: "0o3vr2n5k2.bpuk2026.top"
-    udp: true
-    ws-opts:
-      path: "/images"
-  - name: "🇺🇸 [BL] Сервер 7"
-    type: trojan
-    server: 132.243.28.205
-    port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    sni: "uuu-2-8uuu.ccc3cosmo.top"
-    udp: true
-    ws-opts:
-      path: "/images"
-  - name: "🇺🇸 [BL] Сервер 8"
-    type: trojan
-    server: 178.128.20.158
-    port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    sni: "nodesw102.cheapgo.cc"
     client-fingerprint: "firefox"
+    udp: true
+  - name: "🇺🇸 [WL] Сервер 8"
+    type: trojan
+    server: 5.101.180.125
+    port: 8443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    client-fingerprint: "chrome"
     udp: true
     ws-opts:
       path: "/images"
@@ -80,7 +77,16 @@ proxies:
         Host: "uuu-2-8uuu.ccc3cosmo.top"
   - name: "🇺🇸 [BL] Сервер 9"
     type: trojan
-    server: 89.36.211.90
+    server: 193.219.97.183
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    udp: true
+    ws-opts:
+      path: "/images"
+  - name: "🌐 [BL] Сервер 10"
+    type: trojan
+    server: 103.107.53.42
     port: 443
     password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
     sni: "uuu-2-8uuu.ccc3cosmo.top"
@@ -90,3 +96,60 @@ proxies:
       path: "/images"
       headers:
         Host: "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "🇺🇸 [BL] Сервер 11"
+    type: trojan
+    server: 206.189.146.48
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    client-fingerprint: "chrome"
+    udp: true
+    ws-opts:
+      path: "/images"
+      headers:
+        Host: "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "🇺🇸 [BL] Сервер 12"
+    type: trojan
+    server: 89.22.233.52
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    client-fingerprint: "chrome"
+    udp: true
+    ws-opts:
+      path: "/images"
+      headers:
+        Host: "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "🇺🇸 [BL] Сервер 13"
+    type: trojan
+    server: 137.184.191.160
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    client-fingerprint: "firefox"
+    udp: true
+    ws-opts:
+      path: "/images"
+      headers:
+        Host: "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "🇺🇸 [BL] Сервер 14"
+    type: trojan
+    server: 162.212.155.85
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    client-fingerprint: "firefox"
+    udp: true
+    ws-opts:
+      path: "/images"
+      headers:
+        Host: "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "🇺🇸 [BL] Сервер 15"
+    type: trojan
+    server: 104.248.153.206
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    udp: true
+    ws-opts:
+      path: "/images"

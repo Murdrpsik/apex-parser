@@ -1,6 +1,20 @@
 proxies:
   - name: "🇰🇷 [BL] Сервер 1"
     type: vless
+    server: 101.55.59.18
+    port: 443
+    uuid: "4f2a8d29-99ad-4775-a7a5-10f56a70414b"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M"
+      short-id: "eae565feb749662c"
+  - name: "🇰🇷 [BL] Сервер 2"
+    type: vless
     server: 27.102.129.91
     port: 443
     uuid: "3904fbb9-6981-4269-9ee3-a05ca187f964"
@@ -13,7 +27,7 @@ proxies:
     reality-opts:
       public-key: "Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U"
       short-id: "0a8811f9c2090394"
-  - name: "🇰🇷 [BL] Сервер 2"
+  - name: "🇰🇷 [BL] Сервер 3"
     type: vless
     server: 151.245.106.49
     port: 2053
@@ -26,7 +40,7 @@ proxies:
     reality-opts:
       public-key: "x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY"
       short-id: "c78cf8492031bfb0"
-  - name: "🇰🇷 [BL/CF] Сервер 3"
+  - name: "🇰🇷 [BL/CF] Сервер 4"
     type: vless
     server: 140.245.78.119
     port: 8443
@@ -40,7 +54,7 @@ proxies:
       path: "/flow="
       headers:
         Host: "senflarelink-node-4ov84o.pages.dev"
-  - name: "🇰🇷 [BL/CF] Сервер 4"
+  - name: "🇰🇷 [BL/CF] Сервер 5"
     type: vless
     server: 131.186.22.95
     port: 8443

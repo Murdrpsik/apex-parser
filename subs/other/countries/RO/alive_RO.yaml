@@ -1,5 +1,33 @@
 proxies:
-  - name: "🇷🇴 [BL] Сервер 1"
+  - name: "🇷🇴 [WL] Сервер 1"
+    type: vless
+    server: 185.178.208.140
+    port: 443
+    uuid: "23660041-3245-4df3-8906-e2dc22d141be"
+    network: "xhttp"
+    servername: "vibedamn.ru"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    xhttp-opts:
+      path: "/xhttp"
+      host: "vibedamn.ru"
+      mode: "packet-up"
+  - name: "🇷🇴 [BL] Сервер 2"
+    type: vless
+    server: 13.143.137.15
+    port: 31503
+    uuid: "400a220c-4092-4a6c-96e5-55d63d88eb67"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "a7e9803d2255.j.cloudfront.hls.ttvnw.net"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "m78hB03-8SWrJSS8AGOQpqS7AeDKfFNcT7uhW6ixySs"
+      short-id: "baae652d789193fc"
+  - name: "🇷🇴 [BL] Сервер 3"
     type: vless
     server: 46.28.67.55
     port: 443
@@ -13,7 +41,7 @@ proxies:
     reality-opts:
       public-key: "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU"
       short-id: "d06d78e974491b6e"
-  - name: "🇷🇴 [BL] Сервер 2"
+  - name: "🇷🇴 [BL] Сервер 4"
     type: vless
     server: 193.26.115.75
     port: 443
