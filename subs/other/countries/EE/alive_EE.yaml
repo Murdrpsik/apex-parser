@@ -1,18 +1,17 @@
 proxies:
-  - name: "🇪🇪 [WL] Сервер 1"
+  - name: "🇪🇪 [BL] Сервер 1"
     type: vless
-    server: 89.208.210.17
-    port: 2104
-    uuid: "396c8904-49bf-4d4f-828e-ce86298e19f6"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "419ec9.relay-edge.net"
-    client-fingerprint: "ios"
+    server: 82.47.22.205
+    port: 8443
+    uuid: "e2ea4e27-3497-4174-a085-734d6473f2f2"
+    network: "grpc"
+    servername: "ee.aksay.pro"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI"
-      short-id: "11f303a9ff001d7c"
+      public-key: "B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI"
+      short-id: "4a5f04a5ea205fc3"
   - name: "🇪🇪 [BL] Сервер 2"
     type: vless
     server: 201.58.139.60

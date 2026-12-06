@@ -1,0 +1,64 @@
+proxies:
+  - name: "🇦🇹 [WL/AI] Сервер 1"
+    type: vless
+    server: 185.86.147.77
+    port: 10091
+    uuid: "46887939-0fc7-4353-b9b9-f1f97ab0630f"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "185.86.147.77"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg"
+      short-id: "abcd"
+  - name: "🇦🇹 [BL] Сервер 2"
+    type: vless
+    server: 13.143.137.15
+    port: 31010
+    uuid: "400a220c-4092-4a6c-96e5-55d63d88eb67"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "a7e9803d2255.j.cloudfront.hls.ttvnw.net"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "KawfTtg-gA1i0gYyhnYOJqJ2a2ccAdWg-UajwqdMv0E"
+      short-id: "2fb1f0c5f355bb10"
+  - name: "🇦🇹 [BL] Сервер 3"
+    type: vless
+    server: 66.90.106.211
+    port: 443
+    uuid: "7af8ad56-33ce-4f3d-ad15-ef32a71d67f7"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "dash.syn2.online"
+    client-fingerprint: "edge"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "2okfB1oMV1oQX1QZLbd_gQx4ZGtIDkP8KkELglZIBys"
+      short-id: "accded3297"
+  - name: "🇦🇹 [BL/CF] Сервер 4"
+    type: vless
+    server: 92.112.48.142
+    port: 8443
+    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
+    network: "ws"
+    servername: "senflarelink-node-wj1gsa.pages.dev"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+  - name: "🇦🇹 [BL] Сервер 5"
+    type: vmess
+    server: 154.47.19.225
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    cipher: "auto"
+    alterId: 0
+    network: "tcp"
+    servername: "xmfhlpy.com"
+    tls: true

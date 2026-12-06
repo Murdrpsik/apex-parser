@@ -4,7 +4,7 @@ proxies:
     server: 196.242.3.9
     port: 443
     uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
-    network: "raw"
+    network: "tcp"
     servername: "c12d96t.es7.h1clayd.click"
     client-fingerprint: "chrome"
     udp: true
@@ -29,19 +29,60 @@ proxies:
       grpc-service-name: "014330a0bc49"
   - name: "🇪🇸 [BL] Сервер 3"
     type: vless
-    server: 164.5.225.105
-    port: 443
-    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
+    server: 201.34.159.9
+    port: 31001
+    uuid: "400a220c-4092-4a6c-96e5-55d63d88eb67"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "03e488t.es10.nodegate.club"
+    servername: "a7e9803d2255.j.cloudfront.hls.ttvnw.net"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "F-QRCTOgAul242ISSobCpwO8G6JGN0qeIdJdv60HIRo"
-      short-id: "bd35558b17a4930b"
+      public-key: "2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc"
+      short-id: "5bc6cbb663c9561d"
   - name: "🇪🇸 [BL] Сервер 4"
+    type: vless
+    server: 196.242.10.24
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    network: "tcp"
+    servername: "ea22e7t.es4.nodegate.club"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8"
+      short-id: "efe2b02155fac1e4"
+  - name: "🇪🇸 [BL] Сервер 5"
+    type: vless
+    server: 196.242.3.5
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    network: "tcp"
+    servername: "ea22e7t.es4.nodegate.club"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8"
+      short-id: "efe2b02155fac1e4"
+  - name: "🇪🇸 [BL] Сервер 6"
+    type: vless
+    server: 199.19.77.75
+    port: 443
+    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
+    network: "grpc"
+    servername: "035677g.es2.hopnode.icu"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "oPz8AWPIEHou9NjoZJhQRNLTwqOSronH0BxdUHqXlVU"
+      short-id: "a682bd9b1dc20feb"
+    grpc-opts:
+      grpc-service-name: "fd7b2ebfdde7"
+  - name: "🇪🇸 [BL] Сервер 7"
     type: vless
     server: 196.245.52.173
     port: 443
@@ -57,7 +98,21 @@ proxies:
     grpc-opts:
       grpc-service-name: "fd7b2ebfdde7"
       grpc-mode: "gun"
-  - name: "🇪🇸 [BL] Сервер 5"
+  - name: "🇪🇸 [BL] Сервер 8"
+    type: vless
+    server: 46.28.71.247
+    port: 443
+    uuid: "12c53e32-e589-47d6-b857-e4132294f767"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE"
+      short-id: "0dfc23fe80778c00"
+  - name: "🇪🇸 [BL] Сервер 9"
     type: vless
     server: 212.227.235.66
     port: 2053
@@ -70,7 +125,35 @@ proxies:
     reality-opts:
       public-key: "vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU"
       short-id: "385366c80310403d"
-  - name: "🇪🇸 [BL] Сервер 6"
+  - name: "🇪🇸 [BL/CF] Сервер 10"
+    type: vless
+    server: 45.86.229.39
+    port: 443
+    uuid: "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962"
+    network: "ws"
+    servername: "app-base-njw3ky.pages.dev"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "%2Fws%3Fip%3D45.86.229.39%3A443"
+      headers:
+        Host: "app-base-njw3ky.pages.dev"
+  - name: "🇪🇸 [BL/CF] Сервер 11"
+    type: vless
+    server: 217.154.185.87
+    port: 443
+    uuid: "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962"
+    network: "ws"
+    servername: "app-base-njw3ky.pages.dev"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/ws?ip=217.154.185.87:443"
+      headers:
+        Host: "app-base-njw3ky.pages.dev"
+  - name: "🇪🇸 [BL] Сервер 12"
     type: ss
     server: 108.181.121.170
     port: 443

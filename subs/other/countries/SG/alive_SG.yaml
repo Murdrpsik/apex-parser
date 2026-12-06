@@ -29,18 +29,18 @@ proxies:
       short-id: "8debcf36f1cc69ff"
   - name: "🇸🇬 [BL] Сервер 3"
     type: vless
-    server: sg.075661.xyz
-    port: 47776
-    uuid: "7d4a8e01-a063-4745-a791-e24233a14a5d"
+    server: 5.34.177.164
+    port: 443
+    uuid: "ca678d26-5435-4d13-b378-06c4c3b070ff"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "yahoo.com"
-    client-fingerprint: "random"
+    servername: "gateway.icloud.com"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "-8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM"
-      short-id: "d819a4be9016"
+      public-key: "cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA"
+      short-id: "b2efed6d157e7bb0"
   - name: "🇸🇬 [BL] Сервер 4"
     type: vless
     server: 103.106.229.177
@@ -56,71 +56,19 @@ proxies:
       short-id: "a51c3ccb2320024a"
   - name: "🇸🇬 [BL] Сервер 5"
     type: vless
-    server: 510.150333.xyz
-    port: 21001
-    uuid: "67952583-8572-42e1-943d-0602794f885b"
-    network: "tcp"
-    servername: "www.cloudflare.com"
+    server: 170.114.52.2
+    port: 443
+    uuid: "b19c62cc-f2c2-4895-aee1-978a0f58f8c8"
+    network: "ws"
+    servername: "matrix.phonicsindia.mobi"
     client-fingerprint: "chrome"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
-      short-id: "a51c3ccb2320024a"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "matrix.phonicsindia.mobi"
   - name: "🇸🇬 [BL] Сервер 6"
-    type: vless
-    server: 146.235.18.14
-    port: 47776
-    uuid: "7d4a8e01-a063-4745-a791-e24233a14a5d"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "yahoo.com"
-    client-fingerprint: "random"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "-8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM"
-      short-id: "d819a4be9016"
-  - name: "🇸🇬 [BL] Сервер 7"
-    type: vless
-    server: 5.34.177.164
-    port: 443
-    uuid: "ca678d26-5435-4d13-b378-06c4c3b070ff"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "gateway.icloud.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA"
-      short-id: "b2efed6d157e7bb0"
-  - name: "🇸🇬 [BL] Сервер 8"
-    type: vless
-    server: 13.143.137.15
-    port: 31004
-    uuid: "400a220c-4092-4a6c-96e5-55d63d88eb67"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "919c2e654b58.j.cloudfront.hls.ttvnw.net"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "_9Fyv5EnW_bAiKD3_ts9Tg26GDkeyY4AC7AWMWZKyXs"
-      short-id: "c5e4c2396145e553"
-  - name: "🇸🇬 [BL] Сервер 9"
-    type: vless
-    server: app.streamru29.net
-    port: 443
-    uuid: "8f6bee28-ec43-4b0b-8fd9-69c5c5caeb6f"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "app.streamru29.net"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-  - name: "🇸🇬 [BL] Сервер 10"
     type: vless
     server: 206.206.78.36
     port: 443
@@ -134,7 +82,7 @@ proxies:
     reality-opts:
       public-key: "UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ"
       short-id: "133a3f10a1581047"
-  - name: "🇸🇬 [BL] Сервер 11"
+  - name: "🇸🇬 [BL] Сервер 7"
     type: vless
     server: 144.172.85.49
     port: 443
@@ -148,7 +96,7 @@ proxies:
     reality-opts:
       public-key: "WIKmOcu_tNikVLZV7JEId9MpXr3bu94s38C_1pUbZz8"
       short-id: "c76239986946076a"
-  - name: "🇸🇬 [BL] Сервер 12"
+  - name: "🇸🇬 [BL] Сервер 8"
     type: vless
     server: 134.185.81.5
     port: 47881
@@ -162,7 +110,7 @@ proxies:
     reality-opts:
       public-key: "6XmXX1QXGodmtqU37Zx9CDHnCnPtonRdq8ieLmt__g4"
       short-id: "38d72071"
-  - name: "🇸🇬 [BL] Сервер 13"
+  - name: "🇸🇬 [BL] Сервер 9"
     type: vless
     server: 140.245.113.33
     port: 443
@@ -176,7 +124,7 @@ proxies:
     reality-opts:
       public-key: "tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY"
       short-id: "c940a3b6d60b8611"
-  - name: "🇸🇬 [BL] Сервер 14"
+  - name: "🇸🇬 [BL] Сервер 10"
     type: vless
     server: 47.84.226.221
     port: 443
@@ -190,19 +138,20 @@ proxies:
     reality-opts:
       public-key: "gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo"
       short-id: "e1c483f9d4437d42"
-  - name: "🇸🇬 [BL] Сервер 15"
+  - name: "🇸🇬 [BL] Сервер 11"
     type: vless
     server: 194.233.67.103
     port: 2053
     uuid: "100cfbe2-afd5-40cf-84df-063b010ee759"
     network: "tcp"
     servername: "www.apple.com"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
       public-key: "un_9X4oh5ODWIcXl_jiuUaox4XOJE7oZpSPWGb46tRI"
       short-id: "07a66150eac3db28"
-  - name: "🇸🇬 [BL] Сервер 16"
+  - name: "🇸🇬 [BL] Сервер 12"
     type: vless
     server: 149.88.106.72
     port: 52014
@@ -216,7 +165,7 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇸🇬 [BL] Сервер 17"
+  - name: "🇸🇬 [BL] Сервер 13"
     type: vless
     server: 45.32.126.249
     port: 443
@@ -224,12 +173,195 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "www.microsoft.com"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
       public-key: "4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk"
       short-id: "aac3e885ab704d81"
-  - name: "🇸🇬 [BL] Сервер 18"
+  - name: "🇸🇬 [BL/CF] Сервер 14"
+    type: vless
+    server: 156.224.76.205
+    port: 443
+    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
+    network: "ws"
+    servername: "vp10.pages.dev"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vp10.pages.dev"
+  - name: "🇸🇬 [BL/CF] Сервер 15"
+    type: vless
+    server: proxyip.hk.cmliussss.net
+    port: 443
+    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
+    network: "ws"
+    servername: "vp10.pages.dev"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "vp10.pages.dev"
+  - name: "🇸🇬 [BL/CF] Сервер 16"
+    type: vless
+    server: 161.118.250.135
+    port: 443
+    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
+    network: "ws"
+    servername: "vp58.cc.cd"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vp58.cc.cd"
+  - name: "🇸🇬 [BL/CF] Сервер 17"
+    type: vless
+    server: 161.118.227.139
+    port: 8443
+    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
+    network: "ws"
+    servername: "senflarelink-node-m3bfbn.pages.dev"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/flow="
+      headers:
+        Host: "senflarelink-node-m3bfbn.pages.dev"
+  - name: "🇸🇬 [BL/CF] Сервер 18"
+    type: vless
+    server: 146.235.22.161
+    port: 443
+    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
+    network: "ws"
+    servername: "vp58.cc.cd"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vp58.cc.cd"
+  - name: "🇸🇬 [BL/CF] Сервер 19"
+    type: vless
+    server: 194.233.71.41
+    port: 8443
+    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
+    network: "ws"
+    servername: "senflarelink-node-wj1gsa.pages.dev"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/flow=fp=chrome"
+      headers:
+        Host: "senflarelink-node-wj1gsa.pages.dev"
+  - name: "🇸🇬 [BL/CF] Сервер 20"
+    type: vless
+    server: 149.118.146.66
+    port: 443
+    uuid: "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
+    network: "ws"
+    servername: "vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev"
+  - name: "🇸🇬 [BL/CF] Сервер 21"
+    type: vless
+    server: 43.134.187.97
+    port: 8443
+    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
+    network: "ws"
+    servername: "senflarelink-node-2ott2x.pages.dev"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "senflarelink-node-2ott2x.pages.dev"
+  - name: "🇸🇬 [BL/CF] Сервер 22"
+    type: vless
+    server: 140.245.89.176
+    port: 8443
+    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
+    network: "ws"
+    servername: "senflarelink-node-2ott2x.pages.dev"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/flow="
+      headers:
+        Host: "senflarelink-node-2ott2x.pages.dev"
+  - name: "🇸🇬 [BL/CF] Сервер 23"
+    type: vless
+    server: 124.244.55.157
+    port: 443
+    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
+    network: "ws"
+    servername: "vp10.pages.dev"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+  - name: "🇸🇬 [BL/CF] Сервер 24"
+    type: vless
+    server: 149.118.145.15
+    port: 443
+    uuid: "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
+    network: "ws"
+    servername: "vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+  - name: "🇸🇬 [BL] Сервер 25"
+    type: vless
+    server: 142.91.100.218
+    port: 443
+    uuid: "0741cea1-e32c-4ed1-aefd-d975aa05a27d"
+    network: "xhttp"
+    servername: "sga.astra-luxe.top"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "66vFyIJbceHGDAQONaCejpwkvjzIuUMvMkzVry4OeEs"
+    xhttp-opts:
+      path: "/eec12784317a"
+      host: "sga.astra-luxe.top"
+      mode: "auto"
+  - name: "🇸🇬 [BL] Сервер 26"
+    type: vmess
+    server: 149.88.23.202
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    cipher: "auto"
+    alterId: 0
+    network: "tcp"
+    servername: "149.88.23.202"
+  - name: "🇸🇬 [BL] Сервер 27"
+    type: vmess
+    server: 149.88.23.207
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    cipher: "auto"
+    alterId: 0
+    network: "tcp"
+    ws-opts:
+      path: "/"
+  - name: "🇸🇬 [BL] Сервер 28"
     type: vmess
     server: 141.193.213.20
     port: 8443
@@ -243,22 +375,17 @@ proxies:
       path: "/"
       headers:
         Host: "matrix.phonicsindia.mobi"
-  - name: "🇸🇬 [BL] Сервер 19"
+  - name: "🇸🇬 [BL] Сервер 29"
     type: vmess
-    server: 149.88.23.202
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    server: 141.193.213.21
+    port: 8443
+    uuid: "bd67fcd2-ec34-40a6-aac6-67731f2d7011"
     cipher: "auto"
     alterId: 0
-    network: "tcp"
-    servername: "149.88.23.202"
-  - name: "🇸🇬 [BL] Сервер 20"
-    type: vmess
-    server: 149.88.23.207
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    cipher: "auto"
-    alterId: 0
-    network: "tcp"
+    network: "ws"
+    servername: "matrix.phonicsindia.mobi"
+    tls: true
     ws-opts:
       path: "/"
+      headers:
+        Host: "matrix.phonicsindia.mobi"

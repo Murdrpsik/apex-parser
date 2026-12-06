@@ -26,3 +26,31 @@ proxies:
     reality-opts:
       public-key: "x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY"
       short-id: "c78cf8492031bfb0"
+  - name: "🇰🇷 [BL/CF] Сервер 3"
+    type: vless
+    server: 140.245.78.119
+    port: 8443
+    uuid: "b789f9f2-4c24-49f5-8c8d-d023b8777f3f"
+    network: "ws"
+    servername: "senflarelink-node-4ov84o.pages.dev"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/flow="
+      headers:
+        Host: "senflarelink-node-4ov84o.pages.dev"
+  - name: "🇰🇷 [BL/CF] Сервер 4"
+    type: vless
+    server: 131.186.22.95
+    port: 8443
+    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
+    network: "ws"
+    servername: "senflarelink-node-il65vh.pages.dev"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "senflarelink-node-il65vh.pages.dev"
