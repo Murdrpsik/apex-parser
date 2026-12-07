@@ -1,5 +1,32 @@
 proxies:
-  - name: "🇲🇽 [BL] Сервер 1"
+  - name: "🇲🇽 [WL/CF] Сервер 1"
+    type: vless
+    server: 216.238.80.148
+    port: 8443
+    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
+    network: "ws"
+    servername: "senflarelink-node-wj1gsa.pages.dev"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/flow=fp=chrome"
+      headers:
+        Host: "senflarelink-node-wj1gsa.pages.dev"
+  - name: "🇲🇽 [BL] Сервер 2"
+    type: vless
+    server: mex.sys-api-gateway.net
+    port: 443
+    uuid: "73615ac1-d383-4a53-a362-7de354de74ec"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "mex.sys-api-gateway.net"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "3MBv_-y6WDiDFz-uHwWc-2tgMAdA8-MzUo3HE8m10GY"
+      short-id: "1121"
+  - name: "🇲🇽 [BL] Сервер 3"
     type: vless
     server: 147.78.1.180
     port: 443

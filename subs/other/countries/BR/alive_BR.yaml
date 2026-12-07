@@ -13,9 +13,23 @@ proxies:
     reality-opts:
       public-key: "4cIODdpKT5X1MtkCKo2_TzgQoB-F39jQ-GQqu7n3jAg"
       short-id: "1121"
-  - name: "🇧🇷 [BL] Сервер 2"
+  - name: "🇧🇷 [BL/CF] Сервер 2"
+    type: vless
+    server: 43.174.195.1
+    port: 443
+    uuid: "24916ad0-847d-4522-9e17-f4347dee57fd"
+    network: "ws"
+    servername: "kv.074167.xyz"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "kv.074167.xyz"
+  - name: "🇧🇷 [BL] Сервер 3"
     type: vmess
-    server: 103.14.27.207
+    server: 103.88.232.55
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     cipher: "auto"

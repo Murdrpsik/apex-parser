@@ -1,21 +1,5 @@
 proxies:
-  - name: "🇸🇪 [WL] Сервер 1"
-    type: trojan
-    server: 185.86.145.223
-    port: 8449
-    password: "96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY"
-    sni: "sw-one.quickgo.cc"
-    client-fingerprint: "firefox"
-    udp: true
-  - name: "🇸🇪 [WL] Сервер 2"
-    type: trojan
-    server: 185.86.147.170
-    port: 24764
-    password: "96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY"
-    sni: "node1-sw.quickgo.cc"
-    client-fingerprint: "firefox"
-    udp: true
-  - name: "🇺🇸 [WL] Сервер 3"
+  - name: "🇺🇸 [WL] Сервер 1"
     type: trojan
     server: 217.77.8.203
     port: 443
@@ -23,133 +7,69 @@ proxies:
     sni: "pme.acon-script.store"
     udp: true
     ws-opts:
-      path: "/acon-trojan-ws"
+      path: "%2Facon-trojan-ws"
       headers:
         Host: "pme.acon-script.store"
-  - name: "🇺🇸 [WL] Сервер 4"
+  - name: "🇫🇷 [WL/CF] Сервер 2"
     type: trojan
-    server: 5.45.119.170
+    server: 185.239.48.154
     port: 8443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    sni: "uuu-2-8uuu.ccc3cosmo.top"
-    client-fingerprint: "chrome"
+    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
+    sni: "likejennie.pages.dev"
+    client-fingerprint: "firefox"
     udp: true
     ws-opts:
-      path: "/images"
+      path: "/"
       headers:
-        Host: "uuu-2-8uuu.ccc3cosmo.top"
-  - name: "🇧🇬 [WL] Сервер 5"
+        Host: "likejennie.pages.dev"
+  - name: "🇫🇷 [BL] Сервер 3"
     type: trojan
-    server: 185.141.60.248
+    server: 136.176.67.243
     port: 8443
-    password: "96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY"
-    sni: "bg.cloudload.org"
+    password: "3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV"
+    sni: "fr.pipewer.com"
+    client-fingerprint: "firefox"
+    udp: true
+  - name: "🇫🇷 [BL] Сервер 4"
+    type: trojan
+    server: fr.pipewer.com
+    port: 8443
+    password: "3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV"
+    sni: "fr.pipewer.com"
+    client-fingerprint: "firefox"
+    udp: true
+  - name: "🇩🇪 [BL] Сервер 5"
+    type: trojan
+    server: t21.emnode.top
+    port: 8773
+    password: "afb659e0-ffab-471e-b682-696f8c5b3c47"
+    sni: "t21.emnode.top"
+    client-fingerprint: "firefox"
+    udp: true
+  - name: "🇩🇪 [BL] Сервер 6"
+    type: trojan
+    server: 156.226.174.41
+    port: 3232
+    password: "afb659e0-ffab-471e-b682-696f8c5b3c47"
+    sni: "t29.emnode.top"
+    udp: true
+  - name: "🇩🇪 [BL] Сервер 7"
+    type: trojan
+    server: t29.emnode.top
+    port: 3232
+    password: "afb659e0-ffab-471e-b682-696f8c5b3c47"
+    sni: "t29.emnode.top"
+    client-fingerprint: "chrome"
+    udp: true
+  - name: "🇳🇱 [BL] Сервер 8"
+    type: trojan
+    server: sapatapanel-production.up.railway.app
+    port: 443
+    password: "0foUZjIeVGV7m1uezryT3qzzf3e6ehbg"
+    sni: "sapatapanel-production.up.railway.app"
     client-fingerprint: "safari"
     udp: true
-  - name: "🇲🇾 [WL] Сервер 6"
-    type: trojan
-    server: 62.171.141.237
-    port: 2053
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    sni: "44-ml-2.ccc4vortex.top"
-    udp: true
     ws-opts:
-      path: "/images"
-  - name: "🇪🇺 [WL] Сервер 7"
-    type: trojan
-    server: 185.86.147.108
-    port: 7447
-    password: "96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY"
-    sni: "nodesw102.cheapgo.cc"
-    client-fingerprint: "firefox"
-    udp: true
-  - name: "🇺🇸 [WL] Сервер 8"
-    type: trojan
-    server: 5.101.180.125
-    port: 8443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    sni: "uuu-2-8uuu.ccc3cosmo.top"
-    client-fingerprint: "chrome"
-    udp: true
-    ws-opts:
-      path: "/images"
+      path: "/live/c5749d53-72e8-4dc2-92a7-755ea87c2094?ed=2560"
       headers:
-        Host: "uuu-2-8uuu.ccc3cosmo.top"
-  - name: "🇺🇸 [BL] Сервер 9"
-    type: trojan
-    server: 193.219.97.183
-    port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    sni: "uuu-2-8uuu.ccc3cosmo.top"
-    udp: true
-    ws-opts:
-      path: "/images"
-  - name: "🌐 [BL] Сервер 10"
-    type: trojan
-    server: 103.107.53.42
-    port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    sni: "uuu-2-8uuu.ccc3cosmo.top"
-    client-fingerprint: "firefox"
-    udp: true
-    ws-opts:
-      path: "/images"
-      headers:
-        Host: "uuu-2-8uuu.ccc3cosmo.top"
-  - name: "🇺🇸 [BL] Сервер 11"
-    type: trojan
-    server: 206.189.146.48
-    port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    sni: "uuu-2-8uuu.ccc3cosmo.top"
-    client-fingerprint: "chrome"
-    udp: true
-    ws-opts:
-      path: "/images"
-      headers:
-        Host: "uuu-2-8uuu.ccc3cosmo.top"
-  - name: "🇺🇸 [BL] Сервер 12"
-    type: trojan
-    server: 89.22.233.52
-    port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    sni: "uuu-2-8uuu.ccc3cosmo.top"
-    client-fingerprint: "chrome"
-    udp: true
-    ws-opts:
-      path: "/images"
-      headers:
-        Host: "uuu-2-8uuu.ccc3cosmo.top"
-  - name: "🇺🇸 [BL] Сервер 13"
-    type: trojan
-    server: 137.184.191.160
-    port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    sni: "uuu-2-8uuu.ccc3cosmo.top"
-    client-fingerprint: "firefox"
-    udp: true
-    ws-opts:
-      path: "/images"
-      headers:
-        Host: "uuu-2-8uuu.ccc3cosmo.top"
-  - name: "🇺🇸 [BL] Сервер 14"
-    type: trojan
-    server: 162.212.155.85
-    port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    sni: "uuu-2-8uuu.ccc3cosmo.top"
-    client-fingerprint: "firefox"
-    udp: true
-    ws-opts:
-      path: "/images"
-      headers:
-        Host: "uuu-2-8uuu.ccc3cosmo.top"
-  - name: "🇺🇸 [BL] Сервер 15"
-    type: trojan
-    server: 104.248.153.206
-    port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    sni: "uuu-2-8uuu.ccc3cosmo.top"
-    udp: true
-    ws-opts:
-      path: "/images"
+        Host: "sapatapanel-production.up.railway.app"

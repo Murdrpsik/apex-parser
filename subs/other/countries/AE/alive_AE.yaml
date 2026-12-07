@@ -1,6 +1,20 @@
 proxies:
   - name: "🇦🇪 [BL] Сервер 1"
     type: vless
+    server: ae-v1.sys-api-gateway.net
+    port: 443
+    uuid: "73615ac1-d383-4a53-a362-7de354de74ec"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "ae-v1.sys-api-gateway.net"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "lZ4CDASOuN7NLKwJLGdtB89zTPpLHf5w0TNle80xBUs"
+      short-id: "112661"
+  - name: "🇦🇪 [BL] Сервер 2"
+    type: vless
     server: 144.31.130.140
     port: 443
     uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
@@ -13,16 +27,3 @@ proxies:
     reality-opts:
       public-key: "nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo"
       short-id: "eda3fdbedf69a6a3"
-  - name: "🇦🇪 [BL] Сервер 2"
-    type: vless
-    server: 82.148.240.236
-    port: 443
-    uuid: "edbe36cb-e322-4e10-ad34-36e6ea72c543"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "sjneqco9y9.assetgrid.space"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA"

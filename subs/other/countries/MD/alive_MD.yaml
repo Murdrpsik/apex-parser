@@ -1,18 +1,15 @@
 proxies:
-  - name: "🇲🇩 [BL] Сервер 1"
+  - name: "🇲🇩 [WL/CF] Сервер 1"
     type: vless
-    server: 83.141.79.213
+    server: 194.180.191.200
     port: 443
-    uuid: "02760a90-7bd9-428f-8232-e2f470a776e5"
-    network: "xhttp"
-    servername: "jitsi.cfdatasync.ru"
-    client-fingerprint: "firefox"
+    uuid: "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
+    network: "ws"
+    servername: "v2n5.11676767.xyz"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c"
-      short-id: "84049cca0dcba66b"
-    xhttp-opts:
-      path: "/xmpp-websocket/"
-      host: "jitsi.cfdatasync.ru"
-      mode: "packet-up"
+    ws-opts:
+      path: "/doujin/channels/cb"
+      headers:
+        Host: "v2n5.11676767.xyz"

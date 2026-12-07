@@ -1,20 +1,6 @@
 proxies:
   - name: "🇦🇺 [BL] Сервер 1"
     type: vless
-    server: 51.161.204.242
-    port: 443
-    uuid: "3c778768-d511-4221-8be3-3eba45640e9e"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "l0I4SmPtUDyjp1PAeSxBJ5qr9vubCOl9w3b-eDI4x24"
-      short-id: "d432fe14bbdc17f6"
-  - name: "🇦🇺 [BL] Сервер 2"
-    type: vless
     server: 95.111.217.130
     port: 443
     uuid: "48b4baf5-184c-4ded-84f0-aed211097b86"
@@ -29,3 +15,17 @@ proxies:
     xhttp-opts:
       path: "/hjhhp9hgdpc3"
       mode: "packet-up"
+  - name: "🇦🇺 [BL] Сервер 2"
+    type: vless
+    server: 51.161.204.242
+    port: 443
+    uuid: "3c778768-d511-4221-8be3-3eba45640e9e"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "l0I4SmPtUDyjp1PAeSxBJ5qr9vubCOl9w3b-eDI4x24"
+      short-id: "d432fe14bbdc17f6"

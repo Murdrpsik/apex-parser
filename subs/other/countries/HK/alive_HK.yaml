@@ -7,25 +7,12 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "www.mtr.com.hk"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
       public-key: "N-fcZsehZk3eIoo3bfjCdtYXsy1luM9Iz6LscVEr33U"
   - name: "🇭🇰 [BL] Сервер 2"
-    type: vless
-    server: 139.28.168.7
-    port: 443
-    uuid: "524d7779-867a-426a-af78-cb282ef48573"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "status.ololo.wiki"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo"
-  - name: "🇭🇰 [BL] Сервер 3"
     type: vless
     server: 103.238.227.211
     port: 21001
@@ -38,48 +25,20 @@ proxies:
     reality-opts:
       public-key: "EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo"
       short-id: "b6dfd5c750351c57"
+  - name: "🇭🇰 [BL] Сервер 3"
+    type: vless
+    server: 203.23.128.153
+    port: 443
+    uuid: "73615ac1-d383-4a53-a362-7de354de74ec"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "hon.sys-api-gateway.net"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "i6H4tnGkX4tEtaF_YXi7acX8nboC5wKc0y4TdXXeiTg"
   - name: "🇭🇰 [BL] Сервер 4"
-    type: vless
-    server: 8.210.92.38
-    port: 443
-    uuid: "4fc9dc3d-0d57-49e7-9bc0-e323165241bf"
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    servername: "www.ebay.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA"
-      short-id: "d78318845237d9a9"
-  - name: "🇭🇰 [BL] Сервер 5"
-    type: vless
-    server: 38.207.178.28
-    port: 20086
-    uuid: "11a2709f-a1aa-4b97-9212-4d5cb0c83e53"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.paypal.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "fSVnXtIce23KOtqQjDuwRkNCM3mvWlva7bPNMfODv04"
-  - name: "🇭🇰 [BL] Сервер 6"
-    type: vless
-    server: 139.28.168.110
-    port: 443
-    uuid: "fe77a8e5-93bc-4465-8352-97c5d0631244"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "ultrahk.scalenot.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo"
-      short-id: "48900d5e744ad448"
-  - name: "🇭🇰 [BL] Сервер 7"
     type: vless
     server: 85.11.161.76
     port: 12391
@@ -93,7 +52,7 @@ proxies:
     reality-opts:
       public-key: "X7yrQMlwGPtAz3-tp5ZYNl4TsK7-eZhEZT_UXnIYYEc"
       short-id: "0ae49955ad8a90c4"
-  - name: "🇭🇰 [BL] Сервер 8"
+  - name: "🇭🇰 [BL] Сервер 5"
     type: vless
     server: 204.115.18.144
     port: 443
@@ -107,3 +66,84 @@ proxies:
     reality-opts:
       public-key: "l2LZUHHMVVbZwaIhBlMr-Vdpfo7I6_oFyOQdgZywOjI"
       short-id: "2fa9b0474b689aff"
+  - name: "🇭🇰 [BL/CF] Сервер 6"
+    type: vless
+    server: 185.206.171.66
+    port: 8443
+    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
+    network: "ws"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "senflarelink-node-7uv.pages.dev"
+  - name: "🇭🇰 [BL] Сервер 7"
+    type: vless
+    server: 38.207.178.28
+    port: 20086
+    uuid: "11a2709f-a1aa-4b97-9212-4d5cb0c83e53"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.paypal.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "fSVnXtIce23KOtqQjDuwRkNCM3mvWlva7bPNMfODv04"
+  - name: "🇭🇰 [BL/AI] Сервер 8"
+    type: vless
+    server: 139.28.168.110
+    port: 443
+    uuid: "fe77a8e5-93bc-4465-8352-97c5d0631244"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "ultrahk.scalenot.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo"
+      short-id: "48900d5e744ad448"
+  - name: "🇭🇰 [BL/CF] Сервер 9"
+    type: vless
+    server: 154.40.61.186
+    port: 8443
+    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
+    network: "ws"
+    servername: "senflarelink-node-wj1gsa.pages.dev"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/flow="
+      headers:
+        Host: "senflarelink-node-wj1gsa.pages.dev"
+  - name: "🇭🇰 [BL] Сервер 10"
+    type: vless
+    server: hk3n.wxgqlfx.vip
+    port: 35193
+    uuid: "35cbae61-ee10-4cb9-abb8-4950b35e9851"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE"
+      short-id: "e8daed2d"
+  - name: "🇭🇰 [BL/CF] Сервер 11"
+    type: vless
+    server: 103.247.28.203
+    port: 443
+    uuid: "64726966-0000-4000-8000-740000000000"
+    network: "ws"
+    servername: "parsa-panel-dy55x.railway1385-2a46.workers.dev"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "parsa-panel-dy55x.railway1385-2a46.workers.dev"

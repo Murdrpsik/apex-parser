@@ -1,17 +1,17 @@
 proxies:
-  - name: "🇨🇾 [WL] Сервер 1"
+  - name: "🇨🇾 [BL] Сервер 1"
     type: vless
-    server: 31.184.218.139
+    server: gw-cy-s1.api-mesh.dev
     port: 443
-    uuid: "edbe36cb-e322-4e10-ad34-36e6ea72c543"
+    uuid: "73615ac1-d383-4a53-a362-7de354de74ec"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "uxp3nuw3exp.edge-assets.click"
+    servername: "gw-cy-s1.api-mesh.dev"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA"
+      public-key: "fRg6WL8cZ4kNM0PlOTkZsWineqtl-nS3vAdwVFpWCjk"
   - name: "🇨🇾 [BL] Сервер 2"
     type: vless
     server: 62.3.32.65
@@ -27,9 +27,9 @@ proxies:
       public-key: "fRg6WL8cZ4kNM0PlOTkZsWineqtl-nS3vAdwVFpWCjk"
   - name: "🇨🇾 [BL] Сервер 3"
     type: vless
-    server: 195.133.93.179
+    server: 195.133.93.227
     port: 9543
-    uuid: "1863d809-4d9e-4b5b-bbdf-7b3ed14aaf56"
+    uuid: "54b7761a-113d-4f4c-8552-95cf3e314f15"
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "storage.yandexcloud.net"
