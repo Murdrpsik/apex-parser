@@ -1,95 +1,41 @@
 proxies:
-  - name: "🇭🇰 [WL] Сервер 1"
+  - name: "🇭🇰 [BL] Сервер 1"
     type: vless
-    server: 82.29.36.252
+    server: 144.31.93.197
     port: 443
-    uuid: "df0afe5d-4300-43fa-ae10-fece8bc90ee4"
+    uuid: "890b0708-9f5d-0009-ab9e-85cd03ab5f8e"
+    network: "grpc"
+    servername: "get.news-m3k2.darklinesrv.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    grpc-opts:
+      grpc-service-name: "api.v1.SyncService"
+      grpc-mode: "gun"
+  - name: "🇭🇰 [BL] Сервер 2"
+    type: vless
+    server: 38.207.178.28
+    port: 20086
+    uuid: "11a2709f-a1aa-4b97-9212-4d5cb0c83e53"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "www.mtr.com.hk"
+    servername: "www.paypal.com"
     client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "N-fcZsehZk3eIoo3bfjCdtYXsy1luM9Iz6LscVEr33U"
-  - name: "🇭🇰 [WL] Сервер 2"
-    type: vless
-    server: 82.29.36.252
-    port: 443
-    uuid: "df0afe5d-4300-43fa-ae10-fece8bc90ee4"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.mtr.com.hk"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "N-fcZsehZk3eIoo3bfjCdtYXsy1luM9Iz6LscVEr33U"
+      public-key: "fSVnXtIce23KOtqQjDuwRkNCM3mvWlva7bPNMfODv04"
   - name: "🇭🇰 [BL] Сервер 3"
     type: vless
-    server: 177.1.189.70
-    port: 2085
-    uuid: "d5b9b669-40f8-4cbb-9920-073e63301391"
+    server: 8.210.92.38
+    port: 443
+    uuid: "4fc9dc3d-0d57-49e7-9bc0-e323165241bf"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "ams.shelter-vpn.site"
+    servername: "www.ebay.com"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "y3Xtb-sqye2rjAPJLPoFrPWBlGs2ifSG14FjTUxyCGg"
-      short-id: "19e7c4a5b3d2f841"
-  - name: "🇭🇰 [BL] Сервер 4"
-    type: vless
-    server: 68.64.181.146
-    port: 10443
-    uuid: "df0afe5d-4300-43fa-ae10-fece8bc90ee4"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.mtr.com.hk"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "sS-uQdh2y2uuNFUN-yM1BGbQBR_hpnerdRZ6tWULFG4"
-      short-id: "c5b1b4a76bba"
-  - name: "🇭🇰 [BL] Сервер 5"
-    type: vless
-    server: 8.217.1.203
-    port: 8443
-    uuid: "8b17beac-b143-447d-aa68-14cbb121a602"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38"
-      short-id: "0bf55f64"
-  - name: "🇭🇰 [BL/CF] Сервер 6"
-    type: vless
-    server: 216.236.51.62
-    port: 1891
-    uuid: "b789f9f2-4c24-49f5-8c8d-d023b8777f3f"
-    network: "ws"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "senflarelink-node-ze0qm5.pages.dev"
-  - name: "🇭🇰 [BL/CF] Сервер 7"
-    type: vless
-    server: 185.206.171.66
-    port: 8443
-    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
-    network: "ws"
-    servername: "senflarelink-node-7uv.pages.dev"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/fp=chrome"
-      headers:
-        Host: "senflarelink-node-7uv.pages.dev"
+      public-key: "vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA"
+      short-id: "d78318845237d9a9"

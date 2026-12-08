@@ -1,18 +1,6 @@
 proxies:
   - name: "🇸🇨 [BL] Сервер 1"
     type: vless
-    server: 196.240.4.24
-    port: 443
-    uuid: "96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50"
-    network: "xhttp"
-    servername: "96c7d0b7.ferrin.uk"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    xhttp-opts:
-      path: "/lv"
-  - name: "🇸🇨 [BL] Сервер 2"
-    type: vless
     server: 196.240.6.118
     port: 443
     uuid: "96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50"
@@ -23,21 +11,21 @@ proxies:
     tls: true
     xhttp-opts:
       path: "/lv"
-  - name: "🇿🇦 [BL] Сервер 3"
+  - name: "🇿🇦 [BL] Сервер 2"
     type: ss
     server: 20.164.41.33
     port: 443
     password: "0lFlsFsSMLLgUnDj"
+    cipher: "chacha20-ietf-poly1305"
+  - name: "🇿🇦 [BL] Сервер 3"
+    type: ss
+    server: 102.37.156.224
+    port: 443
+    password: "aduB9HGxQHjA2SBMRjkHX6"
     cipher: "chacha20-ietf-poly1305"
   - name: "🇿🇦 [BL] Сервер 4"
     type: ss
     server: 102.133.165.160
     port: 16233
     password: "Xsy8Ox4yOV3xLlpxtjzs3X"
-    cipher: "chacha20-ietf-poly1305"
-  - name: "🇿🇦 [BL] Сервер 5"
-    type: ss
-    server: 102.37.156.224
-    port: 443
-    password: "aduB9HGxQHjA2SBMRjkHX6"
     cipher: "chacha20-ietf-poly1305"

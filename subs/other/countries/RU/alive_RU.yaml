@@ -1,104 +1,21 @@
 proxies:
   - name: "🇷🇺 [WL] Сервер 1"
-    type: trojan
-    server: 185.229.9.95
-    port: 443
-    password: "hspGc8dw1kxtGanSPVoKUJG_JVh5cp"
-    sni: "node252.overgroup.cloud"
-    client-fingerprint: "chrome"
-    udp: true
-  - name: "🇷🇺 [WL] Сервер 2"
     type: ss
     server: 195.19.12.221
     port: 1080
     password: "tQEAA77-kx0ciqh-3lu_pIlD"
     cipher: "aes-256-gcm"
-  - name: "🇷🇺 [WL] Сервер 3"
-    type: vless
-    server: 83.141.70.102
-    port: 443
-    uuid: "d061d0e9-1349-499b-99fa-6ff91d23097d"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "ru1.cloudgran.net"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "VpN3_lWVgQvtLOgSfnV90HJNfHuEp8-kpcLlcWfcWxA"
-      short-id: "caee11cf164c6e6a"
-  - name: "🇷🇺 [WL] Сервер 4"
-    type: vless
-    server: 85.198.97.62
-    port: 444
-    uuid: "835854ab-6aa9-4f7e-8ac9-22ce704b7022"
-    network: "xhttp"
-    servername: "ads.x5.ru"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "0u9w0rv8crXDlW7ylRKWAqWBmkvDWF1dMEXhxda9w0M"
-      short-id: "a1b2c3d4"
-    xhttp-opts:
-      path: "/grpc"
-  - name: "🇷🇺 [WL/CF] Сервер 5"
+  - name: "🇷🇺 [WL/CF] Сервер 2"
     type: vless
     server: 48.102.213.255
     port: 443
     uuid: "9a14a0b0-fe92-4d5e-aeb6-2367c8440207"
     network: "xhttp"
     servername: "ru1.meowcat.me"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     xhttp-opts:
       path: "/3d1dff6cb6b2"
-  - name: "🇷🇺 [WL] Сервер 6"
-    type: vless
-    server: 109.120.152.206
-    port: 8444
-    uuid: "2eb3f0d0-c59d-441d-8a62-566ed6367005"
-    network: "xhttp"
-    servername: "ru-25-lz4j.new-wave-split.site"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    xhttp-opts:
-      path: "/xh"
-      host: "ru-25-lz4j.new-wave-split.site"
-      mode: "auto"
-  - name: "🇷🇺 [WL] Сервер 7"
-    type: vless
-    server: 81.177.219.5
-    port: 443
-    uuid: "b81fe437-435b-0001-9d55-95a5380f70b1"
-    network: "tcp"
-    servername: "udhyobgesvdlfftypb.fcloudservices.site"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-  - name: "🇷🇺 [WL] Сервер 8"
-    type: vless
-    server: 81.177.219.6
-    port: 443
-    uuid: "d907d574-7e30-0001-8d55-dc29547992e4"
-    network: "tcp"
-    servername: "znydjqakzbesljwrjv.fcloudservices.site"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-  - name: "🇷🇺 [WL] Сервер 9"
-    type: vless
-    server: 78.159.240.148
-    port: 2083
-    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
-    network: "xhttp"
-    servername: "warmgull.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    xhttp-opts:
-      path: "/api/v1/upload"
-      host: "warmgull.com"
+      host: "ru1.meowcat.me"
       mode: "auto"

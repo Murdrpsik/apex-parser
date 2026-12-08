@@ -29,11 +29,11 @@ proxies:
   - name: "🇨🇭 [WL/AI] Сервер 4"
     type: vless
     server: 31.58.137.246
-    port: 62025
+    port: 55028
     uuid: "d9328121-9f80-4a6f-85fb-e2e3294d80c6"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "m.avito.ru"
+    servername: "avito.ru"
     client-fingerprint: "firefox"
     udp: true
     tls: true
@@ -56,20 +56,18 @@ proxies:
       short-id: "19253fae84102271"
   - name: "🇨🇭 [BL] Сервер 6"
     type: vless
-    server: 193.151.108.87
-    port: 8443
-    uuid: "2c11e026-9a44-47f4-9232-712c7a5288ce"
-    network: "grpc"
-    servername: "static-dpeg4.googleapis.sbs"
+    server: 37.156.46.245
+    port: 29004
+    uuid: "9eb74f46-a4d2-4776-8298-35b6dbb218e4"
+    network: "xhttp"
+    servername: "chtls.timingsupport.ir"
     client-fingerprint: "firefox"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "wTzNpD3UC_jgJ7nmzJwMyrz7l6lhta9uC50oN-q6UDs"
-      short-id: "b862c7ae"
-    grpc-opts:
-      grpc-service-name: "telemetry.v1.IngestService/StreamEvents"
-      grpc-mode: "gun"
+    xhttp-opts:
+      path: "/"
+      host: "chtls.timingsupport.ir"
+      mode: "auto"
   - name: "🇨🇭 [BL] Сервер 7"
     type: vless
     server: 143.246.202.102
@@ -92,7 +90,7 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "cloudflare.com"
-    client-fingerprint: "ios"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
@@ -134,7 +132,7 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "cloudflare.com"
-    client-fingerprint: "safari"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
@@ -168,33 +166,29 @@ proxies:
       short-id: "8e80a263986b5eac"
   - name: "🇨🇭 [BL] Сервер 14"
     type: vless
-    server: 179.237.118.72
-    port: 2443
-    uuid: "30ad1813-c386-42f6-ac76-48f0310017cf"
-    network: "xhttp"
-    servername: "play.google.com"
-    client-fingerprint: "chrome"
+    server: fcbda2g.ch1.h1clayd.click
+    port: 443
+    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    network: "grpc"
+    servername: "fcbda2g.ch1.h1clayd.click"
+    client-fingerprint: "safari"
     udp: true
     tls: true
     reality-opts:
-      public-key: "nF3z4aJfhgxDF1_O4S912pY8jF-lKJwZ_U82j0Yt8Sw"
-      short-id: "5af7be18adb1ab8e"
-    xhttp-opts:
-      path: "/"
-      host: "ch.de-smart.rehan-iogsar.ir"
+      public-key: "4-wFukWF_9gseyS__CzzRXpnMDXFQUVUGoMVzipFQjk"
+      short-id: "382b3627f689eb99"
+    grpc-opts:
+      grpc-service-name: "e5095a920705"
   - name: "🇨🇭 [BL] Сервер 15"
     type: vless
-    server: 179.237.119.97
-    port: 2443
-    uuid: "30ad1813-c386-42f6-ac76-48f0310017cf"
-    network: "xhttp"
-    servername: "play.google.com"
-    client-fingerprint: "chrome"
+    server: 153.56.229.45
+    port: 443
+    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    network: "tcp"
+    servername: "db66aft.ch1.h1clayd.click"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "nF3z4aJfhgxDF1_O4S912pY8jF-lKJwZ_U82j0Yt8Sw"
-      short-id: "5af7be18adb1ab8e"
-    xhttp-opts:
-      path: "/"
-      host: "ch.de-smart.rehan-iogsar.ir"
+      public-key: "a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY"
+      short-id: "8e80a263986b5eac"

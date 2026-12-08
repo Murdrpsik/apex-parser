@@ -1,35 +1,9 @@
 proxies:
-  - name: "🇷🇺 [WL] Сервер 1"
+  - name: "🇵🇱 [BL] Сервер 1"
     type: trojan
-    server: 185.229.9.95
+    server: 151.115.101.137
     port: 443
-    password: "hspGc8dw1kxtGanSPVoKUJG_JVh5cp"
-    sni: "node252.overgroup.cloud"
+    password: "y7crJUuoHQHxwuAbhPwAEcM8J_A4VG0s"
+    sni: "static.24ip.me"
     client-fingerprint: "chrome"
-    udp: true
-  - name: "🇺🇸 [WL] Сервер 2"
-    type: trojan
-    server: 217.77.8.203
-    port: 443
-    password: "DEVV-ACON"
-    sni: "pme.acon-script.store"
-    udp: true
-    ws-opts:
-      path: "/acon-trojan-ws"
-      headers:
-        Host: "pme.acon-script.store"
-  - name: "🌐 [BL] Сервер 3"
-    type: trojan
-    server: 156.226.174.41
-    port: 8773
-    password: "afb659e0-ffab-471e-b682-696f8c5b3c47"
-    sni: "t21.emnode.top"
-    udp: true
-  - name: "🇫🇷 [BL] Сервер 4"
-    type: trojan
-    server: 46.173.17.131
-    port: 443
-    password: "O7F9vNndhp"
-    sni: "46.173.17.131"
-    client-fingerprint: "firefox"
     udp: true
