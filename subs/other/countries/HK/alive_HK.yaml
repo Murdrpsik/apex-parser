@@ -27,17 +27,18 @@ proxies:
       public-key: "N-fcZsehZk3eIoo3bfjCdtYXsy1luM9Iz6LscVEr33U"
   - name: "🇭🇰 [BL] Сервер 3"
     type: vless
-    server: 103.238.227.211
-    port: 21001
-    uuid: "52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a"
+    server: 177.1.189.70
+    port: 2085
+    uuid: "d5b9b669-40f8-4cbb-9920-073e63301391"
     network: "tcp"
-    servername: "www.cloudflare.com"
+    flow: "xtls-rprx-vision"
+    servername: "ams.shelter-vpn.site"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo"
-      short-id: "b6dfd5c750351c57"
+      public-key: "y3Xtb-sqye2rjAPJLPoFrPWBlGs2ifSG14FjTUxyCGg"
+      short-id: "19e7c4a5b3d2f841"
   - name: "🇭🇰 [BL] Сервер 4"
     type: vless
     server: 68.64.181.146
@@ -54,42 +55,41 @@ proxies:
       short-id: "c5b1b4a76bba"
   - name: "🇭🇰 [BL] Сервер 5"
     type: vless
-    server: 139.28.168.7
-    port: 443
-    uuid: "524d7779-867a-426a-af78-cb282ef48573"
+    server: 8.217.1.203
+    port: 8443
+    uuid: "8b17beac-b143-447d-aa68-14cbb121a602"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "status.ololo.wiki"
-    client-fingerprint: "firefox"
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo"
-  - name: "🇭🇰 [BL] Сервер 6"
+      public-key: "74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38"
+      short-id: "0bf55f64"
+  - name: "🇭🇰 [BL/CF] Сервер 6"
     type: vless
-    server: 85.11.161.76
-    port: 12391
-    uuid: "466f1e48-4591-4827-85f6-2e3f3719ebaa"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "zapas.travel-train.cc"
-    client-fingerprint: "firefox"
+    server: 216.236.51.62
+    port: 1891
+    uuid: "b789f9f2-4c24-49f5-8c8d-d023b8777f3f"
+    network: "ws"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "X7yrQMlwGPtAz3-tp5ZYNl4TsK7-eZhEZT_UXnIYYEc"
-      short-id: "0ae49955ad8a90c4"
-  - name: "🇭🇰 [BL] Сервер 7"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "senflarelink-node-ze0qm5.pages.dev"
+  - name: "🇭🇰 [BL/CF] Сервер 7"
     type: vless
-    server: 139.28.169.201
-    port: 443
-    uuid: "66620e0a-2c6e-45f7-a6b2-36839ffcb0e6"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "hk-ufo.maxleshax.icu"
-    client-fingerprint: "firefox"
+    server: 185.206.171.66
+    port: 8443
+    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
+    network: "ws"
+    servername: "senflarelink-node-7uv.pages.dev"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "DuKUpFN1nYgFK1e1jU2CjHI4eGN0g5ilLa8uWj5UzXQ"
-      short-id: "7fe95e327ac40d9d"
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "senflarelink-node-7uv.pages.dev"

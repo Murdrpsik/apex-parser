@@ -1,6 +1,19 @@
 proxies:
   - name: "🇮🇹 [BL] Сервер 1"
     type: vless
+    server: 82.118.16.187
+    port: 443
+    uuid: "dc2259c4-388e-4285-ba18-df619b6672b6"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.cloudflare.com"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU"
+      short-id: "cd6065902eea7a02"
+  - name: "🇮🇹 [BL] Сервер 2"
+    type: vless
     server: 82.118.16.189
     port: 443
     uuid: "29f178f7-f96f-46ba-8fc0-bbcd690ba788"
@@ -12,20 +25,78 @@ proxies:
     reality-opts:
       public-key: "zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4"
       short-id: "1e9a49dd374c1191"
-  - name: "🇮🇹 [BL] Сервер 2"
+  - name: "🇮🇹 [BL] Сервер 3"
     type: vless
-    server: 104.253.134.201
-    port: 2095
-    uuid: "d97fa448-3c3c-4da5-b9e5-8f62f35f68a0"
+    server: 179.255.190.12
+    port: 443
+    uuid: "5616efe6-28e9-445c-be5b-51c7e78d7d17"
+    network: "grpc"
+    servername: "download.cloud-accel.uk"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "c9JSXiOyZ9zQMk1kwMaol7PST9BmfJn_wxm01TKZCCU"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+      grpc-mode: "gun"
+  - name: "🇮🇹 [BL] Сервер 4"
+    type: vless
+    server: 5.231.80.70
+    port: 443
+    uuid: "524d7779-867a-426a-af78-cb282ef48573"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "img.zorropizza.top"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo"
+  - name: "🇮🇹 [BL] Сервер 5"
+    type: vless
+    server: 13.143.185.74
+    port: 8443
+    uuid: "2c11e026-9a44-47f4-9232-712c7a5288ce"
+    network: "grpc"
+    servername: "files-huiaq.googleapis.sbs"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "wF_zEX2YxDdykzuuFNdSnz29d7Tr6ofeiKhyBRks3RU"
+      short-id: "aac29f65"
+    grpc-opts:
+      grpc-service-name: "telemetry.v1.IngestService/StreamEvents"
+      grpc-mode: "gun"
+  - name: "🇮🇹 [BL] Сервер 6"
+    type: vless
+    server: 13.226.247.203
+    port: 443
+    uuid: "656823aa-f266-4698-b462-1c7d68076d14"
+    network: "ws"
+    servername: "d1u3sn9xmbr8lo.cloudfront.net"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "d1u3sn9xmbr8lo.cloudfront.net"
+  - name: "🇮🇹 [BL] Сервер 7"
+    type: vless
+    server: 57.131.38.163
+    port: 2053
+    uuid: "06184d34-c8c0-403b-9df7-f5cbd865650f"
     network: "tcp"
-    servername: "www.samsung.com"
+    servername: "www.cloudflare.com"
     client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "0gNxhlYDwIWcnPVDpL9iXbcw310jGKMfqn_nbGrTl3I"
-      short-id: "3889975c"
-  - name: "🇮🇹 [BL] Сервер 3"
+      public-key: "r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI"
+      short-id: "26add55edd7d1e11"
+  - name: "🇮🇹 [BL] Сервер 8"
     type: vless
     server: 13.143.185.101
     port: 443
@@ -33,49 +104,36 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "img.recipedaily.site"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
-  - name: "🇮🇹 [BL] Сервер 4"
-    type: vless
-    server: 57.131.38.163
-    port: 2053
-    uuid: "06184d34-c8c0-403b-9df7-f5cbd865650f"
-    network: "tcp"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI"
-      short-id: "26add55edd7d1e11"
-  - name: "🇮🇹 [BL] Сервер 5"
-    type: ss
-    server: 202.50.253.45
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-  - name: "🇮🇹 [BL] Сервер 6"
-    type: ss
-    server: 202.50.253.99
-    port: 19999
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    cipher: "aes-256-gcm"
-  - name: "🇮🇹 [BL] Сервер 7"
+  - name: "🇮🇹 [BL] Сервер 9"
     type: ss
     server: 202.50.253.63
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇮🇹 [BL] Сервер 8"
+  - name: "🇮🇹 [BL] Сервер 10"
     type: ss
-    server: 202.50.253.81
+    server: 202.50.253.36
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇮🇹 [BL] Сервер 9"
+  - name: "🇮🇹 [BL] Сервер 11"
     type: ss
-    server: 202.50.253.27
+    server: 202.50.253.18
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+  - name: "🇮🇹 [BL] Сервер 12"
+    type: ss
+    server: 202.50.253.99
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
+  - name: "🇮🇹 [BL] Сервер 13"
+    type: ss
+    server: 202.50.253.72
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"

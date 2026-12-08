@@ -1,67 +1,10 @@
 proxies:
   - name: "🇳🇴 [BL] Сервер 1"
     type: vless
-    server: no2.starmy.store
-    port: 443
-    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "no2.starmy.store"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM"
-      short-id: "e956f10dc81ca4e0"
-  - name: "🇳🇴 [BL] Сервер 2"
-    type: vless
-    server: 87.120.104.138
-    port: 443
-    uuid: "466f1e48-4591-4827-85f6-2e3f3719ebaa"
-    network: "grpc"
-    servername: "norway.travel-train.cc"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "k_qqLPUC4UWV_IbFaa6zlYJ0a4Elcqel4HldK_CGzR0"
-      short-id: "f4e700f47c5bf40c"
-    grpc-opts:
-      grpc-service-name: "edge-sync-v1"
-  - name: "🇳🇴 [BL] Сервер 3"
-    type: vless
-    server: 185.181.61.35
-    port: 8443
-    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "no1.nfnpx.online"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ"
-      short-id: "80658c8c412c90a1"
-  - name: "🇳🇴 [BL/AI] Сервер 4"
-    type: vless
-    server: 153.76.167.137
-    port: 2096
-    uuid: "e3b6a9f0-29dd-4d5d-9556-027d50e6b4ae"
-    network: "grpc"
-    servername: "id.vk.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-    grpc-opts:
-      grpc-service-name: "vless-grpc-reality"
-      grpc-mode: "gun"
-  - name: "🇳🇴 [BL/AI] Сервер 5"
-    type: vless
     server: 144.31.217.192
     port: 443
-    uuid: "66620e0a-2c6e-45f7-a6b2-36839ffcb0e6"
-    network: "tcp"
+    uuid: "3b19c8c8-81b9-4b68-8fb5-c7d199b69d02"
+    network: "raw"
     flow: "xtls-rprx-vision"
     servername: "no-serv.maxleshax.icu"
     client-fingerprint: "firefox"
@@ -70,3 +13,30 @@ proxies:
     reality-opts:
       public-key: "7eKl84Uv8TNgJPjctQF30DD7rjHjXFLGE9cA7ZAkYBs"
       short-id: "c67df904163da121"
+  - name: "🇳🇴 [BL] Сервер 2"
+    type: vless
+    server: 185.181.61.35
+    port: 8443
+    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "no1.nfnpx.online"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ"
+      short-id: "80658c8c412c90a1"
+  - name: "🇳🇴 [BL] Сервер 3"
+    type: vless
+    server: 91.217.206.61
+    port: 443
+    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "no2.starmy.store"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM"
+      short-id: "e956f10dc81ca4e0"

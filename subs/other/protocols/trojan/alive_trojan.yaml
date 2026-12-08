@@ -1,5 +1,13 @@
 proxies:
-  - name: "🇺🇸 [WL] Сервер 1"
+  - name: "🇷🇺 [WL] Сервер 1"
+    type: trojan
+    server: 185.229.9.95
+    port: 443
+    password: "hspGc8dw1kxtGanSPVoKUJG_JVh5cp"
+    sni: "node252.overgroup.cloud"
+    client-fingerprint: "chrome"
+    udp: true
+  - name: "🇺🇸 [WL] Сервер 2"
     type: trojan
     server: 217.77.8.203
     port: 443
@@ -7,69 +15,21 @@ proxies:
     sni: "pme.acon-script.store"
     udp: true
     ws-opts:
-      path: "%2Facon-trojan-ws"
+      path: "/acon-trojan-ws"
       headers:
         Host: "pme.acon-script.store"
-  - name: "🇫🇷 [WL/CF] Сервер 2"
+  - name: "🌐 [BL] Сервер 3"
     type: trojan
-    server: 185.239.48.154
-    port: 8443
-    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
-    sni: "likejennie.pages.dev"
-    client-fingerprint: "firefox"
-    udp: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "likejennie.pages.dev"
-  - name: "🇫🇷 [BL] Сервер 3"
-    type: trojan
-    server: 136.176.67.243
-    port: 8443
-    password: "3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV"
-    sni: "fr.pipewer.com"
-    client-fingerprint: "firefox"
-    udp: true
-  - name: "🇫🇷 [BL] Сервер 4"
-    type: trojan
-    server: fr.pipewer.com
-    port: 8443
-    password: "3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV"
-    sni: "fr.pipewer.com"
-    client-fingerprint: "firefox"
-    udp: true
-  - name: "🇩🇪 [BL] Сервер 5"
-    type: trojan
-    server: t21.emnode.top
+    server: 156.226.174.41
     port: 8773
     password: "afb659e0-ffab-471e-b682-696f8c5b3c47"
     sni: "t21.emnode.top"
+    udp: true
+  - name: "🇫🇷 [BL] Сервер 4"
+    type: trojan
+    server: 46.173.17.131
+    port: 443
+    password: "O7F9vNndhp"
+    sni: "46.173.17.131"
     client-fingerprint: "firefox"
     udp: true
-  - name: "🇩🇪 [BL] Сервер 6"
-    type: trojan
-    server: 156.226.174.41
-    port: 3232
-    password: "afb659e0-ffab-471e-b682-696f8c5b3c47"
-    sni: "t29.emnode.top"
-    udp: true
-  - name: "🇩🇪 [BL] Сервер 7"
-    type: trojan
-    server: t29.emnode.top
-    port: 3232
-    password: "afb659e0-ffab-471e-b682-696f8c5b3c47"
-    sni: "t29.emnode.top"
-    client-fingerprint: "chrome"
-    udp: true
-  - name: "🇳🇱 [BL] Сервер 8"
-    type: trojan
-    server: sapatapanel-production.up.railway.app
-    port: 443
-    password: "0foUZjIeVGV7m1uezryT3qzzf3e6ehbg"
-    sni: "sapatapanel-production.up.railway.app"
-    client-fingerprint: "safari"
-    udp: true
-    ws-opts:
-      path: "/live/c5749d53-72e8-4dc2-92a7-755ea87c2094?ed=2560"
-      headers:
-        Host: "sapatapanel-production.up.railway.app"
