@@ -6,9 +6,23 @@ proxies:
     uuid: "97b915bb-f536-4565-8044-8c11b6cf8fd7"
     network: "tcp"
     servername: "www.cloudflare.com"
-    client-fingerprint: "safari"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
       public-key: "x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY"
       short-id: "c78cf8492031bfb0"
+  - name: "🇰🇷 [BL/CF] Сервер 2"
+    type: vless
+    server: 131.186.22.95
+    port: 8443
+    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
+    network: "ws"
+    servername: "senflarelink-node-il65vh.pages.dev"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/flow="
+      headers:
+        Host: "senflarelink-node-il65vh.pages.dev"

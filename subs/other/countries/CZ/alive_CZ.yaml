@@ -1,0 +1,42 @@
+proxies:
+  - name: "🇨🇿 [BL] Сервер 1"
+    type: vless
+    server: 212.102.38.25
+    port: 443
+    uuid: "b34a52cb-cd52-49a8-9362-b8e97c151d49"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "udemy.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "23cb4W9THzBKsrECsLh-A_FcKZfkAtUONoDze8-GnQE"
+      short-id: "e90360ec7cc61b20"
+  - name: "🇨🇿 [BL/CF] Сервер 2"
+    type: vless
+    server: 91.199.147.41
+    port: 443
+    uuid: "4d945644-69ab-47e0-98b3-d43a6313135d"
+    network: "ws"
+    servername: "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chrome"
+      headers:
+        Host: "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
+  - name: "🇨🇿 [BL/AI] Сервер 3"
+    type: vless
+    server: 67.159.18.103
+    port: 443
+    uuid: "70f1f8b3-ccb0-4b6f-a4b0-74ef7d96bcf7"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "origin.sonyabibboop.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "-DL3dMy8tVI6uheqtPCeSX5fLqdyYlLLuhJLbueapUs"
+      short-id: "0406f33fd0cd9169"

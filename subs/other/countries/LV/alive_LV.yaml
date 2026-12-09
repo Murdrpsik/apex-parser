@@ -1,32 +1,33 @@
 proxies:
-  - name: "🇱🇻 [BL] Сервер 1"
+  - name: "🇱🇻 [WL] Сервер 1"
     type: vless
-    server: 195.123.213.28
-    port: 443
-    uuid: "02fcc1a4-ee90-4970-8bbb-4ffaa8109d24"
-    network: "raw"
-    flow: "xtls-rprx-vision"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo"
-      short-id: "5c256336e3b673fa"
-  - name: "🇱🇻 [BL] Сервер 2"
-    type: vless
-    server: 131.123.13.211
-    port: 443
-    uuid: "d5b9b669-40f8-4cbb-9920-073e63301391"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "fi-sn.shelter-vpn.site"
+    server: 212.193.162.88
+    port: 9449
+    uuid: "e619af60-043e-4636-878e-0add35e36791"
+    network: "xhttp"
+    servername: "dzen.ru"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk"
-      short-id: "fd68f2d46eb72c06"
+      public-key: "FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik"
+      short-id: "7062de7476118c96"
+    xhttp-opts:
+      path: "/api/v3/lv"
+      mode: "auto"
+  - name: "🇱🇻 [BL] Сервер 2"
+    type: vless
+    server: 95.182.80.144
+    port: 8443
+    uuid: "2db97b2a-8ce7-484c-99b2-51d96e563937"
+    network: "tcp"
+    servername: "www.speedtest.net"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI"
+      short-id: "52c46bf7fdd3b5be"
   - name: "🇱🇻 [BL] Сервер 3"
     type: vless
     server: 91.108.189.10
@@ -43,16 +44,3 @@ proxies:
     grpc-opts:
       grpc-service-name: "grpc"
       grpc-mode: "gun"
-  - name: "🇱🇻 [BL] Сервер 4"
-    type: vless
-    server: 95.182.80.144
-    port: 8443
-    uuid: "2db97b2a-8ce7-484c-99b2-51d96e563937"
-    network: "tcp"
-    servername: "www.speedtest.net"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI"
-      short-id: "52c46bf7fdd3b5be"

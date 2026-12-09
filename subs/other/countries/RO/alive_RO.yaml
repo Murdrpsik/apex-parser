@@ -4,7 +4,7 @@ proxies:
     server: 46.28.67.55
     port: 443
     uuid: "d1a6a033-fdbd-46a6-a177-3370ba042b9f"
-    network: "tcp"
+    network: "raw"
     flow: "xtls-rprx-vision"
     servername: "www.cloudflare.com"
     client-fingerprint: "firefox"
@@ -21,8 +21,22 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "cdnjs.com"
-    client-fingerprint: "qq"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
       public-key: "-JkmtskeFbthODWxFT1s7ljl-803v_t_XfLINDZuPgE"
+  - name: "🇷🇴 [BL] Сервер 3"
+    type: vless
+    server: 109.69.17.23
+    port: 2095
+    uuid: "ebaf39ae-45e8-445e-ac5e-c563792486f8"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "ro1.corgi-community.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "5BNeFgWttb0E-m_GyTLlzhs_m9dG4mcHO4AkIH-siAY"
+      short-id: "ee0a56b36e7012c1"

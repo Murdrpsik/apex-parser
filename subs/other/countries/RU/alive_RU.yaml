@@ -1,21 +1,99 @@
 proxies:
   - name: "🇷🇺 [WL] Сервер 1"
-    type: ss
-    server: 195.19.12.221
-    port: 1080
-    password: "tQEAA77-kx0ciqh-3lu_pIlD"
-    cipher: "aes-256-gcm"
-  - name: "🇷🇺 [WL/CF] Сервер 2"
     type: vless
-    server: 48.102.213.255
+    server: 81.177.219.10
     port: 443
-    uuid: "9a14a0b0-fe92-4d5e-aeb6-2367c8440207"
-    network: "xhttp"
-    servername: "ru1.meowcat.me"
+    uuid: "09339729-89f6-0001-a343-08c360e8a2c6"
+    network: "tcp"
+    servername: "lglhxmimbuedtcpovu.fcloudservices.site"
     client-fingerprint: "chrome"
     udp: true
     tls: true
-    xhttp-opts:
-      path: "/3d1dff6cb6b2"
-      host: "ru1.meowcat.me"
-      mode: "auto"
+  - name: "🇷🇺 [WL] Сервер 2"
+    type: vless
+    server: 81.177.219.10
+    port: 443
+    uuid: "28777c0f-99be-0001-98de-caa010be8458"
+    network: "tcp"
+    servername: "lglhxmimbuedtcpovu.fcloudservices.site"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+  - name: "🇷🇺 [WL] Сервер 3"
+    type: vless
+    server: 81.177.219.15
+    port: 443
+    uuid: "1f62de07-2561-0001-917c-3e54ffeff283"
+    network: "tcp"
+    servername: "nrevoozbupcondsrbc.fcloudservices.site"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+  - name: "🇷🇺 [WL] Сервер 4"
+    type: vless
+    server: 81.177.219.11
+    port: 443
+    uuid: "26cea5db-ff53-0001-8402-327dca2bd0c5"
+    network: "tcp"
+    servername: "ytuytlybwiulxahxsm.fcloudservices.site"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+  - name: "🇷🇺 [WL] Сервер 5"
+    type: vless
+    server: 81.177.219.11
+    port: 443
+    uuid: "2f205180-5ab5-0001-b0f9-bfb6add6fdac"
+    network: "tcp"
+    servername: "ytuytlybwiulxahxsm.fcloudservices.site"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+  - name: "🇷🇺 [WL] Сервер 6"
+    type: vless
+    server: 81.177.219.11
+    port: 443
+    uuid: "317e1b1e-12a7-0001-a8cf-e9b01ed4661c"
+    network: "tcp"
+    servername: "ytuytlybwiulxahxsm.fcloudservices.site"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+  - name: "🇷🇺 [WL] Сервер 7"
+    type: vless
+    server: 85.198.99.24
+    port: 8443
+    uuid: "4e72fa59-c7ba-4616-bd4a-8699f113d52b"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "ads.x5.ru"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "7DA8zRXZRlBGSTVghg3IaWVQG77KNbdr0fixw7HnFG0"
+      short-id: "31aed963a07b895b"
+  - name: "🇷🇺 [WL] Сервер 8"
+    type: vless
+    server: 176.57.215.54
+    port: 37508
+    uuid: "ef02c262-77a0-429f-8b8f-9eb6ad18f8c0"
+    network: "grpc"
+    servername: "www.oracle.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "_Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8"
+      short-id: "d3"
+  - name: "🇷🇺 [WL] Сервер 9"
+    type: vless
+    server: 187.55.172.172
+    port: 443
+    uuid: "36c7a91d-d589-4c26-ac59-a4999d700eb2"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "news.cityguide.site"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true

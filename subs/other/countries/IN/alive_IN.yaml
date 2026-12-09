@@ -1,32 +1,15 @@
 proxies:
-  - name: "🇮🇳 [BL] Сервер 1"
-    type: vless
-    server: 177.1.189.70
-    port: 2084
-    uuid: "d5b9b669-40f8-4cbb-9920-073e63301391"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "ams.shelter-vpn.site"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "y3Xtb-sqye2rjAPJLPoFrPWBlGs2ifSG14FjTUxyCGg"
-      short-id: "19e7c4a5b3d2f841"
-  - name: "🇮🇳 [BL] Сервер 2"
-    type: vless
-    server: 194.61.31.126
-    port: 2053
-    uuid: "5417d0d9-ba23-42a1-9425-bba5567a85e3"
-    network: "raw"
-    servername: "www.apple.com"
+  - name: "🇮🇳 [WL/CF] Сервер 1"
+    type: trojan
+    server: 103.111.114.87
+    port: 443
+    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
+    sni: "likejennie.pages.dev"
     client-fingerprint: "chrome"
     udp: true
-    tls: true
-    reality-opts:
-      public-key: "5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI"
-      short-id: "83877c9bc8b1934e"
-  - name: "🇮🇳 [BL] Сервер 3"
+    ws-opts:
+      path: "/"
+  - name: "🇮🇳 [BL] Сервер 2"
     type: vless
     server: 178.212.35.198
     port: 443
@@ -39,3 +22,16 @@ proxies:
     reality-opts:
       public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
       short-id: "6bdc8320"
+  - name: "🇮🇳 [BL] Сервер 3"
+    type: vless
+    server: 194.61.31.126
+    port: 2053
+    uuid: "5417d0d9-ba23-42a1-9425-bba5567a85e3"
+    network: "tcp"
+    servername: "www.apple.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI"
+      short-id: "83877c9bc8b1934e"
