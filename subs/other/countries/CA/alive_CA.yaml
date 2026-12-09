@@ -1,18 +1,18 @@
 proxies:
   - name: "🇨🇦 [BL] Сервер 1"
     type: vless
-    server: 179.255.176.26
-    port: 20129
-    uuid: "cc84e386-b814-4cc8-bef1-a0732da9a6b3"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "betmenvpn.store"
-    client-fingerprint: "safari"
+    server: 155.138.156.13
+    port: 8443
+    uuid: "34f62515-e6bf-458a-a823-09332361cc5d"
+    network: "ws"
+    servername: "lfk45ky1.zibayeman.com"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "UMxsvJW2VnITcnoBmK9AiMWK0iDZptSGTKY6l6cYfB8"
-      short-id: "0c68c075fb4afb06"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "lfk45ky1.zibayeman.com"
   - name: "🇨🇦 [BL] Сервер 2"
     type: vless
     server: 66.70.179.198
@@ -85,6 +85,20 @@ proxies:
       path: "/"
       mode: "packet-up"
   - name: "🇨🇦 [BL] Сервер 7"
+    type: vless
+    server: 179.255.184.47
+    port: 443
+    uuid: "ec7555c5-5827-486c-adbc-5b0584e01a88"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "edge-7e4c2b.cdn-edge-cache.art"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "GrED8Vo5CSIlLl6-QaFmLVBaBj6Jbi0wdgpD-CEA8Fg"
+      short-id: "0d4d9c9f56c86573"
+  - name: "🇨🇦 [BL] Сервер 8"
     type: vmess
     server: 134.195.196.211
     port: 18000
@@ -92,7 +106,7 @@ proxies:
     cipher: "auto"
     alterId: 0
     network: "tcp"
-  - name: "🇨🇦 [BL] Сервер 8"
+  - name: "🇨🇦 [BL] Сервер 9"
     type: vmess
     server: 23.162.200.198
     port: 18000

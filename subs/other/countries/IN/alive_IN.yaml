@@ -1,15 +1,5 @@
 proxies:
-  - name: "🇮🇳 [WL/CF] Сервер 1"
-    type: trojan
-    server: 103.111.114.87
-    port: 443
-    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
-    sni: "likejennie.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    ws-opts:
-      path: "/"
-  - name: "🇮🇳 [BL] Сервер 2"
+  - name: "🇮🇳 [BL] Сервер 1"
     type: vless
     server: 178.212.35.198
     port: 443
@@ -22,7 +12,7 @@ proxies:
     reality-opts:
       public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
       short-id: "6bdc8320"
-  - name: "🇮🇳 [BL] Сервер 3"
+  - name: "🇮🇳 [BL] Сервер 2"
     type: vless
     server: 194.61.31.126
     port: 2053
