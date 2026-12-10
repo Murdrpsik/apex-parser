@@ -1,6 +1,20 @@
 proxies:
   - name: "🇰🇷 [BL] Сервер 1"
     type: vless
+    server: 107.149.126.46
+    port: 443
+    uuid: "46e9a934-6a89-48c2-9832-38cfc70ea8d9"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.17173.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU"
+      short-id: "bd4d01addd9e9d51"
+  - name: "🇰🇷 [BL] Сервер 2"
+    type: vless
     server: 203.227.191.97
     port: 443
     uuid: "a816c16c-e49c-4504-b57c-8b984ba79c65"
@@ -13,17 +27,30 @@ proxies:
     reality-opts:
       public-key: "Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w"
       short-id: "48a23b8e56c6a285"
-  - name: "🇰🇷 [BL] Сервер 2"
+  - name: "🇰🇷 [BL] Сервер 3"
     type: vless
-    server: 54.180.248.86
+    server: 151.245.106.49
+    port: 2053
+    uuid: "97b915bb-f536-4565-8044-8c11b6cf8fd7"
+    network: "tcp"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY"
+      short-id: "c78cf8492031bfb0"
+  - name: "🇰🇷 [BL] Сервер 4"
+    type: vless
+    server: 43.155.208.90
     port: 443
-    uuid: "7e68e32f-8015-4f37-9082-70e8b0b58043"
+    uuid: "21096a6d-88df-49c7-8882-d09e73b4da95"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "api.ftpx.dev"
+    servername: "w.fugui.us"
     client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE"
-      short-id: "e04a526b0b09c765"
+      public-key: "J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4"
+      short-id: "9cab9354c40d5f68"

@@ -1,12 +1,12 @@
 proxies:
-  - name: "🇲🇩 [WL] Сервер 1"
+  - name: "🇲🇩 [BL] Сервер 1"
     type: vless
     server: 83.141.79.213
     port: 443
     uuid: "02760a90-7bd9-428f-8232-e2f470a776e5"
     network: "xhttp"
     servername: "jitsi.cfdatasync.ru"
-    client-fingerprint: "safari"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
@@ -28,3 +28,31 @@ proxies:
     tls: true
     grpc-opts:
       grpc-service-name: "mobile.api.Event"
+  - name: "🇲🇩 [BL/AI] Сервер 3"
+    type: vless
+    server: 94.158.245.25
+    port: 8443
+    uuid: "ff0e3201-aee0-4bde-8f9a-ec948e289ebe"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "it.nvidia.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "G_fY9pA9N6QmXPUMVPjnxzAqvpyvVRqbPZwOaC7iin0"
+      short-id: "aace430d"
+  - name: "🇲🇩 [BL/AI] Сервер 4"
+    type: vless
+    server: mz.digitang.shop
+    port: 8443
+    uuid: "ff0e3201-aee0-4bde-8f9a-ec948e289ebe"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "it.nvidia.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "G_fY9pA9N6QmXPUMVPjnxzAqvpyvVRqbPZwOaC7iin0"
+      short-id: "aace430d"

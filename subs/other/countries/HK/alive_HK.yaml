@@ -1,32 +1,45 @@
 proxies:
   - name: "🇭🇰 [BL] Сервер 1"
     type: vless
-    server: 38.207.178.28
-    port: 20086
-    uuid: "11a2709f-a1aa-4b97-9212-4d5cb0c83e53"
+    server: 64.118.134.42
+    port: 443
+    uuid: "bc4f0c67-f53b-579f-b555-43fdcc192f00"
     network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.paypal.com"
+    servername: "hk01.nube.mirrorspeed.com"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "fSVnXtIce23KOtqQjDuwRkNCM3mvWlva7bPNMfODv04"
+      public-key: "Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI"
+      short-id: "644b6810b537edec"
   - name: "🇭🇰 [BL] Сервер 2"
     type: vless
-    server: 156.226.168.221
-    port: 35193
-    uuid: "35cbae61-ee10-4cb9-abb8-4950b35e9851"
-    network: "raw"
+    server: 191.223.39.194
+    port: 443
+    uuid: "9b8257a5-78d3-47af-9aeb-e7c187fead82"
+    network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "www.apple.com"
-    client-fingerprint: "firefox"
+    servername: "www.17173.com"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE"
-      short-id: "e8daed2d"
-  - name: "🇭🇰 [BL] Сервер 3"
+      public-key: "pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM"
+      short-id: "c6b71ca78e0b8edf"
+  - name: "🇭🇰 [BL/CF] Сервер 3"
+    type: vless
+    server: 216.236.51.62
+    port: 1891
+    uuid: "b789f9f2-4c24-49f5-8c8d-d023b8777f3f"
+    network: "ws"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "senflarelink-node-ze0qm5.pages.dev"
+  - name: "🇭🇰 [BL] Сервер 4"
     type: vless
     server: 154.64.249.76
     port: 443
@@ -37,35 +50,20 @@ proxies:
     client-fingerprint: "firefox"
     udp: true
     tls: true
-  - name: "🇭🇰 [BL] Сервер 4"
-    type: vless
-    server: 8.217.1.203
-    port: 8443
-    uuid: "8b17beac-b143-447d-aa68-14cbb121a602"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.apple.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38"
-      short-id: "0bf55f64"
   - name: "🇭🇰 [BL] Сервер 5"
     type: vless
-    server: 8.210.92.38
-    port: 443
-    uuid: "4fc9dc3d-0d57-49e7-9bc0-e323165241bf"
+    server: 38.207.178.28
+    port: 20086
+    uuid: "11a2709f-a1aa-4b97-9212-4d5cb0c83e53"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "www.ebay.com"
-    client-fingerprint: "firefox"
+    servername: "www.paypal.com"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
-      public-key: "vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA"
-      short-id: "d78318845237d9a9"
-  - name: "🇭🇰 [BL/AI] Сервер 6"
+      public-key: "fSVnXtIce23KOtqQjDuwRkNCM3mvWlva7bPNMfODv04"
+  - name: "🇭🇰 [BL] Сервер 6"
     type: vless
     server: 38.47.122.54
     port: 13779

@@ -1,45 +1,45 @@
 proxies:
   - name: "🇨🇦 [BL] Сервер 1"
     type: vless
-    server: 155.138.156.13
-    port: 8443
-    uuid: "34f62515-e6bf-458a-a823-09332361cc5d"
-    network: "ws"
-    servername: "lfk45ky1.zibayeman.com"
+    server: 179.255.176.26
+    port: 20129
+    uuid: "cc84e386-b814-4cc8-bef1-a0732da9a6b3"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "betmenvpn.store"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "UMxsvJW2VnITcnoBmK9AiMWK0iDZptSGTKY6l6cYfB8"
+      short-id: "0c68c075fb4afb06"
+  - name: "🇨🇦 [BL] Сервер 2"
+    type: vless
+    server: 5.182.5.80
+    port: 443
+    uuid: "b7041ebe-3741-40ff-ab3b-882938e5bf66"
+    network: "raw"
+    flow: "xtls-rprx-vision"
+    servername: "ca1.larchdock.com"
     client-fingerprint: "firefox"
     udp: true
     tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "lfk45ky1.zibayeman.com"
-  - name: "🇨🇦 [BL] Сервер 2"
+    reality-opts:
+      public-key: "3DSD5ondzQXbGc_Ma4gu5JG9gTQWuQZbAVKF3wUQLTA"
+      short-id: "034f290aaf969949"
+  - name: "🇨🇦 [BL] Сервер 3"
     type: vless
     server: 66.70.179.198
     port: 2053
     uuid: "54e63e71-e69e-4955-ad51-20b8dcb23587"
     network: "tcp"
     servername: "www.google.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
       public-key: "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU"
       short-id: "d9706edfd06bbdd1"
-  - name: "🇨🇦 [BL] Сервер 3"
-    type: vless
-    server: 31.59.156.105
-    port: 443
-    uuid: "9acefc01-f649-42f8-a09e-9d62414f140b"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "mfuurxcrlq.blog-forme.ru"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "GphYoSZH8FmeYemt9X-WOj0DTW3q4PSFfwdvD3OH1Aw"
-      short-id: "15871b5ace083541"
   - name: "🇨🇦 [BL] Сервер 4"
     type: vless
     server: 209.200.246.148
@@ -56,6 +56,20 @@ proxies:
       short-id: "f98843107912e782"
   - name: "🇨🇦 [BL] Сервер 5"
     type: vless
+    server: 31.59.156.105
+    port: 443
+    uuid: "9acefc01-f649-42f8-a09e-9d62414f140b"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "mfuurxcrlq.blog-forme.ru"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "GphYoSZH8FmeYemt9X-WOj0DTW3q4PSFfwdvD3OH1Aw"
+      short-id: "15871b5ace083541"
+  - name: "🇨🇦 [BL] Сервер 6"
+    type: vless
     server: 31.59.156.106
     port: 443
     uuid: "9acefc01-f649-42f8-a09e-9d62414f140b"
@@ -68,7 +82,7 @@ proxies:
     reality-opts:
       public-key: "b15pb55AsGFYbBMo_XIiMj0fLSTJ5q6uqEKIJrJPtSU"
       short-id: "444728f30f5a36b2"
-  - name: "🇨🇦 [BL] Сервер 6"
+  - name: "🇨🇦 [BL] Сервер 7"
     type: vless
     server: 185.210.155.38
     port: 443
@@ -84,7 +98,7 @@ proxies:
     xhttp-opts:
       path: "/"
       mode: "packet-up"
-  - name: "🇨🇦 [BL] Сервер 7"
+  - name: "🇨🇦 [BL] Сервер 8"
     type: vless
     server: 179.255.184.47
     port: 443
@@ -98,7 +112,7 @@ proxies:
     reality-opts:
       public-key: "GrED8Vo5CSIlLl6-QaFmLVBaBj6Jbi0wdgpD-CEA8Fg"
       short-id: "0d4d9c9f56c86573"
-  - name: "🇨🇦 [BL] Сервер 8"
+  - name: "🇨🇦 [BL] Сервер 9"
     type: vmess
     server: 134.195.196.211
     port: 18000
@@ -106,7 +120,7 @@ proxies:
     cipher: "auto"
     alterId: 0
     network: "tcp"
-  - name: "🇨🇦 [BL] Сервер 9"
+  - name: "🇨🇦 [BL] Сервер 10"
     type: vmess
     server: 23.162.200.198
     port: 18000
