@@ -1,19 +1,29 @@
 proxies:
   - name: "🇰🇿 [WL] Сервер 1"
     type: vless
-    server: 147.45.172.19
+    server: 185.99.96.22
     port: 443
-    uuid: "ea3aea03-9b34-4e4f-b65a-c6845db78b46"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "stats.vk-portal.net"
+    uuid: "cc82e6b1-0ac0-0002-9a3a-4e3627bd4340"
+    network: "ws"
+    servername: "plugintile.videostockmarket.org"
     client-fingerprint: "firefox"
     udp: true
     tls: true
-    reality-opts:
-      public-key: "6eN2NciEaZis5J4muRRqpfLQ1OglI3A8lNSTmAGo6Do"
-      short-id: "3c6fc84d"
+    ws-opts:
+      path: "/media/ws/"
   - name: "🇰🇿 [WL] Сервер 2"
+    type: vless
+    server: 185.99.96.22
+    port: 443
+    uuid: "b212a11c-7fc1-0002-a9f1-800e63dee174"
+    network: "ws"
+    servername: "plugintile.videostockmarket.org"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/media/ws/"
+  - name: "🇰🇿 [WL] Сервер 3"
     type: vless
     server: 185.224.210.89
     port: 443
@@ -26,33 +36,20 @@ proxies:
     reality-opts:
       public-key: "UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg"
       short-id: "31"
-  - name: "🇰🇿 [BL] Сервер 3"
+  - name: "🇰🇿 [BL/CF] Сервер 4"
     type: vless
-    server: 80.247.206.204
+    server: 194.87.138.206
     port: 443
-    uuid: "5ecfc5bc-5fd7-4a0e-94db-0777465b1456"
+    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
     network: "tcp"
     flow: "xtls-rprx-vision"
-    servername: "taiwinlanizter.rullerofthework.tattoo"
+    servername: "kz4.nfnpx.online"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "AQvd3i3V4g-Im7Oaq4xKGxWszTSXZLgsPPtiIlN_kRk"
-      short-id: "01a71fb3926ba422"
-  - name: "🇰🇿 [BL] Сервер 4"
-    type: vless
-    server: 93.183.86.241
-    port: 443
-    uuid: "b4ade6a0-6a54-4d5d-a991-7030e4620796"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "maple-cove.cdn.cachefleet.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "KOgPteoWEwtVtykS2FGV5NHdZw6197VzbITPGkUJDBQ"
+      public-key: "dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418"
+      short-id: "c47eebaddf019503"
   - name: "🇰🇿 [BL] Сервер 5"
     type: vless
     server: 5.180.27.134
@@ -61,7 +58,7 @@ proxies:
     network: "tcp"
     flow: "xtls-rprx-vision"
     servername: "kz.koteika3528.dev"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
@@ -81,17 +78,3 @@ proxies:
     reality-opts:
       public-key: "cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As"
       short-id: "a42edba9fd083572"
-  - name: "🇰🇿 [BL] Сервер 7"
-    type: vless
-    server: 185.5.74.25
-    port: 443
-    uuid: "c0e61190-d8be-49e5-ac13-d8b321110774"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "img-kz2-v9h31fjw4b7.datahubfiles.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "7OZY-rlZ-FNXh0Jh1ZcvCoFHrNWhBVAt02aNFeMNwBg"
-      short-id: "84cbc42222e76d9e"

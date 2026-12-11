@@ -1,12 +1,71 @@
 proxies:
-  - name: "🇺🇸 [WL] Сервер 1"
+  - name: "🇭🇰 [WL] Сервер 1"
     type: trojan
-    server: 217.77.8.203
+    server: 185.244.208.185
     port: 443
-    password: "DEVV-ACON"
-    sni: "pme.acon-script.store"
+    password: "UX82473651"
+    sni: "dear-cockatoo.otter826.click"
+    udp: true
+  - name: "🇫🇷 [WL/CF] Сервер 2"
+    type: trojan
+    server: 185.239.48.154
+    port: 8443
+    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
+    sni: "likejennie.pages.dev"
+    client-fingerprint: "chrome"
     udp: true
     ws-opts:
-      path: "/acon-trojan-ws"
-      headers:
-        Host: "pme.acon-script.store"
+      path: "/"
+  - name: "🇫🇷 [WL/CF] Сервер 3"
+    type: trojan
+    server: 185.239.48.154
+    port: 8443
+    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
+    sni: "likejennie.pages.dev"
+    udp: true
+    ws-opts:
+      path: "/"
+  - name: "🇩🇪 [BL] Сервер 4"
+    type: trojan
+    server: 156.226.174.41
+    port: 8773
+    password: "afb659e0-ffab-471e-b682-696f8c5b3c47"
+    sni: "t21.emnode.top"
+    client-fingerprint: "firefox"
+    udp: true
+  - name: "🇭🇰 [BL] Сервер 5"
+    type: trojan
+    server: 91.199.84.180
+    port: 443
+    password: "UX82473651"
+    sni: "still-goose.otter826.click"
+    udp: true
+  - name: "🇩🇪 [BL] Сервер 6"
+    type: trojan
+    server: 157.254.38.210
+    port: 20003
+    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+    sni: "hk.catxstar.com"
+    client-fingerprint: "chrome"
+    udp: true
+  - name: "🇩🇪 [BL] Сервер 7"
+    type: trojan
+    server: sclass-c2.catcat321.com
+    port: 20003
+    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+    sni: "hk.catxstar.com"
+    udp: true
+  - name: "🇩🇪 [BL] Сервер 8"
+    type: trojan
+    server: 45.129.228.124
+    port: 20003
+    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+    sni: "hk.catxstar.com"
+    udp: true
+  - name: "🇭🇰 [BL] Сервер 9"
+    type: trojan
+    server: 185.14.47.138
+    port: 443
+    password: "UX82473651"
+    sni: "peaceful-lamprey.otter826.click"
+    udp: true

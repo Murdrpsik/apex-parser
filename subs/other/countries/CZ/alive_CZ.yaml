@@ -1,0 +1,45 @@
+proxies:
+  - name: "🇨🇿 [BL] Сервер 1"
+    type: vless
+    server: 89.125.237.158
+    port: 29730
+    uuid: "0912160e-cc64-4297-a97b-11a4d0be0747"
+    network: "xhttp"
+    servername: "mirror.dkm.cz"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "2TwzOAOLXDAQrJZ2tLVbcv2HSkxg7JSeIBYvt0k_vTk"
+      short-id: "20bbb4"
+    xhttp-opts:
+      path: "/debian"
+      mode: "auto"
+  - name: "🇨🇿 [BL] Сервер 2"
+    type: vless
+    server: 212.102.38.25
+    port: 443
+    uuid: "b34a52cb-cd52-49a8-9362-b8e97c151d49"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "udemy.com"
+    client-fingerprint: "firefox"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "23cb4W9THzBKsrECsLh-A_FcKZfkAtUONoDze8-GnQE"
+      short-id: "e90360ec7cc61b20"
+  - name: "🇨🇿 [BL/CF] Сервер 3"
+    type: vless
+    server: 141.133.174.49
+    port: 443
+    uuid: "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
+    network: "ws"
+    servername: "cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev"
