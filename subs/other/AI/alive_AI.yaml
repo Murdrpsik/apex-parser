@@ -1,133 +1,48 @@
 proxies:
-  - name: "🇸🇪 [AI] Сервер 1"
-    type: vless
-    server: 212.193.162.88
-    port: 3443
-    uuid: "5b21ae28-5efb-49cd-bb98-8b7eb3aa990a"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "translate.yandex.ru"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "w4rmObA0Pc62o_eRgZ5OvcEYqmnoC1Z8pfxacMH04Xc"
-      short-id: "c8381e1c"
+  - name: "🇺🇸 [AI] Сервер 1"
+    type: ss
+    server: 185.215.132.18
+    port: 19999
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    cipher: "aes-256-gcm"
   - name: "🇺🇸 [AI] Сервер 2"
     type: ss
     server: 185.215.132.9
     port: 19999
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     cipher: "aes-256-gcm"
-  - name: "🇺🇸 [AI] Сервер 3"
+  - name: "🇭🇰 [AI] Сервер 3"
     type: vless
-    server: 216.126.231.160
-    port: 8443
-    uuid: "83e8ebe1-260a-41c8-8cf5-88fb3d49fec9"
-    network: "xhttp"
-    servername: "ai.appoct.vip"
+    server: 139.28.168.188
+    port: 443
+    uuid: "a9326747-fcd9-466d-b451-9495457edfae"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "ultrahk.scalenot.com"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "avuQK4RbXuYGKSanLqaVXvQGC-5itraSffBX7uffWFE"
-      short-id: "90b1f9cf77f05795"
-    xhttp-opts:
-      path: "/x7k2q9"
-      mode: "auto"
+      public-key: "KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo"
+      short-id: "48900d5e744ad448"
   - name: "🇵🇱 [AI] Сервер 4"
     type: vless
-    server: 31.128.40.80
+    server: 212.193.162.124
     port: 443
-    uuid: "0d937ecd-e91e-441e-b7f1-fd42dbfb8009"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "po2.hys.braidx.tech"
-    client-fingerprint: "edge"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "V-cWjK_GZ0PTJ3wnUHgwey_dNWI6_QNXsC9CdmA0mVI"
-      short-id: "408c85938839e89f"
-  - name: "🇺🇸 [AI] Сервер 5"
-    type: vless
-    server: 151.101.1.242
-    port: 443
-    uuid: "459e00f3-98b2-4fda-ba70-473a893bc053"
-    network: "ws"
-    servername: "grimness-backlogs.cdn-content.com"
-    client-fingerprint: "unsafe"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "grimness-backlogs.cdn-content.com"
-  - name: "🇩🇪 [AI] Сервер 6"
-    type: vless
-    server: 89.144.35.186
-    port: 443
-    uuid: "106a7dd1-8701-4016-82fb-eb75226390ff"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "cdn.zorropizza.top"
+    uuid: "36c0220c-f2db-46b8-8306-da08c536734a"
+    network: "grpc"
+    servername: "plnore.cloud-accel.uk"
     client-fingerprint: "firefox"
     udp: true
     tls: true
     reality-opts:
-      public-key: "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo"
-  - name: "🇨🇭 [AI] Сервер 7"
-    type: vless
-    server: 130.49.57.20
-    port: 443
-    uuid: "a977ab8a-d9a9-44b1-b884-28abf6555f02"
-    network: "tcp"
-    servername: "www.yahoo.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ"
-      short-id: "cd02457b7409923f"
-  - name: "🇫🇷 [AI] Сервер 8"
-    type: vless
-    server: 135.126.17.23
-    port: 443
-    uuid: "c3c9c394-483c-4c16-a81d-a2ba9220ad14"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "fr.static-s3.org"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "J6mIdFX4vQDp7UrqzuqaiIkiWu8MGFI1cgM7URcf50E"
-      short-id: "e0ac34bb304ec6e5"
-  - name: "🇫🇷 [AI] Сервер 9"
-    type: vless
-    server: 135.126.17.8
-    port: 443
-    uuid: "c3c9c394-483c-4c16-a81d-a2ba9220ad14"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "fr.static-s3.org"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "J6mIdFX4vQDp7UrqzuqaiIkiWu8MGFI1cgM7URcf50E"
-      short-id: "e0ac34bb304ec6e5"
-  - name: "🇩🇪 [AI] Сервер 10"
-    type: vless
-    server: 48.103.203.108
-    port: 20443
-    uuid: "e8a2d53f-82e9-4f80-ba5b-9157e2e57184"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "fin.rawivpn.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "P0UhrSbgkxYFvSrcEOvsjm7Jid7dZ2jrmtF1VJDvIjA"
-      short-id: "70b23c28e067800d"
+      public-key: "KLk3TgTFr0HdSV7mklsr1A4YyYjbytvOuiXeshwc30s"
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+      grpc-mode: "gun"
+  - name: "🇯🇵 [AI] Сервер 5"
+    type: ss
+    server: 8.209.249.190
+    port: 5555
+    password: "123456"
+    cipher: "aes-256-gcm"

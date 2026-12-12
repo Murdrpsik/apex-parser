@@ -1,143 +1,14 @@
 proxies:
-  - name: "🇱🇹 [WL] Сервер 1"
-    type: vless
-    server: 185.81.164.139
-    port: 443
-    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
-    network: "tcp"
-    servername: "bdc5a0t.lt3.h1clayd.click"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo"
-      short-id: "0b7a02ad3ef5b4e3"
-  - name: "🇱🇹 [BL] Сервер 2"
+  - name: "🇱🇹 [BL] Сервер 1"
     type: vless
     server: 45.15.179.54
     port: 443
     uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
     network: "tcp"
     servername: "bdc5a0t.lt4.h1clayd.click"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
     reality-opts:
       public-key: "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo"
       short-id: "0b7a02ad3ef5b4e3"
-  - name: "🇱🇹 [BL] Сервер 3"
-    type: vless
-    server: 45.88.183.55
-    port: 443
-    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
-    network: "tcp"
-    servername: "bdc5a0t.lt3.h1clayd.click"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo"
-      short-id: "0b7a02ad3ef5b4e3"
-  - name: "🇱🇹 [BL] Сервер 4"
-    type: vless
-    server: 89.169.1.130
-    port: 443
-    uuid: "58b3a7e0-e709-4241-a55a-837616735601"
-    network: "grpc"
-    servername: "www.velunatrixes.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4"
-      short-id: "a1b2c3d4e5f6a7b8"
-    grpc-opts:
-      grpc-service-name: "moktana.net.v1.StreamService"
-      grpc-mode: "gun"
-  - name: "🇱🇹 [BL] Сервер 5"
-    type: vless
-    server: 93.115.24.187
-    port: 443
-    uuid: "8256a060-f82a-45b6-88e9-311f2c722521"
-    network: "grpc"
-    servername: "webmetrics.cloudnativecontrol.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4"
-      short-id: "a1b2c3d4e5f6a7b8"
-    grpc-opts:
-      grpc-service-name: "moktana.net.v1.StreamService"
-      grpc-mode: "gun"
-  - name: "🇱🇹 [BL/CF] Сервер 6"
-    type: vless
-    server: 13.140.16.35
-    port: 8443
-    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
-    network: "ws"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "senflarelink-node-il65vh.pages.dev"
-  - name: "🇱🇹 [BL] Сервер 7"
-    type: vless
-    server: 200.169.185.28
-    port: 443
-    uuid: "eababe24-e616-4d04-a1f7-64d737181bf4"
-    network: "grpc"
-    servername: "www.velunatrixes.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4"
-      short-id: "a1b2c3d4e5f6a7b8"
-    grpc-opts:
-      grpc-service-name: "moktana.net.v1.StreamService"
-  - name: "🇱🇹 [BL] Сервер 8"
-    type: vless
-    server: 94.183.234.245
-    port: 443
-    uuid: "5de0c218-0138-45d8-94d2-c2c3f37a1a6d"
-    network: "tcp"
-    flow: "xtls-rprx-vision"
-    servername: "www.bing.com"
-    client-fingerprint: "qq"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc"
-      short-id: "7f1e29593aa94ad1"
-  - name: "🇱🇹 [BL] Сервер 9"
-    type: vless
-    server: 93.115.24.213
-    port: 443
-    uuid: "1434e9d6-6407-421e-90c9-49e68e81bcea"
-    network: "grpc"
-    servername: "webmetrics.cloudnativecontrol.com"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4"
-      short-id: "a1b2c3d4e5f6a7b8"
-    grpc-opts:
-      grpc-service-name: "moktana.net.v1.StreamService"
-  - name: "🇱🇹 [BL/CF] Сервер 10"
-    type: vless
-    server: 195.123.210.147
-    port: 443
-    uuid: "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
-    network: "ws"
-    servername: "vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev"

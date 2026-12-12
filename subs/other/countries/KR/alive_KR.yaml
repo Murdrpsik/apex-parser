@@ -1,19 +1,6 @@
 proxies:
   - name: "🇰🇷 [BL] Сервер 1"
     type: vless
-    server: 151.245.106.49
-    port: 2053
-    uuid: "97b915bb-f536-4565-8044-8c11b6cf8fd7"
-    network: "tcp"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
-    udp: true
-    tls: true
-    reality-opts:
-      public-key: "x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY"
-      short-id: "c78cf8492031bfb0"
-  - name: "🇰🇷 [BL] Сервер 2"
-    type: vless
     server: 203.227.191.97
     port: 443
     uuid: "a816c16c-e49c-4504-b57c-8b984ba79c65"
@@ -26,69 +13,38 @@ proxies:
     reality-opts:
       public-key: "Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w"
       short-id: "48a23b8e56c6a285"
-  - name: "🇰🇷 [BL/CF] Сервер 3"
+  - name: "🇰🇷 [BL] Сервер 2"
     type: vless
-    server: 131.186.16.166
-    port: 443
-    uuid: "9e6de9ae-8c01-403b-a4eb-0ce846d3734c"
-    network: "ws"
-    servername: "6t.us.ci"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048"
-  - name: "🇰🇷 [BL/CF] Сервер 4"
-    type: vless
-    server: 131.186.22.95
-    port: 8443
-    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
-    network: "ws"
-    servername: "senflarelink-node-il65vh.pages.dev"
-    client-fingerprint: "chrome"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/flow="
-      headers:
-        Host: "senflarelink-node-il65vh.pages.dev"
-  - name: "🇰🇷 [BL/CF] Сервер 5"
-    type: vless
-    server: 152.70.237.30
-    port: 8443
-    uuid: "9e6de9ae-8c01-403b-a4eb-0ce846d3734c"
-    network: "ws"
-    servername: "6t.us.ci"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome"
-      headers:
-        Host: "6t.us.ci"
-  - name: "🇰🇷 [BL/CF] Сервер 6"
-    type: vless
-    server: 193.122.119.241
-    port: 443
-    uuid: "5e90a83d-4082-42c1-abcf-bd5f06dee084"
-    network: "ws"
-    servername: "8t.de5.net"
-    udp: true
-    tls: true
-    ws-opts:
-      path: "/5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome"
-      headers:
-        Host: "8t.de5.net"
-  - name: "🇰🇷 [BL/CF] Сервер 7"
-    type: vless
-    server: 152.70.253.44
-    port: 443
-    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
-    network: "ws"
-    servername: "vip.freevpn.cloudns.biz"
+    server: 151.245.106.49
+    port: 2053
+    uuid: "97b915bb-f536-4565-8044-8c11b6cf8fd7"
+    network: "tcp"
+    servername: "www.cloudflare.com"
     client-fingerprint: "firefox"
     udp: true
     tls: true
-    ws-opts:
-      path: "/0bb8b560-b056-4245-8b9d-231a0a78c54b"
-      headers:
-        Host: "vip.freevpn.cloudns.biz"
+    reality-opts:
+      public-key: "x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY"
+      short-id: "c78cf8492031bfb0"
+  - name: "🇰🇷 [BL] Сервер 3"
+    type: vless
+    server: 8.220.198.29
+    port: 443
+    uuid: "91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    udp: true
+    tls: true
+    reality-opts:
+      public-key: "8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4"
+      short-id: "ad9e6079"
+  - name: "🇰🇷 [BL] Сервер 4"
+    type: vmess
+    server: 161.118.136.62
+    port: 23620
+    uuid: "6843fee4-fb63-4e90-bda9-039e68aa0c43"
+    cipher: "auto"
+    alterId: 0
+    network: "ws"

@@ -1,13 +1,15 @@
 proxies:
   - name: "🇧🇪 [BL] Сервер 1"
     type: vless
-    server: 109.69.218.197
-    port: 8443
-    uuid: "645710cd-317d-420b-bb07-db6620cc65d0"
-    network: "grpc"
-    servername: "fern-quarry.cdn.cachefleet.com"
-    client-fingerprint: "edge"
+    server: 138.124.249.238
+    port: 48207
+    uuid: "784c9548-434a-4412-979f-08f73f2c61c4"
+    network: "tcp"
+    flow: "xtls-rprx-vision"
+    servername: "play.google.com"
+    client-fingerprint: "chrome"
     udp: true
     tls: true
-    grpc-opts:
-      grpc-service-name: "a66a7ab7623a8868"
+    reality-opts:
+      public-key: "LNvsNMx13RnBPyP4xz1RObWPBQDlWwe0Sx80Znnw10Q"
+      short-id: "df31518c8c24f283"
